@@ -1,0 +1,9 @@
+{"stage": "C", "seeds": [0, 1, 2], "common": ["--epochs", "400", "--type-weights"],
+ "configs": [
+  {"name": "C-mlp-64",          "args": ["--model", "mlp", "--hidden", "64"]},
+  {"name": "C-mlp-256-128",     "args": ["--model", "mlp", "--hidden", "256", "128"]},
+  {"name": "C-mlp-256-128-64",  "args": ["--model", "mlp", "--hidden", "256", "128", "64"]},
+  {"name": "C-mlp-512-256",     "args": ["--model", "mlp", "--hidden", "512", "256"]},
+  {"name": "C-mlp-128-64-d03",  "args": ["--model", "mlp", "--hidden", "128", "64", "--dropout", "0.3"]},
+  {"name": "C-mlph-256-128",    "args": ["--model", "mlp_hist", "--hidden", "256", "128"]}
+ ]}

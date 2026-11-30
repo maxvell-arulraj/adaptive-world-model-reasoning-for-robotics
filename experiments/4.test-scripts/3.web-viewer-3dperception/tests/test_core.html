@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>viewer-core tests</title>
+<style>body{font:14px/1.4 system-ui,sans-serif;margin:16px}pre{font-size:13px}</style></head>
+<body>
+<p>Known-answer tests of <code>viewer-core.js</code> (see <code>core_tests.js</code>). Open in any browser, or run <code>tests/run_tests.sh</code>.</p>
+<pre id="out">running...</pre>
+<canvas id="cv" width="224" height="224"></canvas>
+<script src="../viewer-core.js"></script>
+<script src="core_tests.js"></script>
+<script>
+(function () {
+  const ctx = document.getElementById("cv").getContext("2d");
+  const res = window.runCoreTests(window.ViewerCore, ctx, { checkPixels: true });
+  document.getElementById("out").textContent = res.lines.join("\n") + `\nRESULT: PASS ${res.pass} FAIL ${res.fail}`;
+  document.title = `viewer-core tests: ${res.fail ? "FAIL" : "PASS"}`;
+})();
+</script>
+</body>
+</html>

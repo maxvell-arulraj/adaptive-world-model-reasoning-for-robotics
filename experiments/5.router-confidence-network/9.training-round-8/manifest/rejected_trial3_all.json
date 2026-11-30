@@ -1,0 +1,62 @@
+[
+ {
+  "split": "train",
+  "family": "slip_grasp",
+  "episodes": [
+   32
+  ],
+  "variant": "train-r8b5-slip_grasp-32-L1r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "train",
+  "family": "slip_grasp",
+  "episodes": [
+   65
+  ],
+  "variant": "train-r8b5-slip_grasp-65-L2r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "train",
+  "family": "slip_grasp",
+  "episodes": [
+   78
+  ],
+  "variant": "train-r8b5-slip_grasp-78-L3r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "train",
+  "family": "twist_nudge_at_close",
+  "episodes": [
+   32
+  ],
+  "variant": "train-r8b5-twist_nudge_at_close-32-L2r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "train",
+  "family": "twist_nudge_at_close",
+  "episodes": [
+   65
+  ],
+  "variant": "train-r8b5-twist_nudge_at_close-65-L3r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "train",
+  "family": "twist_nudge_at_close",
+  "episodes": [
+   78
+  ],
+  "variant": "train-r8b5-twist_nudge_at_close-78-L2r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ }
+]

@@ -1,0 +1,16 @@
+# Design v2 with a larger CEM search (900 samples, top 90; chosen on the planner diagnostic of dataset starts, not on these
+# scenes): the 14 scenes of runs/batch_v2 where the default adaptive run handed over at least once. Sensitivity run.
+--mode adaptive --episode 105 --plan early_close --severity severe --seed 0 --wm-samples 900 --wm-topk 90 --tag early-cem900 --out-dir runs/batch_v2_cem900
+--mode adaptive --episode 105 --plan repeated_close --severity severe --seed 0 --wm-samples 900 --wm-topk 90 --tag repeated-cem900 --out-dir runs/batch_v2_cem900
+--mode adaptive --episode 106 --plan repeated_close --severity severe --seed 0 --wm-samples 900 --wm-topk 90 --tag repeated-cem900 --out-dir runs/batch_v2_cem900
+--mode adaptive --episode 107 --plan early_close --severity severe --seed 0 --wm-samples 900 --wm-topk 90 --tag early-cem900 --out-dir runs/batch_v2_cem900
+--mode adaptive --episode 107 --plan offcentre_close --severity severe --seed 0 --wm-samples 900 --wm-topk 90 --tag offcentre-cem900 --out-dir runs/batch_v2_cem900
+--mode adaptive --episode 107 --plan repeated_close --severity severe --seed 0 --wm-samples 900 --wm-topk 90 --tag repeated-cem900 --out-dir runs/batch_v2_cem900
+--mode adaptive --episode 108 --plan repeated_close --severity severe --seed 0 --wm-samples 900 --wm-topk 90 --tag repeated-cem900 --out-dir runs/batch_v2_cem900
+--mode adaptive --episode 110 --plan early_close --severity severe --seed 0 --wm-samples 900 --wm-topk 90 --tag early-cem900 --out-dir runs/batch_v2_cem900
+--mode adaptive --episode 110 --plan offcentre_close --severity severe --seed 0 --wm-samples 900 --wm-topk 90 --tag offcentre-cem900 --out-dir runs/batch_v2_cem900
+--mode adaptive --episode 110 --plan repeated_close --severity severe --seed 0 --wm-samples 900 --wm-topk 90 --tag repeated-cem900 --out-dir runs/batch_v2_cem900
+--mode adaptive --episode 111 --plan repeated_close --severity severe --seed 0 --wm-samples 900 --wm-topk 90 --tag repeated-cem900 --out-dir runs/batch_v2_cem900
+--mode adaptive --episode 112 --plan early_close --severity severe --seed 0 --wm-samples 900 --wm-topk 90 --tag early-cem900 --out-dir runs/batch_v2_cem900
+--mode adaptive --episode 112 --plan offcentre_close --severity severe --seed 0 --wm-samples 900 --wm-topk 90 --tag offcentre-cem900 --out-dir runs/batch_v2_cem900
+--mode adaptive --episode 112 --plan repeated_close --severity severe --seed 0 --wm-samples 900 --wm-topk 90 --tag repeated-cem900 --out-dir runs/batch_v2_cem900

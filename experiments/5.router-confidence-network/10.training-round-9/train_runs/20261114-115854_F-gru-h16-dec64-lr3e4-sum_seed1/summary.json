@@ -1,0 +1,362 @@
+{
+ "config": {
+  "name": "F-gru-h16-dec64-lr3e4-sum",
+  "stage": "F",
+  "round": 9,
+  "dataset": "experiments/5.router-confidence-network/10.training-round-9/dataset_v9_grasp.npz",
+  "out_dir": "experiments/5.router-confidence-network/10.training-round-9/train_runs",
+  "model": "gru",
+  "target": "outcome",
+  "hidden": [
+   64,
+   32
+  ],
+  "dropout": 0.1,
+  "gru_hidden": 32,
+  "gru_layers": 1,
+  "pooling": "last",
+  "history_len": 16,
+  "summaries": true,
+  "type_weights": true,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "batch_size": 64,
+  "epochs": 600,
+  "warmup_epochs": 5,
+  "patience": 0,
+  "ckpt_every": 10,
+  "yaw_weight": 1.0,
+  "pos_weight": null,
+  "rollout_cap": 60,
+  "target_recall": 0.9,
+  "clip": 1.0,
+  "seed": 1,
+  "device": "cuda",
+  "dataset_sha256": "13e0289c86620b073a430803fe279c6d1a584ccd27b615b88e6a8596c94fed9e",
+  "n_features": 75,
+  "n_item": 36,
+  "n_params": 22722,
+  "type_weight": {
+   "cube_pushed": 0.6069364161849711,
+   "grip_slipped": 1.3291139240506329,
+   "slow": 1.6666666666666667,
+   "other": 1.0
+  },
+  "train_type_counts": {
+   "cube_pushed": 173,
+   "grip_slipped": 79,
+   "slow": 63,
+   "other": 1
+  },
+  "pos_weight_value": 2.731012658227848,
+  "split_rows": {
+   "train": 1179,
+   "val": 366
+  },
+  "split_positives": {
+   "train": 316,
+   "val": 106
+  },
+  "feature_names": [
+   "fingers_open",
+   "fingers_closing",
+   "fingers_holding",
+   "fingers_opening",
+   "fingers_closed_empty",
+   "closure",
+   "closure_velocity",
+   "command",
+   "contact",
+   "gripper_z_m",
+   "cube_z_m",
+   "cube_rel_gripper_x_m",
+   "cube_rel_gripper_y_m",
+   "cube_rel_gripper_z_m",
+   "target_rel_gripper_x_m",
+   "target_rel_gripper_y_m",
+   "target_rel_gripper_z_m",
+   "target_rel_cube_x_m",
+   "target_rel_cube_y_m",
+   "target_rel_cube_z_m",
+   "at_target",
+   "high",
+   "above_target",
+   "cube_on_table",
+   "reach_between",
+   "reach_above",
+   "reach_away",
+   "yaw_rel_sym_rad",
+   "two_cube",
+   "handling_cube_2",
+   "target_z_m",
+   "router_action_open",
+   "router_action_above_cube",
+   "router_action_lower_cube",
+   "router_action_close",
+   "router_action_lift",
+   "router_action_above_target",
+   "router_action_lower_target",
+   "router_action_release",
+   "router_action_finished",
+   "router_p_open",
+   "router_p_above_cube",
+   "router_p_lower_cube",
+   "router_p_close",
+   "router_p_lift",
+   "router_p_above_target",
+   "router_p_lower_target",
+   "router_p_release",
+   "router_p_finished",
+   "router_p_chosen",
+   "move_asked",
+   "move_axes_X",
+   "move_axes_Y",
+   "move_axes_XY",
+   "move_vertical",
+   "move_p_axes_X",
+   "move_p_axes_Y",
+   "move_p_axes_XY",
+   "move_sign_X",
+   "move_sign_Y",
+   "move_p_plus_X",
+   "move_p_plus_Y",
+   "move_step_X_cm",
+   "move_step_Y_cm",
+   "move_step_Z_cm",
+   "move_p_step_X_0.5cm",
+   "move_p_step_X_2cm",
+   "move_p_step_Y_0.5cm",
+   "move_p_step_Y_2cm",
+   "move_p_step_Z_0.5cm",
+   "move_p_step_Z_2cm",
+   "steps_since_progress",
+   "grasp_attempts_so_far",
+   "steps_in_stage",
+   "hold_losses_so_far"
+  ],
+  "history_items": [
+   "fingers_open",
+   "fingers_closing",
+   "fingers_holding",
+   "fingers_opening",
+   "fingers_closed_empty",
+   "closure",
+   "closure_velocity",
+   "command",
+   "contact",
+   "gripper_z_m",
+   "cube_z_m",
+   "cube_rel_gripper_x_m",
+   "cube_rel_gripper_y_m",
+   "cube_rel_gripper_z_m",
+   "target_rel_gripper_x_m",
+   "target_rel_gripper_y_m",
+   "target_rel_gripper_z_m",
+   "target_rel_cube_x_m",
+   "target_rel_cube_y_m",
+   "target_rel_cube_z_m",
+   "at_target",
+   "high",
+   "above_target",
+   "cube_on_table",
+   "reach_between",
+   "reach_above",
+   "reach_away",
+   "yaw_rel_sym_rad",
+   "two_cube",
+   "handling_cube_2",
+   "target_z_m",
+   "executed_dx",
+   "executed_dy",
+   "executed_dz",
+   "executed_dyaw",
+   "executed_gripper"
+  ]
+ },
+ "epochs_run": 600,
+ "seconds": 142.31887905099575,
+ "selection": {
+  "best_ap": {
+   "epoch": 27,
+   "val_ap": 0.8952427750629282,
+   "val_ap_macro": 0.6878368741066381,
+   "val_ap_cube_pushed": 0.9112860915948474,
+   "val_ap_grip_slipped": 0.7636565378736324,
+   "val_ap_slow": 0.38856799285143445,
+   "val_auroc": 0.9395863570391872,
+   "val_bce": 0.5476862788200378,
+   "val_bce_plain": 0.2895800471305847,
+   "val_ece": 0.06402973939608682,
+   "val_brier": 0.08368231356143951,
+   "val_recall_cube_pushed": 0.9482758620689655,
+   "val_recall_grip_slipped": 0.8387096774193549,
+   "val_recall_slow": 0.5294117647058824,
+   "train_ap": 0.9496937059600312,
+   "train_bce": 0.3192538917064667
+  },
+  "best_loss": {
+   "epoch": 24,
+   "val_ap": 0.8909095143805933,
+   "val_ap_macro": 0.6788695238967972,
+   "val_ap_cube_pushed": 0.9025784923730621,
+   "val_ap_grip_slipped": 0.7502486412314511,
+   "val_ap_slow": 0.3837814380858788,
+   "val_auroc": 0.9398040638606677,
+   "val_bce": 0.5371474623680115,
+   "val_bce_plain": 0.30710479617118835,
+   "val_ece": 0.08575408374941576,
+   "val_brier": 0.08996842801570892,
+   "val_recall_cube_pushed": 0.9482758620689655,
+   "val_recall_grip_slipped": 0.9032258064516129,
+   "val_recall_slow": 0.5294117647058824,
+   "train_ap": 0.9356776330856587,
+   "train_bce": 0.3694572150707245
+  },
+  "last": {
+   "epoch": 600,
+   "val_ap": 0.8680316176400327,
+   "val_ap_macro": 0.652666834752884,
+   "val_ap_cube_pushed": 0.8985801070144399,
+   "val_ap_grip_slipped": 0.6831349315035044,
+   "val_ap_slow": 0.37628546574070754,
+   "val_auroc": 0.9145863570391871,
+   "val_bce": 3.6621785163879395,
+   "val_bce_plain": 1.271153450012207,
+   "val_ece": 0.11144098220432821,
+   "val_brier": 0.10845273733139038,
+   "val_recall_cube_pushed": 0.8620689655172413,
+   "val_recall_grip_slipped": 0.6451612903225806,
+   "val_recall_slow": 0.5882352941176471,
+   "train_ap": 0.9999900171704668,
+   "train_bce": 0.0025603510439395905
+  },
+  "smooth10": {
+   "epoch": 30,
+   "val_ap": 0.8921628570379272,
+   "val_ap_macro": 0.6912094885849545,
+   "val_ap_cube_pushed": 0.908683691079369,
+   "val_ap_grip_slipped": 0.7416179718284396,
+   "val_ap_slow": 0.42332680284705515,
+   "val_auroc": 0.9373004354136429,
+   "val_bce": 0.5768865942955017,
+   "val_bce_plain": 0.28116822242736816,
+   "val_ece": 0.042853060366758886,
+   "val_brier": 0.08064807951450348,
+   "val_recall_cube_pushed": 0.9310344827586207,
+   "val_recall_grip_slipped": 0.7741935483870968,
+   "val_recall_slow": 0.5882352941176471,
+   "train_ap": 0.9593490774718616,
+   "train_bce": 0.28114718198776245,
+   "val_ap_mean10": 0.8903726559217434
+  }
+ },
+ "threshold": {
+  "value": 0.36,
+  "rule": "largest threshold with validation recall >= 0.9",
+  "checkpoint": "best_ap",
+  "precision": 0.7058823529411765,
+  "recall": 0.9056603773584906,
+  "f1": 0.7933884297520662,
+  "escalation": 0.37158469945355194,
+  "tp": 96,
+  "fp": 40,
+  "fn": 10,
+  "tn": 220
+ },
+ "calibration_best_ap": {
+  "ece": 0.06402973939608682,
+  "brier": 0.08368231356143951,
+  "bins": [
+   {
+    "bin": [
+     0.0,
+     0.1
+    ],
+    "n": 143,
+    "mean_score": 0.04448700696229935,
+    "positive_rate": 0.02097902074456215
+   },
+   {
+    "bin": [
+     0.1,
+     0.2
+    ],
+    "n": 46,
+    "mean_score": 0.13857533037662506,
+    "positive_rate": 0.1304347813129425
+   },
+   {
+    "bin": [
+     0.2,
+     0.30000000000000004
+    ],
+    "n": 23,
+    "mean_score": 0.23974427580833435,
+    "positive_rate": 0.0
+   },
+   {
+    "bin": [
+     0.30000000000000004,
+     0.4
+    ],
+    "n": 30,
+    "mean_score": 0.34558483958244324,
+    "positive_rate": 0.1666666716337204
+   },
+   {
+    "bin": [
+     0.4,
+     0.5
+    ],
+    "n": 13,
+    "mean_score": 0.43157342076301575,
+    "positive_rate": 0.1538461595773697
+   },
+   {
+    "bin": [
+     0.5,
+     0.6000000000000001
+    ],
+    "n": 12,
+    "mean_score": 0.5488126873970032,
+    "positive_rate": 0.5
+   },
+   {
+    "bin": [
+     0.6000000000000001,
+     0.7000000000000001
+    ],
+    "n": 13,
+    "mean_score": 0.6561983823776245,
+    "positive_rate": 0.5384615659713745
+   },
+   {
+    "bin": [
+     0.7000000000000001,
+     0.8
+    ],
+    "n": 12,
+    "mean_score": 0.7500050663948059,
+    "positive_rate": 0.6666666865348816
+   },
+   {
+    "bin": [
+     0.8,
+     0.9
+    ],
+    "n": 10,
+    "mean_score": 0.857751190662384,
+    "positive_rate": 0.800000011920929
+   },
+   {
+    "bin": [
+     0.9,
+     1.0
+    ],
+    "n": 64,
+    "mean_score": 0.9767618179321289,
+    "positive_rate": 0.953125
+   }
+  ]
+ }
+}

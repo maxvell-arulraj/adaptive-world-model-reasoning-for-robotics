@@ -1,0 +1,7 @@
+{
+ "threshold": 0.6595,
+ "gate_scope": "retry",
+ "max_plans_in_row": 3,
+ "cooldown_steps": 12,
+ "wm_action_box": "box"
+}

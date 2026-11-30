@@ -1,0 +1,7 @@
+{"stage": "A", "seeds": [0, 1, 2], "common": ["--model", "mlp", "--hidden", "256", "256", "--epochs", "40"],
+ "configs": [
+  {"name": "mlp-raw-mse", "args": ["--features", "raw", "--gripper-loss", "mse"]},
+  {"name": "mlp-raw-bce", "args": ["--features", "raw", "--gripper-loss", "bce"]},
+  {"name": "mlp-rel-mse", "args": ["--features", "rel", "--gripper-loss", "mse"]},
+  {"name": "mlp-rel-bce", "args": ["--features", "rel", "--gripper-loss", "bce"]}
+ ]}

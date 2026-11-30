@@ -1,0 +1,140 @@
+{
+ "runs": {
+  "20261114-115854_F-gru-h16-dec64-lr3e4-sum_seed0": {
+   "smooth10": {
+    "config": "F-gru-h16-dec64-lr3e4-sum",
+    "seed": 0,
+    "rule": "smooth10",
+    "epoch": 50,
+    "checkpoint": "experiments/5.router-confidence-network/10.training-round-9/train_runs/20261114-115854_F-gru-h16-dec64-lr3e4-sum_seed0/checkpoints/epoch_0050.pt",
+    "threshold": 0.07971720397472382,
+    "target_recall": 0.9,
+    "val_ap": 0.8815631727210936,
+    "val_rows": 366,
+    "val_positives": 106,
+    "val_recall_at_threshold": 0.9056603773584906,
+    "val_precision_at_threshold": 0.5748502994011976,
+    "val_flagged_at_threshold": 0.4562841530054645,
+    "device": "cpu",
+    "dataset_sha256": "13e0289c86620b073a430803fe279c6d1a584ccd27b615b88e6a8596c94fed9e",
+    "eval_v9": {
+     "threshold": 0.07972557842731476,
+     "ap": 0.8815869083802651,
+     "epoch": 50,
+     "threshold_abs_diff": 8.374452590942383e-06,
+     "ap_abs_diff": 2.3735659171464363e-05
+    },
+    "written": "2026-11-16T22:30:45"
+   }
+  },
+  "20261114-115854_F-gru-h16-dec64-lr3e4-sum_seed1": {
+   "smooth10": {
+    "config": "F-gru-h16-dec64-lr3e4-sum",
+    "seed": 1,
+    "rule": "smooth10",
+    "epoch": 30,
+    "checkpoint": "experiments/5.router-confidence-network/10.training-round-9/train_runs/20261114-115854_F-gru-h16-dec64-lr3e4-sum_seed1/checkpoints/epoch_0030.pt",
+    "threshold": 0.22534582018852234,
+    "target_recall": 0.9,
+    "val_ap": 0.89209634276573,
+    "val_rows": 366,
+    "val_positives": 106,
+    "val_recall_at_threshold": 0.9056603773584906,
+    "val_precision_at_threshold": 0.631578947368421,
+    "val_flagged_at_threshold": 0.41530054644808745,
+    "device": "cpu",
+    "dataset_sha256": "13e0289c86620b073a430803fe279c6d1a584ccd27b615b88e6a8596c94fed9e",
+    "eval_v9": {
+     "threshold": 0.2253776341676712,
+     "ap": 0.8921628570379272,
+     "epoch": 30,
+     "threshold_abs_diff": 3.1813979148864746e-05,
+     "ap_abs_diff": 6.651427219717121e-05
+    },
+    "written": "2026-11-16T22:30:45"
+   }
+  },
+  "20261114-115855_F-gru-h16-dec64-lr3e4-sum_seed2": {
+   "smooth10": {
+    "config": "F-gru-h16-dec64-lr3e4-sum",
+    "seed": 2,
+    "rule": "smooth10",
+    "epoch": 40,
+    "checkpoint": "experiments/5.router-confidence-network/10.training-round-9/train_runs/20261114-115855_F-gru-h16-dec64-lr3e4-sum_seed2/checkpoints/epoch_0040.pt",
+    "threshold": 0.20437923073768616,
+    "target_recall": 0.9,
+    "val_ap": 0.8847598393822556,
+    "val_rows": 366,
+    "val_positives": 106,
+    "val_recall_at_threshold": 0.9056603773584906,
+    "val_precision_at_threshold": 0.6956521739130435,
+    "val_flagged_at_threshold": 0.3770491803278688,
+    "device": "cpu",
+    "dataset_sha256": "13e0289c86620b073a430803fe279c6d1a584ccd27b615b88e6a8596c94fed9e",
+    "eval_v9": {
+     "threshold": 0.20451655983924866,
+     "ap": 0.8847809502973901,
+     "epoch": 40,
+     "threshold_abs_diff": 0.0001373291015625,
+     "ap_abs_diff": 2.1110915134570085e-05
+    },
+    "written": "2026-11-16T22:30:46"
+   }
+  },
+  "20261114-120130_F-gru-h16-dec64-lr3e4-sum_seed3": {
+   "smooth10": {
+    "config": "F-gru-h16-dec64-lr3e4-sum",
+    "seed": 3,
+    "rule": "smooth10",
+    "epoch": 40,
+    "checkpoint": "experiments/5.router-confidence-network/10.training-round-9/train_runs/20261114-120130_F-gru-h16-dec64-lr3e4-sum_seed3/checkpoints/epoch_0040.pt",
+    "threshold": 0.11076745390892029,
+    "target_recall": 0.9,
+    "val_ap": 0.8714412716683639,
+    "val_rows": 366,
+    "val_positives": 106,
+    "val_recall_at_threshold": 0.9150943396226415,
+    "val_precision_at_threshold": 0.5773809523809523,
+    "val_flagged_at_threshold": 0.45901639344262296,
+    "device": "cpu",
+    "dataset_sha256": "13e0289c86620b073a430803fe279c6d1a584ccd27b615b88e6a8596c94fed9e",
+    "eval_v9": {
+     "threshold": 0.11070950329303741,
+     "ap": 0.8714647766570627,
+     "epoch": 40,
+     "threshold_abs_diff": 5.7950615882873535e-05,
+     "ap_abs_diff": 2.3504988698741514e-05
+    },
+    "written": "2026-11-16T22:30:46"
+   }
+  },
+  "20261114-120130_F-gru-h16-dec64-lr3e4-sum_seed4": {
+   "smooth10": {
+    "config": "F-gru-h16-dec64-lr3e4-sum",
+    "seed": 4,
+    "rule": "smooth10",
+    "epoch": 30,
+    "checkpoint": "experiments/5.router-confidence-network/10.training-round-9/train_runs/20261114-120130_F-gru-h16-dec64-lr3e4-sum_seed4/checkpoints/epoch_0030.pt",
+    "threshold": 0.1484757661819458,
+    "target_recall": 0.9,
+    "val_ap": 0.8789804017114865,
+    "val_rows": 366,
+    "val_positives": 106,
+    "val_recall_at_threshold": 0.9150943396226415,
+    "val_precision_at_threshold": 0.5987654320987654,
+    "val_flagged_at_threshold": 0.4426229508196721,
+    "device": "cpu",
+    "dataset_sha256": "13e0289c86620b073a430803fe279c6d1a584ccd27b615b88e6a8596c94fed9e",
+    "eval_v9": {
+     "threshold": 0.14846321940422058,
+     "ap": 0.8789804017114865,
+     "epoch": 30,
+     "threshold_abs_diff": 1.2546777725219727e-05,
+     "ap_abs_diff": 0.0
+    },
+    "written": "2026-11-16T22:30:47"
+   }
+  }
+ },
+ "note": "thresholds of round 9 gate runs, reproduced by calibrate_gate.py from the validation split of dataset_v9_grasp.npz (test and held-out sets not read)"
+}

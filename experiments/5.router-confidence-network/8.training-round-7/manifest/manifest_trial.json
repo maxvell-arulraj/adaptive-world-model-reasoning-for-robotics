@@ -1,0 +1,5321 @@
+{
+ "name": "trial",
+ "generated": "20261112-212054",
+ "batch": 1,
+ "seed": 7,
+ "split_map": "split_v6",
+ "args": {
+  "name": "trial",
+  "splits": [
+   "train"
+  ],
+  "families": [
+   "pad_edge_grasp",
+   "corner_grasp",
+   "edge_twist_grasp",
+   "high_grasp",
+   "nudge_at_close",
+   "early_close",
+   "offcentre_close",
+   "pad_edge_grasp_stack",
+   "corner_grasp_stack",
+   "stack_release_offset",
+   "drop_during_carry"
+  ],
+  "per_family": [
+   8
+  ],
+  "allocation": null,
+  "levels": [
+   1,
+   2,
+   3,
+   2,
+   3
+  ],
+  "batch": 1,
+  "seed": 7,
+  "exclude_r7": [],
+  "rejected": [
+   "rejected_trial.json"
+  ]
+ },
+ "allocation": {
+  "train": {
+   "pad_edge_grasp": 8,
+   "corner_grasp": 8,
+   "edge_twist_grasp": 8,
+   "high_grasp": 8,
+   "nudge_at_close": 8,
+   "early_close": 8,
+   "offcentre_close": 8,
+   "pad_edge_grasp_stack": 8,
+   "corner_grasp_stack": 8,
+   "stack_release_offset": 8,
+   "drop_during_carry": 8
+  }
+ },
+ "levels": [
+  "nominal",
+  "mild",
+  "moderate",
+  "severe"
+ ],
+ "families": [
+  {
+   "family_id": "train-r7b1-pad_edge_grasp-43",
+   "split": "train",
+   "mechanism": "pad_edge_grasp",
+   "kind": "single",
+   "episodes": [
+    43
+   ],
+   "origin": "designed_r7",
+   "what": "cube at the edge of the finger pads",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-pad_edge_grasp-7",
+   "split": "train",
+   "mechanism": "pad_edge_grasp",
+   "kind": "single",
+   "episodes": [
+    7
+   ],
+   "origin": "designed_r7",
+   "what": "cube at the edge of the finger pads",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-pad_edge_grasp-33",
+   "split": "train",
+   "mechanism": "pad_edge_grasp",
+   "kind": "single",
+   "episodes": [
+    33
+   ],
+   "origin": "designed_r7",
+   "what": "cube at the edge of the finger pads",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-pad_edge_grasp-77",
+   "split": "train",
+   "mechanism": "pad_edge_grasp",
+   "kind": "single",
+   "episodes": [
+    77
+   ],
+   "origin": "designed_r7",
+   "what": "cube at the edge of the finger pads",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-pad_edge_grasp-56",
+   "split": "train",
+   "mechanism": "pad_edge_grasp",
+   "kind": "single",
+   "episodes": [
+    56
+   ],
+   "origin": "designed_r7",
+   "what": "cube at the edge of the finger pads",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-pad_edge_grasp-16",
+   "split": "train",
+   "mechanism": "pad_edge_grasp",
+   "kind": "single",
+   "episodes": [
+    16
+   ],
+   "origin": "designed_r7",
+   "what": "cube at the edge of the finger pads",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-pad_edge_grasp-45",
+   "split": "train",
+   "mechanism": "pad_edge_grasp",
+   "kind": "single",
+   "episodes": [
+    45
+   ],
+   "origin": "designed_r7",
+   "what": "cube at the edge of the finger pads",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-pad_edge_grasp-13",
+   "split": "train",
+   "mechanism": "pad_edge_grasp",
+   "kind": "single",
+   "episodes": [
+    13
+   ],
+   "origin": "designed_r7",
+   "what": "cube at the edge of the finger pads",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp-72",
+   "split": "train",
+   "mechanism": "corner_grasp",
+   "kind": "single",
+   "episodes": [
+    72
+   ],
+   "origin": "designed_r7",
+   "what": "gripper twisted against the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp-28",
+   "split": "train",
+   "mechanism": "corner_grasp",
+   "kind": "single",
+   "episodes": [
+    28
+   ],
+   "origin": "designed_r7",
+   "what": "gripper twisted against the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp-8",
+   "split": "train",
+   "mechanism": "corner_grasp",
+   "kind": "single",
+   "episodes": [
+    8
+   ],
+   "origin": "designed_r7",
+   "what": "gripper twisted against the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp-55",
+   "split": "train",
+   "mechanism": "corner_grasp",
+   "kind": "single",
+   "episodes": [
+    55
+   ],
+   "origin": "designed_r7",
+   "what": "gripper twisted against the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp-1",
+   "split": "train",
+   "mechanism": "corner_grasp",
+   "kind": "single",
+   "episodes": [
+    1
+   ],
+   "origin": "designed_r7",
+   "what": "gripper twisted against the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp-35",
+   "split": "train",
+   "mechanism": "corner_grasp",
+   "kind": "single",
+   "episodes": [
+    35
+   ],
+   "origin": "designed_r7",
+   "what": "gripper twisted against the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp-26",
+   "split": "train",
+   "mechanism": "corner_grasp",
+   "kind": "single",
+   "episodes": [
+    26
+   ],
+   "origin": "designed_r7",
+   "what": "gripper twisted against the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp-77",
+   "split": "train",
+   "mechanism": "corner_grasp",
+   "kind": "single",
+   "episodes": [
+    77
+   ],
+   "origin": "designed_r7",
+   "what": "gripper twisted against the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-edge_twist_grasp-30",
+   "split": "train",
+   "mechanism": "edge_twist_grasp",
+   "kind": "single",
+   "episodes": [
+    30
+   ],
+   "origin": "designed_r7",
+   "what": "edge offset and twist together",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-edge_twist_grasp-58",
+   "split": "train",
+   "mechanism": "edge_twist_grasp",
+   "kind": "single",
+   "episodes": [
+    58
+   ],
+   "origin": "designed_r7",
+   "what": "edge offset and twist together",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-edge_twist_grasp-46",
+   "split": "train",
+   "mechanism": "edge_twist_grasp",
+   "kind": "single",
+   "episodes": [
+    46
+   ],
+   "origin": "designed_r7",
+   "what": "edge offset and twist together",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-edge_twist_grasp-20",
+   "split": "train",
+   "mechanism": "edge_twist_grasp",
+   "kind": "single",
+   "episodes": [
+    20
+   ],
+   "origin": "designed_r7",
+   "what": "edge offset and twist together",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-edge_twist_grasp-69",
+   "split": "train",
+   "mechanism": "edge_twist_grasp",
+   "kind": "single",
+   "episodes": [
+    69
+   ],
+   "origin": "designed_r7",
+   "what": "edge offset and twist together",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-edge_twist_grasp-63",
+   "split": "train",
+   "mechanism": "edge_twist_grasp",
+   "kind": "single",
+   "episodes": [
+    63
+   ],
+   "origin": "designed_r7",
+   "what": "edge offset and twist together",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-edge_twist_grasp-7",
+   "split": "train",
+   "mechanism": "edge_twist_grasp",
+   "kind": "single",
+   "episodes": [
+    7
+   ],
+   "origin": "designed_r7",
+   "what": "edge offset and twist together",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-edge_twist_grasp-72",
+   "split": "train",
+   "mechanism": "edge_twist_grasp",
+   "kind": "single",
+   "episodes": [
+    72
+   ],
+   "origin": "designed_r7",
+   "what": "edge offset and twist together",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-high_grasp-56",
+   "split": "train",
+   "mechanism": "high_grasp",
+   "kind": "single",
+   "episodes": [
+    56
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too high on the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-high_grasp-27",
+   "split": "train",
+   "mechanism": "high_grasp",
+   "kind": "single",
+   "episodes": [
+    27
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too high on the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-high_grasp-55",
+   "split": "train",
+   "mechanism": "high_grasp",
+   "kind": "single",
+   "episodes": [
+    55
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too high on the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-high_grasp-33",
+   "split": "train",
+   "mechanism": "high_grasp",
+   "kind": "single",
+   "episodes": [
+    33
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too high on the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-high_grasp-1",
+   "split": "train",
+   "mechanism": "high_grasp",
+   "kind": "single",
+   "episodes": [
+    1
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too high on the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-high_grasp-69",
+   "split": "train",
+   "mechanism": "high_grasp",
+   "kind": "single",
+   "episodes": [
+    69
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too high on the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-high_grasp-70",
+   "split": "train",
+   "mechanism": "high_grasp",
+   "kind": "single",
+   "episodes": [
+    70
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too high on the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-high_grasp-22",
+   "split": "train",
+   "mechanism": "high_grasp",
+   "kind": "single",
+   "episodes": [
+    22
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too high on the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-nudge_at_close-26",
+   "split": "train",
+   "mechanism": "nudge_at_close",
+   "kind": "single",
+   "episodes": [
+    26
+   ],
+   "origin": "designed_r7",
+   "what": "cube shifted just after the close starts",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-nudge_at_close-77",
+   "split": "train",
+   "mechanism": "nudge_at_close",
+   "kind": "single",
+   "episodes": [
+    77
+   ],
+   "origin": "designed_r7",
+   "what": "cube shifted just after the close starts",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-nudge_at_close-61",
+   "split": "train",
+   "mechanism": "nudge_at_close",
+   "kind": "single",
+   "episodes": [
+    61
+   ],
+   "origin": "designed_r7",
+   "what": "cube shifted just after the close starts",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-nudge_at_close-29",
+   "split": "train",
+   "mechanism": "nudge_at_close",
+   "kind": "single",
+   "episodes": [
+    29
+   ],
+   "origin": "designed_r7",
+   "what": "cube shifted just after the close starts",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-nudge_at_close-97",
+   "split": "train",
+   "mechanism": "nudge_at_close",
+   "kind": "single",
+   "episodes": [
+    97
+   ],
+   "origin": "designed_r7",
+   "what": "cube shifted just after the close starts",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-nudge_at_close-40",
+   "split": "train",
+   "mechanism": "nudge_at_close",
+   "kind": "single",
+   "episodes": [
+    40
+   ],
+   "origin": "designed_r7",
+   "what": "cube shifted just after the close starts",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-nudge_at_close-45",
+   "split": "train",
+   "mechanism": "nudge_at_close",
+   "kind": "single",
+   "episodes": [
+    45
+   ],
+   "origin": "designed_r7",
+   "what": "cube shifted just after the close starts",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-nudge_at_close-21",
+   "split": "train",
+   "mechanism": "nudge_at_close",
+   "kind": "single",
+   "episodes": [
+    21
+   ],
+   "origin": "designed_r7",
+   "what": "cube shifted just after the close starts",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-early_close-30",
+   "split": "train",
+   "mechanism": "early_close",
+   "kind": "single",
+   "episodes": [
+    30
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too early, above the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-early_close-47",
+   "split": "train",
+   "mechanism": "early_close",
+   "kind": "single",
+   "episodes": [
+    47
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too early, above the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-early_close-22",
+   "split": "train",
+   "mechanism": "early_close",
+   "kind": "single",
+   "episodes": [
+    22
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too early, above the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-early_close-11",
+   "split": "train",
+   "mechanism": "early_close",
+   "kind": "single",
+   "episodes": [
+    11
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too early, above the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-early_close-56",
+   "split": "train",
+   "mechanism": "early_close",
+   "kind": "single",
+   "episodes": [
+    56
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too early, above the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-early_close-12",
+   "split": "train",
+   "mechanism": "early_close",
+   "kind": "single",
+   "episodes": [
+    12
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too early, above the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-early_close-1",
+   "split": "train",
+   "mechanism": "early_close",
+   "kind": "single",
+   "episodes": [
+    1
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too early, above the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-early_close-10",
+   "split": "train",
+   "mechanism": "early_close",
+   "kind": "single",
+   "episodes": [
+    10
+   ],
+   "origin": "designed_r7",
+   "what": "fingers close too early, above the cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-offcentre_close-43",
+   "split": "train",
+   "mechanism": "offcentre_close",
+   "kind": "single",
+   "episodes": [
+    43
+   ],
+   "origin": "designed_r7",
+   "what": "off-centre close in any direction",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-offcentre_close-45",
+   "split": "train",
+   "mechanism": "offcentre_close",
+   "kind": "single",
+   "episodes": [
+    45
+   ],
+   "origin": "designed_r7",
+   "what": "off-centre close in any direction",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-offcentre_close-12",
+   "split": "train",
+   "mechanism": "offcentre_close",
+   "kind": "single",
+   "episodes": [
+    12
+   ],
+   "origin": "designed_r7",
+   "what": "off-centre close in any direction",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-offcentre_close-30",
+   "split": "train",
+   "mechanism": "offcentre_close",
+   "kind": "single",
+   "episodes": [
+    30
+   ],
+   "origin": "designed_r7",
+   "what": "off-centre close in any direction",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-offcentre_close-56",
+   "split": "train",
+   "mechanism": "offcentre_close",
+   "kind": "single",
+   "episodes": [
+    56
+   ],
+   "origin": "designed_r7",
+   "what": "off-centre close in any direction",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-offcentre_close-2",
+   "split": "train",
+   "mechanism": "offcentre_close",
+   "kind": "single",
+   "episodes": [
+    2
+   ],
+   "origin": "designed_r7",
+   "what": "off-centre close in any direction",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-offcentre_close-10",
+   "split": "train",
+   "mechanism": "offcentre_close",
+   "kind": "single",
+   "episodes": [
+    10
+   ],
+   "origin": "designed_r7",
+   "what": "off-centre close in any direction",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-offcentre_close-64",
+   "split": "train",
+   "mechanism": "offcentre_close",
+   "kind": "single",
+   "episodes": [
+    64
+   ],
+   "origin": "designed_r7",
+   "what": "off-centre close in any direction",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-pad_edge_grasp_stack-16-11",
+   "split": "train",
+   "mechanism": "pad_edge_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    16,
+    11
+   ],
+   "origin": "designed_r7",
+   "what": "pad-edge grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-pad_edge_grasp_stack-80-8",
+   "split": "train",
+   "mechanism": "pad_edge_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    80,
+    8
+   ],
+   "origin": "designed_r7",
+   "what": "pad-edge grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-pad_edge_grasp_stack-21-78",
+   "split": "train",
+   "mechanism": "pad_edge_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    21,
+    78
+   ],
+   "origin": "designed_r7",
+   "what": "pad-edge grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-pad_edge_grasp_stack-72-43",
+   "split": "train",
+   "mechanism": "pad_edge_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    72,
+    43
+   ],
+   "origin": "designed_r7",
+   "what": "pad-edge grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-pad_edge_grasp_stack-27-16",
+   "split": "train",
+   "mechanism": "pad_edge_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    27,
+    16
+   ],
+   "origin": "designed_r7",
+   "what": "pad-edge grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-pad_edge_grasp_stack-64-2",
+   "split": "train",
+   "mechanism": "pad_edge_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    64,
+    2
+   ],
+   "origin": "designed_r7",
+   "what": "pad-edge grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-pad_edge_grasp_stack-38-27",
+   "split": "train",
+   "mechanism": "pad_edge_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    38,
+    27
+   ],
+   "origin": "designed_r7",
+   "what": "pad-edge grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-pad_edge_grasp_stack-41-63",
+   "split": "train",
+   "mechanism": "pad_edge_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    41,
+    63
+   ],
+   "origin": "designed_r7",
+   "what": "pad-edge grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp_stack-19-65",
+   "split": "train",
+   "mechanism": "corner_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    19,
+    65
+   ],
+   "origin": "designed_r7",
+   "what": "twisted grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp_stack-7-43",
+   "split": "train",
+   "mechanism": "corner_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    7,
+    43
+   ],
+   "origin": "designed_r7",
+   "what": "twisted grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp_stack-33-46",
+   "split": "train",
+   "mechanism": "corner_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    33,
+    46
+   ],
+   "origin": "designed_r7",
+   "what": "twisted grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp_stack-71-51",
+   "split": "train",
+   "mechanism": "corner_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    71,
+    51
+   ],
+   "origin": "designed_r7",
+   "what": "twisted grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp_stack-43-19",
+   "split": "train",
+   "mechanism": "corner_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    43,
+    19
+   ],
+   "origin": "designed_r7",
+   "what": "twisted grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp_stack-1-82",
+   "split": "train",
+   "mechanism": "corner_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    1,
+    82
+   ],
+   "origin": "designed_r7",
+   "what": "twisted grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp_stack-40-28",
+   "split": "train",
+   "mechanism": "corner_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    40,
+    28
+   ],
+   "origin": "designed_r7",
+   "what": "twisted grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-corner_grasp_stack-22-33",
+   "split": "train",
+   "mechanism": "corner_grasp_stack",
+   "kind": "two",
+   "episodes": [
+    22,
+    33
+   ],
+   "origin": "designed_r7",
+   "what": "twisted grasp on the second cube",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-stack_release_offset-72-96",
+   "split": "train",
+   "mechanism": "stack_release_offset",
+   "kind": "two",
+   "episodes": [
+    72,
+    96
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube that fell from the stack",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-stack_release_offset-46-29",
+   "split": "train",
+   "mechanism": "stack_release_offset",
+   "kind": "two",
+   "episodes": [
+    46,
+    29
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube that fell from the stack",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-stack_release_offset-64-75",
+   "split": "train",
+   "mechanism": "stack_release_offset",
+   "kind": "two",
+   "episodes": [
+    64,
+    75
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube that fell from the stack",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-stack_release_offset-16-38",
+   "split": "train",
+   "mechanism": "stack_release_offset",
+   "kind": "two",
+   "episodes": [
+    16,
+    38
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube that fell from the stack",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-stack_release_offset-27-81",
+   "split": "train",
+   "mechanism": "stack_release_offset",
+   "kind": "two",
+   "episodes": [
+    27,
+    81
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube that fell from the stack",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-stack_release_offset-33-20",
+   "split": "train",
+   "mechanism": "stack_release_offset",
+   "kind": "two",
+   "episodes": [
+    33,
+    20
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube that fell from the stack",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-stack_release_offset-29-39",
+   "split": "train",
+   "mechanism": "stack_release_offset",
+   "kind": "two",
+   "episodes": [
+    29,
+    39
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube that fell from the stack",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-stack_release_offset-36-78",
+   "split": "train",
+   "mechanism": "stack_release_offset",
+   "kind": "two",
+   "episodes": [
+    36,
+    78
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube that fell from the stack",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-drop_during_carry-75",
+   "split": "train",
+   "mechanism": "drop_during_carry",
+   "kind": "single",
+   "episodes": [
+    75
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube dropped during the carry",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-drop_during_carry-13",
+   "split": "train",
+   "mechanism": "drop_during_carry",
+   "kind": "single",
+   "episodes": [
+    13
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube dropped during the carry",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-drop_during_carry-15",
+   "split": "train",
+   "mechanism": "drop_during_carry",
+   "kind": "single",
+   "episodes": [
+    15
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube dropped during the carry",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-drop_during_carry-58",
+   "split": "train",
+   "mechanism": "drop_during_carry",
+   "kind": "single",
+   "episodes": [
+    58
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube dropped during the carry",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-drop_during_carry-2",
+   "split": "train",
+   "mechanism": "drop_during_carry",
+   "kind": "single",
+   "episodes": [
+    2
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube dropped during the carry",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-drop_during_carry-56",
+   "split": "train",
+   "mechanism": "drop_during_carry",
+   "kind": "single",
+   "episodes": [
+    56
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube dropped during the carry",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-drop_during_carry-1",
+   "split": "train",
+   "mechanism": "drop_during_carry",
+   "kind": "single",
+   "episodes": [
+    1
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube dropped during the carry",
+   "fresh_scene": true
+  },
+  {
+   "family_id": "train-r7b1-drop_during_carry-81",
+   "split": "train",
+   "mechanism": "drop_during_carry",
+   "kind": "single",
+   "episodes": [
+    81
+   ],
+   "origin": "designed_r7",
+   "what": "re-grasp of a cube dropped during the carry",
+   "fresh_scene": true
+  }
+ ],
+ "rollouts": [
+  {
+   "id": "train-r7b1-corner_grasp-72-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp-72",
+   "family": "corner_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    72
+   ],
+   "yaw": "none",
+   "seed": 997216063,
+   "params": {
+    "yaw_misalignment_deg": 32,
+    "scripted_close": true
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 32
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-corner_grasp_stack-19-65-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp_stack-19-65",
+   "family": "corner_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "two",
+   "episodes": [
+    19,
+    65
+   ],
+   "yaw": "none",
+   "seed": 1265159908,
+   "params": {
+    "yaw_misalignment_deg": 32,
+    "scripted_close": true
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 32
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-drop_during_carry-75-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-drop_during_carry-75",
+   "family": "drop_during_carry",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    75
+   ],
+   "yaw": "none",
+   "seed": 208404474,
+   "params": {
+    "open_steps": 2,
+    "distance_to_target_cm": 25
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "move above the target",
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ],
+      "target_xy_below": 25
+     },
+     "script": [
+      {
+       "op": "open",
+       "steps": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-early_close-30-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-early_close-30",
+   "family": "early_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    30
+   ],
+   "yaw": "geometric",
+   "seed": 119694118,
+   "params": {
+    "gap_cm": 2.2,
+    "push": 0.3,
+    "close_steps": 4,
+    "angle_deg": 15.4
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube_gap_below": 2.8000000000000003
+     },
+     "script": [
+      {
+       "op": "push",
+       "magnitude": 0.3,
+       "angle_deg": 15.4,
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-edge_twist_grasp-30-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-edge_twist_grasp-30",
+   "family": "edge_twist_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    30
+   ],
+   "yaw": "none",
+   "seed": 862175487,
+   "params": {
+    "yaw_misalignment_deg": 28,
+    "offset_cm": 1.4,
+    "angle_from_gripper_yaw_deg": 180
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 28
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.4,
+       "angle_deg": 180,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-high_grasp-56-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-high_grasp-56",
+   "family": "high_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    56
+   ],
+   "yaw": "geometric",
+   "seed": 1336750295,
+   "params": {
+    "grasp_height_offset_cm": 1.3,
+    "offset_cm": 0.6,
+    "angle_deg": 224.9
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 0.6,
+       "angle_deg": 224.9,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "move",
+       "action": [
+        0,
+        0,
+        0.6190476190476191
+       ],
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-nudge_at_close-26-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-nudge_at_close-26",
+   "family": "nudge_at_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    26
+   ],
+   "yaw": "geometric",
+   "seed": 1077406903,
+   "params": {
+    "shift_cm": 1.8,
+    "close_steps_before": 2,
+    "angle_from_gripper_yaw_deg": 188.2
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.8,
+       "angle_deg": 188.2,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-offcentre_close-43-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-offcentre_close-43",
+   "family": "offcentre_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    43
+   ],
+   "yaw": "geometric",
+   "seed": 505786945,
+   "params": {
+    "offset_cm": 1.5,
+    "scripted_close_steps": 3,
+    "angle_deg": 3.9
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.5,
+       "angle_deg": 3.9,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp-43-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp-43",
+   "family": "pad_edge_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    43
+   ],
+   "yaw": "none",
+   "seed": 1585670830,
+   "params": {
+    "offset_cm": 1.0,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.0,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp_stack-16-11-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp_stack-16-11",
+   "family": "pad_edge_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "two",
+   "episodes": [
+    16,
+    11
+   ],
+   "yaw": "none",
+   "seed": 1016044344,
+   "params": {
+    "offset_cm": 1.6,
+    "angle_from_gripper_yaw_deg": 180
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.6,
+       "angle_deg": 180,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-stack_release_offset-72-96-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-stack_release_offset-72-96",
+   "family": "stack_release_offset",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "two",
+   "episodes": [
+    72,
+    96
+   ],
+   "yaw": "none",
+   "seed": 1524932650,
+   "params": {
+    "offset_cm": 2.3,
+    "angle_deg": 204.6
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "cube": 2,
+      "phase": [
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "target",
+       "r_cm": 2.3,
+       "angle_deg": 204.6,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "lower_until_rest"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-corner_grasp-28-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp-28",
+   "family": "corner_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    28
+   ],
+   "yaw": "none",
+   "seed": 193790860,
+   "params": {
+    "yaw_misalignment_deg": 43,
+    "scripted_close": false
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 43
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-corner_grasp_stack-7-43-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp_stack-7-43",
+   "family": "corner_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "two",
+   "episodes": [
+    7,
+    43
+   ],
+   "yaw": "none",
+   "seed": 1788934213,
+   "params": {
+    "yaw_misalignment_deg": 43,
+    "scripted_close": true
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 43
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-drop_during_carry-13-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-drop_during_carry-13",
+   "family": "drop_during_carry",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    13
+   ],
+   "yaw": "none",
+   "seed": 439515480,
+   "params": {
+    "open_steps": 3,
+    "distance_to_target_cm": 8
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "move above the target",
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ],
+      "target_xy_below": 8
+     },
+     "script": [
+      {
+       "op": "open",
+       "steps": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-early_close-47-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-early_close-47",
+   "family": "early_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    47
+   ],
+   "yaw": "geometric",
+   "seed": 2007336261,
+   "params": {
+    "gap_cm": 3.0,
+    "push": 0.5,
+    "close_steps": 5,
+    "angle_deg": 135.4
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube_gap_below": 3.6
+     },
+     "script": [
+      {
+       "op": "push",
+       "magnitude": 0.5,
+       "angle_deg": 135.4,
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-edge_twist_grasp-58-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-edge_twist_grasp-58",
+   "family": "edge_twist_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    58
+   ],
+   "yaw": "none",
+   "seed": 1035227172,
+   "params": {
+    "yaw_misalignment_deg": 22,
+    "offset_cm": 1.2,
+    "angle_from_gripper_yaw_deg": 180
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 22
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.2,
+       "angle_deg": 180,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-high_grasp-27-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-high_grasp-27",
+   "family": "high_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    27
+   ],
+   "yaw": "geometric",
+   "seed": 1093697538,
+   "params": {
+    "grasp_height_offset_cm": 1.7,
+    "offset_cm": 0.8,
+    "angle_deg": 99.2
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 0.8,
+       "angle_deg": 99.2,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "move",
+       "action": [
+        0,
+        0,
+        0.8095238095238094
+       ],
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-nudge_at_close-77-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-nudge_at_close-77",
+   "family": "nudge_at_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    77
+   ],
+   "yaw": "none",
+   "seed": 55841332,
+   "params": {
+    "shift_cm": 0.8,
+    "close_steps_before": 1,
+    "angle_from_gripper_yaw_deg": 16.8
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 1
+      },
+      {
+       "op": "nudge",
+       "r_cm": 0.8,
+       "angle_deg": 16.8,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-offcentre_close-45-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-offcentre_close-45",
+   "family": "offcentre_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    45
+   ],
+   "yaw": "geometric",
+   "seed": 546220315,
+   "params": {
+    "offset_cm": 2.2,
+    "scripted_close_steps": 0,
+    "angle_deg": 6.0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 2.2,
+       "angle_deg": 6.0,
+       "tol_cm": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp-7-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp-7",
+   "family": "pad_edge_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    7
+   ],
+   "yaw": "none",
+   "seed": 287627036,
+   "params": {
+    "offset_cm": 1.3,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.3,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp_stack-80-8-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp_stack-80-8",
+   "family": "pad_edge_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "two",
+   "episodes": [
+    80,
+    8
+   ],
+   "yaw": "none",
+   "seed": 1319843409,
+   "params": {
+    "offset_cm": 1.3,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.3,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-stack_release_offset-46-29-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-stack_release_offset-46-29",
+   "family": "stack_release_offset",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "two",
+   "episodes": [
+    46,
+    29
+   ],
+   "yaw": "geometric",
+   "seed": 1195545996,
+   "params": {
+    "offset_cm": 1.3,
+    "angle_deg": 142.3
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "cube": 2,
+      "phase": [
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "target",
+       "r_cm": 1.3,
+       "angle_deg": 142.3,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "lower_until_rest"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-corner_grasp-8-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp-8",
+   "family": "corner_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    8
+   ],
+   "yaw": "none",
+   "seed": 1011745138,
+   "params": {
+    "yaw_misalignment_deg": 32,
+    "scripted_close": true
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 32
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-corner_grasp_stack-33-46-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp_stack-33-46",
+   "family": "corner_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "two",
+   "episodes": [
+    33,
+    46
+   ],
+   "yaw": "none",
+   "seed": 1379099093,
+   "params": {
+    "yaw_misalignment_deg": 20,
+    "scripted_close": false
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-drop_during_carry-15-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-drop_during_carry-15",
+   "family": "drop_during_carry",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    15
+   ],
+   "yaw": "none",
+   "seed": 544394937,
+   "params": {
+    "open_steps": 4,
+    "distance_to_target_cm": 15
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "move above the target",
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ],
+      "target_xy_below": 15
+     },
+     "script": [
+      {
+       "op": "open",
+       "steps": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-early_close-22-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-early_close-22",
+   "family": "early_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    22
+   ],
+   "yaw": "geometric",
+   "seed": 574320210,
+   "params": {
+    "gap_cm": 4.0,
+    "push": 0.75,
+    "close_steps": 6,
+    "angle_deg": 330.8
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube_gap_below": 4.6
+     },
+     "script": [
+      {
+       "op": "push",
+       "magnitude": 0.75,
+       "angle_deg": 330.8,
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-edge_twist_grasp-46-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-edge_twist_grasp-46",
+   "family": "edge_twist_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    46
+   ],
+   "yaw": "none",
+   "seed": 549342996,
+   "params": {
+    "yaw_misalignment_deg": 28,
+    "offset_cm": 1.4,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 28
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.4,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-high_grasp-55-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-high_grasp-55",
+   "family": "high_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    55
+   ],
+   "yaw": "geometric",
+   "seed": 1168457163,
+   "params": {
+    "grasp_height_offset_cm": 0.9,
+    "offset_cm": 0.4,
+    "angle_deg": 209.2
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 0.4,
+       "angle_deg": 209.2,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "move",
+       "action": [
+        0,
+        0,
+        0.42857142857142855
+       ],
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-nudge_at_close-61-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-nudge_at_close-61",
+   "family": "nudge_at_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    61
+   ],
+   "yaw": "none",
+   "seed": 1737337764,
+   "params": {
+    "shift_cm": 1.3,
+    "close_steps_before": 2,
+    "angle_from_gripper_yaw_deg": 166.1
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.3,
+       "angle_deg": 166.1,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-offcentre_close-12-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-offcentre_close-12",
+   "family": "offcentre_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    12
+   ],
+   "yaw": "geometric",
+   "seed": 406836590,
+   "params": {
+    "offset_cm": 1.5,
+    "scripted_close_steps": 0,
+    "angle_deg": 68.2
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.5,
+       "angle_deg": 68.2,
+       "tol_cm": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp-33-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp-33",
+   "family": "pad_edge_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    33
+   ],
+   "yaw": "none",
+   "seed": 1924067799,
+   "params": {
+    "offset_cm": 1.6,
+    "angle_from_gripper_yaw_deg": 180
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.6,
+       "angle_deg": 180,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp_stack-21-78-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp_stack-21-78",
+   "family": "pad_edge_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "two",
+   "episodes": [
+    21,
+    78
+   ],
+   "yaw": "none",
+   "seed": 1758632687,
+   "params": {
+    "offset_cm": 1.6,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.6,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-stack_release_offset-64-75-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-stack_release_offset-64-75",
+   "family": "stack_release_offset",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "two",
+   "episodes": [
+    64,
+    75
+   ],
+   "yaw": "geometric",
+   "seed": 1109477980,
+   "params": {
+    "offset_cm": 1.8,
+    "angle_deg": 330.5
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "cube": 2,
+      "phase": [
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "target",
+       "r_cm": 1.8,
+       "angle_deg": 330.5,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "lower_until_rest"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-corner_grasp-55-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp-55",
+   "family": "corner_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    55
+   ],
+   "yaw": "none",
+   "seed": 383895454,
+   "params": {
+    "yaw_misalignment_deg": 43,
+    "scripted_close": true
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 43
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-corner_grasp_stack-71-51-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp_stack-71-51",
+   "family": "corner_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "two",
+   "episodes": [
+    71,
+    51
+   ],
+   "yaw": "none",
+   "seed": 1910823819,
+   "params": {
+    "yaw_misalignment_deg": 32,
+    "scripted_close": true
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 32
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-drop_during_carry-58-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-drop_during_carry-58",
+   "family": "drop_during_carry",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    58
+   ],
+   "yaw": "geometric",
+   "seed": 1582260404,
+   "params": {
+    "open_steps": 3,
+    "distance_to_target_cm": 15
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "move above the target",
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ],
+      "target_xy_below": 15
+     },
+     "script": [
+      {
+       "op": "open",
+       "steps": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-early_close-11-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-early_close-11",
+   "family": "early_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    11
+   ],
+   "yaw": "geometric",
+   "seed": 550311568,
+   "params": {
+    "gap_cm": 3.0,
+    "push": 0.5,
+    "close_steps": 5,
+    "angle_deg": 189.0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube_gap_below": 3.6
+     },
+     "script": [
+      {
+       "op": "push",
+       "magnitude": 0.5,
+       "angle_deg": 189.0,
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-edge_twist_grasp-20-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-edge_twist_grasp-20",
+   "family": "edge_twist_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    20
+   ],
+   "yaw": "none",
+   "seed": 1891100321,
+   "params": {
+    "yaw_misalignment_deg": 15,
+    "offset_cm": 0.9,
+    "angle_from_gripper_yaw_deg": 180
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 15
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 0.9,
+       "angle_deg": 180,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-high_grasp-33-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-high_grasp-33",
+   "family": "high_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    33
+   ],
+   "yaw": "geometric",
+   "seed": 194348556,
+   "params": {
+    "grasp_height_offset_cm": 1.3,
+    "offset_cm": 0.6,
+    "angle_deg": 168.2
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 0.6,
+       "angle_deg": 168.2,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "move",
+       "action": [
+        0,
+        0,
+        0.6190476190476191
+       ],
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-nudge_at_close-29-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-nudge_at_close-29",
+   "family": "nudge_at_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    29
+   ],
+   "yaw": "geometric",
+   "seed": 234848507,
+   "params": {
+    "shift_cm": 1.8,
+    "close_steps_before": 2,
+    "angle_from_gripper_yaw_deg": 202.9
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.8,
+       "angle_deg": 202.9,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-offcentre_close-30-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-offcentre_close-30",
+   "family": "offcentre_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    30
+   ],
+   "yaw": "none",
+   "seed": 662842405,
+   "params": {
+    "offset_cm": 2.2,
+    "scripted_close_steps": 3,
+    "angle_deg": 274.9
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 2.2,
+       "angle_deg": 274.9,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp-77-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp-77",
+   "family": "pad_edge_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    77
+   ],
+   "yaw": "none",
+   "seed": 663509258,
+   "params": {
+    "offset_cm": 1.3,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.3,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp_stack-72-43-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp_stack-72-43",
+   "family": "pad_edge_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "two",
+   "episodes": [
+    72,
+    43
+   ],
+   "yaw": "none",
+   "seed": 453650234,
+   "params": {
+    "offset_cm": 1.0,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.0,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-stack_release_offset-16-38-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-stack_release_offset-16-38",
+   "family": "stack_release_offset",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "two",
+   "episodes": [
+    16,
+    38
+   ],
+   "yaw": "geometric",
+   "seed": 1139926146,
+   "params": {
+    "offset_cm": 2.3,
+    "angle_deg": 356.2
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "cube": 2,
+      "phase": [
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "target",
+       "r_cm": 2.3,
+       "angle_deg": 356.2,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "lower_until_rest"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-corner_grasp-1-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp-1",
+   "family": "corner_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    1
+   ],
+   "yaw": "none",
+   "seed": 838579173,
+   "params": {
+    "yaw_misalignment_deg": 20,
+    "scripted_close": false
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-corner_grasp_stack-43-19-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp_stack-43-19",
+   "family": "corner_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "two",
+   "episodes": [
+    43,
+    19
+   ],
+   "yaw": "none",
+   "seed": 1185330374,
+   "params": {
+    "yaw_misalignment_deg": 43,
+    "scripted_close": true
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 43
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-drop_during_carry-2-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-drop_during_carry-2",
+   "family": "drop_during_carry",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    2
+   ],
+   "yaw": "geometric",
+   "seed": 1646866814,
+   "params": {
+    "open_steps": 4,
+    "distance_to_target_cm": 4
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "move above the target",
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ],
+      "target_xy_below": 4
+     },
+     "script": [
+      {
+       "op": "open",
+       "steps": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-early_close-56-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-early_close-56",
+   "family": "early_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    56
+   ],
+   "yaw": "geometric",
+   "seed": 1057140793,
+   "params": {
+    "gap_cm": 4.0,
+    "push": 0.75,
+    "close_steps": 6,
+    "angle_deg": 66.2
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube_gap_below": 4.6
+     },
+     "script": [
+      {
+       "op": "push",
+       "magnitude": 0.75,
+       "angle_deg": 66.2,
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-edge_twist_grasp-69-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-edge_twist_grasp-69",
+   "family": "edge_twist_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    69
+   ],
+   "yaw": "none",
+   "seed": 1851707465,
+   "params": {
+    "yaw_misalignment_deg": 22,
+    "offset_cm": 1.2,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 22
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.2,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-high_grasp-1-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-high_grasp-1",
+   "family": "high_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    1
+   ],
+   "yaw": "geometric",
+   "seed": 2028056216,
+   "params": {
+    "grasp_height_offset_cm": 1.7,
+    "offset_cm": 0.8,
+    "angle_deg": 339.6
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 0.8,
+       "angle_deg": 339.6,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "move",
+       "action": [
+        0,
+        0,
+        0.8095238095238094
+       ],
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-nudge_at_close-97-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-nudge_at_close-97",
+   "family": "nudge_at_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    97
+   ],
+   "yaw": "geometric",
+   "seed": 978029381,
+   "params": {
+    "shift_cm": 1.3,
+    "close_steps_before": 2,
+    "angle_from_gripper_yaw_deg": 203.9
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.3,
+       "angle_deg": 203.9,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-offcentre_close-56-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-offcentre_close-56",
+   "family": "offcentre_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    56
+   ],
+   "yaw": "geometric",
+   "seed": 1495922937,
+   "params": {
+    "offset_cm": 0.9,
+    "scripted_close_steps": 0,
+    "angle_deg": 356.3
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 0.9,
+       "angle_deg": 356.3,
+       "tol_cm": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp-56-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp-56",
+   "family": "pad_edge_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    56
+   ],
+   "yaw": "none",
+   "seed": 1524973411,
+   "params": {
+    "offset_cm": 1.6,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.6,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp_stack-27-16-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp_stack-27-16",
+   "family": "pad_edge_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "two",
+   "episodes": [
+    27,
+    16
+   ],
+   "yaw": "none",
+   "seed": 1772395397,
+   "params": {
+    "offset_cm": 1.3,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.3,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-stack_release_offset-27-81-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-stack_release_offset-27-81",
+   "family": "stack_release_offset",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "two",
+   "episodes": [
+    27,
+    81
+   ],
+   "yaw": "none",
+   "seed": 513533205,
+   "params": {
+    "offset_cm": 1.8,
+    "angle_deg": 266.7
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "cube": 2,
+      "phase": [
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "target",
+       "r_cm": 1.8,
+       "angle_deg": 266.7,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "lower_until_rest"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-corner_grasp-35-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp-35",
+   "family": "corner_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    35
+   ],
+   "yaw": "none",
+   "seed": 1330191754,
+   "params": {
+    "yaw_misalignment_deg": 32,
+    "scripted_close": false
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 32
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-corner_grasp_stack-1-82-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp_stack-1-82",
+   "family": "corner_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "two",
+   "episodes": [
+    1,
+    82
+   ],
+   "yaw": "none",
+   "seed": 1272251103,
+   "params": {
+    "yaw_misalignment_deg": 32,
+    "scripted_close": true
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 32
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-drop_during_carry-56-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-drop_during_carry-56",
+   "family": "drop_during_carry",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    56
+   ],
+   "yaw": "geometric",
+   "seed": 409959909,
+   "params": {
+    "open_steps": 2,
+    "distance_to_target_cm": 15
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "move above the target",
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ],
+      "target_xy_below": 15
+     },
+     "script": [
+      {
+       "op": "open",
+       "steps": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-early_close-12-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-early_close-12",
+   "family": "early_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    12
+   ],
+   "yaw": "geometric",
+   "seed": 1882650783,
+   "params": {
+    "gap_cm": 2.2,
+    "push": 0.3,
+    "close_steps": 4,
+    "angle_deg": 29.8
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube_gap_below": 2.8000000000000003
+     },
+     "script": [
+      {
+       "op": "push",
+       "magnitude": 0.3,
+       "angle_deg": 29.8,
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-edge_twist_grasp-63-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-edge_twist_grasp-63",
+   "family": "edge_twist_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    63
+   ],
+   "yaw": "none",
+   "seed": 299022618,
+   "params": {
+    "yaw_misalignment_deg": 28,
+    "offset_cm": 1.4,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 28
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.4,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-high_grasp-69-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-high_grasp-69",
+   "family": "high_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    69
+   ],
+   "yaw": "geometric",
+   "seed": 1609688914,
+   "params": {
+    "grasp_height_offset_cm": 1.3,
+    "offset_cm": 0.6,
+    "angle_deg": 226.1
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 0.6,
+       "angle_deg": 226.1,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "move",
+       "action": [
+        0,
+        0,
+        0.6190476190476191
+       ],
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-nudge_at_close-40-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-nudge_at_close-40",
+   "family": "nudge_at_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    40
+   ],
+   "yaw": "geometric",
+   "seed": 2068324696,
+   "params": {
+    "shift_cm": 1.8,
+    "close_steps_before": 2,
+    "angle_from_gripper_yaw_deg": -26.2
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.8,
+       "angle_deg": -26.2,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-offcentre_close-2-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-offcentre_close-2",
+   "family": "offcentre_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    2
+   ],
+   "yaw": "none",
+   "seed": 155388722,
+   "params": {
+    "offset_cm": 1.5,
+    "scripted_close_steps": 0,
+    "angle_deg": 83.6
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.5,
+       "angle_deg": 83.6,
+       "tol_cm": 0.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp-16-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp-16",
+   "family": "pad_edge_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    16
+   ],
+   "yaw": "none",
+   "seed": 1496092338,
+   "params": {
+    "offset_cm": 1.0,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.0,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp_stack-64-2-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp_stack-64-2",
+   "family": "pad_edge_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "two",
+   "episodes": [
+    64,
+    2
+   ],
+   "yaw": "none",
+   "seed": 254034238,
+   "params": {
+    "offset_cm": 1.6,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.6,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-stack_release_offset-33-20-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-stack_release_offset-33-20",
+   "family": "stack_release_offset",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "two",
+   "episodes": [
+    33,
+    20
+   ],
+   "yaw": "geometric",
+   "seed": 1933667037,
+   "params": {
+    "offset_cm": 2.3,
+    "angle_deg": 328.3
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "cube": 2,
+      "phase": [
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "target",
+       "r_cm": 2.3,
+       "angle_deg": 328.3,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "lower_until_rest"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-corner_grasp-26-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp-26",
+   "family": "corner_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    26
+   ],
+   "yaw": "none",
+   "seed": 167418587,
+   "params": {
+    "yaw_misalignment_deg": 43,
+    "scripted_close": true
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 43
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-corner_grasp_stack-40-28-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp_stack-40-28",
+   "family": "corner_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "two",
+   "episodes": [
+    40,
+    28
+   ],
+   "yaw": "none",
+   "seed": 991568862,
+   "params": {
+    "yaw_misalignment_deg": 43,
+    "scripted_close": false
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 43
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-drop_during_carry-1-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-drop_during_carry-1",
+   "family": "drop_during_carry",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    1
+   ],
+   "yaw": "none",
+   "seed": 2114877942,
+   "params": {
+    "open_steps": 3,
+    "distance_to_target_cm": 25
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "move above the target",
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ],
+      "target_xy_below": 25
+     },
+     "script": [
+      {
+       "op": "open",
+       "steps": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-early_close-1-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-early_close-1",
+   "family": "early_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    1
+   ],
+   "yaw": "geometric",
+   "seed": 1046850860,
+   "params": {
+    "gap_cm": 3.0,
+    "push": 0.5,
+    "close_steps": 5,
+    "angle_deg": 277.7
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube_gap_below": 3.6
+     },
+     "script": [
+      {
+       "op": "push",
+       "magnitude": 0.5,
+       "angle_deg": 277.7,
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-edge_twist_grasp-7-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-edge_twist_grasp-7",
+   "family": "edge_twist_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    7
+   ],
+   "yaw": "none",
+   "seed": 1445802867,
+   "params": {
+    "yaw_misalignment_deg": 22,
+    "offset_cm": 1.2,
+    "angle_from_gripper_yaw_deg": 180
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 22
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.2,
+       "angle_deg": 180,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-high_grasp-70-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-high_grasp-70",
+   "family": "high_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    70
+   ],
+   "yaw": "geometric",
+   "seed": 592145542,
+   "params": {
+    "grasp_height_offset_cm": 1.7,
+    "offset_cm": 0.8,
+    "angle_deg": 42.8
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 0.8,
+       "angle_deg": 42.8,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "move",
+       "action": [
+        0,
+        0,
+        0.8095238095238094
+       ],
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-nudge_at_close-45-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-nudge_at_close-45",
+   "family": "nudge_at_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    45
+   ],
+   "yaw": "geometric",
+   "seed": 633744270,
+   "params": {
+    "shift_cm": 0.8,
+    "close_steps_before": 1,
+    "angle_from_gripper_yaw_deg": -5.7
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 1
+      },
+      {
+       "op": "nudge",
+       "r_cm": 0.8,
+       "angle_deg": -5.7,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-offcentre_close-10-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-offcentre_close-10",
+   "family": "offcentre_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    10
+   ],
+   "yaw": "none",
+   "seed": 326163344,
+   "params": {
+    "offset_cm": 2.2,
+    "scripted_close_steps": 3,
+    "angle_deg": 191.3
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 2.2,
+       "angle_deg": 191.3,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp-45-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp-45",
+   "family": "pad_edge_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    45
+   ],
+   "yaw": "none",
+   "seed": 1560265582,
+   "params": {
+    "offset_cm": 1.3,
+    "angle_from_gripper_yaw_deg": 180
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.3,
+       "angle_deg": 180,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp_stack-38-27-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp_stack-38-27",
+   "family": "pad_edge_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "two",
+   "episodes": [
+    38,
+    27
+   ],
+   "yaw": "none",
+   "seed": 313800852,
+   "params": {
+    "offset_cm": 1.3,
+    "angle_from_gripper_yaw_deg": 180
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.3,
+       "angle_deg": 180,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-stack_release_offset-29-39-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-stack_release_offset-29-39",
+   "family": "stack_release_offset",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "two",
+   "episodes": [
+    29,
+    39
+   ],
+   "yaw": "none",
+   "seed": 909347316,
+   "params": {
+    "offset_cm": 1.3,
+    "angle_deg": 139.7
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "cube": 2,
+      "phase": [
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "target",
+       "r_cm": 1.3,
+       "angle_deg": 139.7,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "lower_until_rest"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-corner_grasp-77-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp-77",
+   "family": "corner_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    77
+   ],
+   "yaw": "none",
+   "seed": 1445172274,
+   "params": {
+    "yaw_misalignment_deg": 32,
+    "scripted_close": false
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 32
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-corner_grasp_stack-22-33-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-corner_grasp_stack-22-33",
+   "family": "corner_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "two",
+   "episodes": [
+    22,
+    33
+   ],
+   "yaw": "none",
+   "seed": 1384085823,
+   "params": {
+    "yaw_misalignment_deg": 20,
+    "scripted_close": false
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-drop_during_carry-81-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-drop_during_carry-81",
+   "family": "drop_during_carry",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    81
+   ],
+   "yaw": "geometric",
+   "seed": 156366689,
+   "params": {
+    "open_steps": 4,
+    "distance_to_target_cm": 4
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "move above the target",
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ],
+      "target_xy_below": 4
+     },
+     "script": [
+      {
+       "op": "open",
+       "steps": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-early_close-10-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-early_close-10",
+   "family": "early_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    10
+   ],
+   "yaw": "geometric",
+   "seed": 658781945,
+   "params": {
+    "gap_cm": 4.0,
+    "push": 0.75,
+    "close_steps": 6,
+    "angle_deg": 306.4
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube_gap_below": 4.6
+     },
+     "script": [
+      {
+       "op": "push",
+       "magnitude": 0.75,
+       "angle_deg": 306.4,
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-edge_twist_grasp-72-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-edge_twist_grasp-72",
+   "family": "edge_twist_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    72
+   ],
+   "yaw": "none",
+   "seed": 264786970,
+   "params": {
+    "yaw_misalignment_deg": 28,
+    "offset_cm": 1.4,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 28
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.4,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-high_grasp-22-L1r0",
+   "split": "train",
+   "family_id": "train-r7b1-high_grasp-22",
+   "family": "high_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    22
+   ],
+   "yaw": "geometric",
+   "seed": 1404252966,
+   "params": {
+    "grasp_height_offset_cm": 0.9,
+    "offset_cm": 0.4,
+    "angle_deg": 101.5
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 0.4,
+       "angle_deg": 101.5,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "move",
+       "action": [
+        0,
+        0,
+        0.42857142857142855
+       ],
+       "steps": 1
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-nudge_at_close-21-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-nudge_at_close-21",
+   "family": "nudge_at_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    21
+   ],
+   "yaw": "geometric",
+   "seed": 1409855484,
+   "params": {
+    "shift_cm": 1.3,
+    "close_steps_before": 2,
+    "angle_from_gripper_yaw_deg": 168.9
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.3,
+       "angle_deg": 168.9,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-offcentre_close-64-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-offcentre_close-64",
+   "family": "offcentre_close",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    64
+   ],
+   "yaw": "geometric",
+   "seed": 1580547282,
+   "params": {
+    "offset_cm": 1.5,
+    "scripted_close_steps": 3,
+    "angle_deg": 266.3
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.5,
+       "angle_deg": 266.3,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp-13-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp-13",
+   "family": "pad_edge_grasp",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    13
+   ],
+   "yaw": "none",
+   "seed": 960186556,
+   "params": {
+    "offset_cm": 1.6,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.6,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-pad_edge_grasp_stack-41-63-L3r0",
+   "split": "train",
+   "family_id": "train-r7b1-pad_edge_grasp_stack-41-63",
+   "family": "pad_edge_grasp_stack",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "severe",
+   "kind": "two",
+   "episodes": [
+    41,
+    63
+   ],
+   "yaw": "none",
+   "seed": 1061699307,
+   "params": {
+    "offset_cm": 1.6,
+    "angle_from_gripper_yaw_deg": 0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ],
+      "cube": 2
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.6,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r7b1-stack_release_offset-36-78-L2r0",
+   "split": "train",
+   "family_id": "train-r7b1-stack_release_offset-36-78",
+   "family": "stack_release_offset",
+   "category": "grasping",
+   "origin": "designed_r7",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "two",
+   "episodes": [
+    36,
+    78
+   ],
+   "yaw": "geometric",
+   "seed": 774221295,
+   "params": {
+    "offset_cm": 1.8,
+    "angle_deg": 241.0
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "cube": 2,
+      "phase": [
+       "lower the cube onto the target"
+      ],
+      "fingers": [
+       "holding"
+      ]
+     },
+     "script": [
+      {
+       "op": "servo",
+       "ref": "target",
+       "r_cm": 1.8,
+       "angle_deg": 241.0,
+       "tol_cm": 0.15
+      },
+      {
+       "op": "lower_until_rest"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

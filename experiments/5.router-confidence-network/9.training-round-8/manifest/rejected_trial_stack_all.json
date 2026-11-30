@@ -1,0 +1,12 @@
+[
+ {
+  "split": "train",
+  "family": "edge_twist_repeat_stack",
+  "episodes": [
+   27,
+   96
+  ],
+  "variant": "train-r8b1-edge_twist_repeat_stack-27-96-L3r0",
+  "stop": "setup_not_reached"
+ }
+]

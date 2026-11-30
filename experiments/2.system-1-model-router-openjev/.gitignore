@@ -1,0 +1,13 @@
+# Generated outputs of the OpenJev router experiment. The scripts recreate them (see README.md).
+
+# Expert records of the stage 8 replay (extract_episode.py), read by the closed loops and the router loop
+tests/8.test_episode_replay/episode-*_steps.json
+tests/8.test_episode_replay/holdout/
+
+# Replay results, closed-loop runs and frames, simulator checks, logs
+tests/8.test_episode_replay/test_episode_replay_*.json
+tests/9.test_closed_loop/1.classic_episode_setup/check_simulator_*
+runs/
+*.png
+*.log
+*.out

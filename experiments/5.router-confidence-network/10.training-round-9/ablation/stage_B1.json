@@ -1,0 +1,8 @@
+{"stage": "B1", "seeds": [0, 1, 2], "common": ["--epochs", "400", "--model", "gru", "--type-weights"],
+ "configs": [
+  {"name": "B1-gru-h4",  "args": ["--history-len", "4"]},
+  {"name": "B1-gru-h12", "args": ["--history-len", "12"]},
+  {"name": "B1-gru-h16", "args": ["--history-len", "16"]},
+  {"name": "B1-gru-h24", "args": ["--history-len", "24"]},
+  {"name": "B1-gru-h32", "args": ["--history-len", "32"]}
+ ]}

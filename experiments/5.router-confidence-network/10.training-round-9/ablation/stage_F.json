@@ -1,0 +1,7 @@
+{"stage": "F", "seeds": [0, 1, 2, 3, 4], "common": ["--epochs", "600", "--type-weights"],
+ "configs": [
+  {"name": "F-gru-h16-dec64-sum",       "args": ["--model", "gru", "--history-len", "16", "--hidden", "64", "32", "--summaries"]},
+  {"name": "F-gru-h16-dec64-lr3e4-sum", "args": ["--model", "gru", "--history-len", "16", "--hidden", "64", "32", "--lr", "3e-4", "--summaries"]},
+  {"name": "F-gru-h32-g64-sum",         "args": ["--model", "gru", "--history-len", "32", "--gru-hidden", "64", "--summaries"]},
+  {"name": "F-lstm-h32",                "args": ["--model", "lstm", "--history-len", "32"]}
+ ]}

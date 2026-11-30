@@ -1,0 +1,18 @@
+# Top-level packages of the SemIf 4-bit experiment (Python 3.12, CUDA GPU).
+# Exact versions of everything installed are in requirements-freeze.txt.
+# Versions pinned by SemIf (original-semif/requirements.txt):
+torch==2.10.0
+transformers==5.17.0
+accelerate==1.12.0
+safetensors==0.8.0
+huggingface-hub==1.31.0
+tokenizers==0.23.2
+numpy==2.2.6
+sentencepiece==0.2.1
+protobuf==7.36.1
+pytest==8.4.2
+# Added for the 8 GB GPU and for the comparison with the OpenJev experiment (not SemIf dependencies):
+bitsandbytes==0.50.2
+fla-core==0.5.2
+# SemIf runtime from its repository, cloned into original-semif/ at commit 23cf1f3, 2026-09-24:
+-e original-semif

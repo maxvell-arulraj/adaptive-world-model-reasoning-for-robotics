@@ -1,0 +1,28 @@
+{
+ "dataset": "$STABLEWM_HOME/datasets/ogbench/cube_single_expert.h5",
+ "rows": 2000000,
+ "nan_rows_dropped": 10000,
+ "mean": [
+  0.0108846967805138,
+  -0.0031414329928013945,
+  0.0026465825646189004,
+  0.0004239286647865428,
+  0.15925256653030173
+ ],
+ "std": [
+  0.2894199049056408,
+  0.39371707338419054,
+  0.6431366825799212,
+  0.3928017184287843,
+  0.2503074265813818
+ ],
+ "std_population": [
+  0.2894198325506555,
+  0.39371697495490987,
+  0.6431365217957304,
+  0.3928016202283424,
+  0.2503073640045173
+ ],
+ "note": "LeWM training normalizer (torch mean / unbiased std over the non-NaN rows); the population std of the evaluation StandardScaler differs by a factor 1 + 2.5e-7",
+ "written": "2026-11-16T22:36:48"
+}

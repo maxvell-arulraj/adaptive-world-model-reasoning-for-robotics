@@ -1,0 +1,52 @@
+# Design v2 batch: System 1 alone (shadow, gate logged) and adaptive, paired by scene and seed, on episodes 105-112 of the
+# round 3 final pool (never used by round 9) with the three grasp-failure disturbances of rollout_loop (severe, seed 0).
+# First line: setup 2 (two cubes) through the entry point in shadow mode (the world-model branch is single-cube only).
+--setup 2 --episode 99 --cube2-episode 100 --mode shadow --tag two-cube --out-dir runs/batch_v2
+--mode shadow --episode 105 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode adaptive --episode 105 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode shadow --episode 105 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode adaptive --episode 105 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode shadow --episode 105 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2
+--mode adaptive --episode 105 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2
+--mode shadow --episode 106 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode adaptive --episode 106 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode shadow --episode 106 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode adaptive --episode 106 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode shadow --episode 106 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2
+--mode adaptive --episode 106 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2
+--mode shadow --episode 107 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode adaptive --episode 107 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode shadow --episode 107 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode adaptive --episode 107 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode shadow --episode 107 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2
+--mode adaptive --episode 107 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2
+--mode shadow --episode 108 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode adaptive --episode 108 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode shadow --episode 108 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode adaptive --episode 108 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode shadow --episode 108 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2
+--mode adaptive --episode 108 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2
+--mode shadow --episode 109 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode adaptive --episode 109 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode shadow --episode 109 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode adaptive --episode 109 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode shadow --episode 109 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2
+--mode adaptive --episode 109 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2
+--mode shadow --episode 110 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode adaptive --episode 110 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode shadow --episode 110 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode adaptive --episode 110 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode shadow --episode 110 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2
+--mode adaptive --episode 110 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2
+--mode shadow --episode 111 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode adaptive --episode 111 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode shadow --episode 111 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode adaptive --episode 111 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode shadow --episode 111 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2
+--mode adaptive --episode 111 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2
+--mode shadow --episode 112 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode adaptive --episode 112 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/batch_v2
+--mode shadow --episode 112 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode adaptive --episode 112 --plan early_close --severity severe --seed 0 --tag early --out-dir runs/batch_v2
+--mode shadow --episode 112 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2
+--mode adaptive --episode 112 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/batch_v2

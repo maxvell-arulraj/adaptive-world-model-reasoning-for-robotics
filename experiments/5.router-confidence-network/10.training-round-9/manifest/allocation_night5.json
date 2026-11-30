@@ -1,0 +1,3 @@
+{"allocation": {"train": {"twist_nudge_at_close": 15, "edge_twist_grasp": 13, "twist_edge_strong": 7},
+                "val":   {"twist_nudge_at_close": 11, "edge_twist_grasp": 9, "twist_edge_strong": 5},
+                "test":  {"twist_nudge_at_close": 18, "edge_twist_grasp": 14, "twist_edge_strong": 8}}}

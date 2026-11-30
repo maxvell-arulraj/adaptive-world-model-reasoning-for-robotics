@@ -1,0 +1,59 @@
+{
+ "stage": "F",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "configs": [
+  {
+   "name": "mlp-it0",
+   "from": "A_mlp-rel-bce",
+   "base": "A_mlp-rel-bce",
+   "iteration": 0,
+   "kind": "base"
+  },
+  {
+   "name": "mlp-dagger-it1",
+   "from": "F_mlp-dagger-it1",
+   "base": "A_mlp-rel-bce",
+   "iteration": 1,
+   "kind": "dagger"
+  },
+  {
+   "name": "mlp-dagger-it2",
+   "from": "F_mlp-dagger-it2",
+   "base": "A_mlp-rel-bce",
+   "iteration": 2,
+   "kind": "dagger"
+  },
+  {
+   "name": "mlp-dagger-it3",
+   "from": "F_mlp-dagger-it3",
+   "base": "A_mlp-rel-bce",
+   "iteration": 3,
+   "kind": "dagger"
+  },
+  {
+   "name": "mlp-ctrl-it1",
+   "from": "F_mlp-ctrl-it1",
+   "base": "A_mlp-rel-bce",
+   "iteration": 1,
+   "kind": "ctrl"
+  },
+  {
+   "name": "mlp-ctrl-it2",
+   "from": "F_mlp-ctrl-it2",
+   "base": "A_mlp-rel-bce",
+   "iteration": 2,
+   "kind": "ctrl"
+  },
+  {
+   "name": "mlp-ctrl-it3",
+   "from": "F_mlp-ctrl-it3",
+   "base": "A_mlp-rel-bce",
+   "iteration": 3,
+   "kind": "ctrl"
+  }
+ ]
+}

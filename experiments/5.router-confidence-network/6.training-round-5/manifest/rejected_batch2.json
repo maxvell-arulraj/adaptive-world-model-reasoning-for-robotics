@@ -1,0 +1,56 @@
+[
+ {
+  "split": "train",
+  "mechanism": "weak_grasp_carry",
+  "episodes": [
+   36
+  ],
+  "variant": "train-b4-weak_grasp_carry-2-L2r1",
+  "stop": "setup_stalled"
+ },
+ {
+  "split": "val",
+  "mechanism": "weak_grasp_carry",
+  "episodes": [
+   91
+  ],
+  "variant": "val-b4-weak_grasp_carry-0-L1r1",
+  "stop": "setup_stalled"
+ },
+ {
+  "split": "val",
+  "mechanism": "weak_grasp_carry",
+  "episodes": [
+   91
+  ],
+  "variant": "val-b4-weak_grasp_carry-0-L2r0",
+  "stop": "setup_stalled"
+ },
+ {
+  "split": "val",
+  "mechanism": "weak_grasp_carry",
+  "episodes": [
+   91
+  ],
+  "variant": "val-b4-weak_grasp_carry-0-L2r1",
+  "stop": "setup_stalled"
+ },
+ {
+  "split": "val",
+  "mechanism": "weak_grasp_carry",
+  "episodes": [
+   96
+  ],
+  "variant": "val-b4-weak_grasp_carry-2-L1r0",
+  "stop": "setup_stalled"
+ },
+ {
+  "split": "val",
+  "mechanism": "weak_grasp_carry",
+  "episodes": [
+   96
+  ],
+  "variant": "val-b4-weak_grasp_carry-2-L3r0",
+  "stop": "setup_stalled"
+ }
+]

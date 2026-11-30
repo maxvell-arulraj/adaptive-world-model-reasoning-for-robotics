@@ -1,0 +1,10 @@
+# Design v2 (defaults: gate scope retry, box-constrained CEM, at most 3 plans in a row then 12 System 1 steps).
+# Pairs shadow / adaptive on the scenes of the v1 smoke chain, same seeds.
+--mode shadow --episode 102 --tag clean --out-dir runs/design_v2
+--mode adaptive --episode 102 --tag clean --out-dir runs/design_v2
+--mode shadow --episode 102 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/design_v2
+--mode adaptive --episode 102 --plan offcentre_close --severity severe --seed 0 --tag offcentre --out-dir runs/design_v2
+--mode shadow --episode 101 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/design_v2
+--mode adaptive --episode 101 --plan repeated_close --severity severe --seed 0 --tag repeated --out-dir runs/design_v2
+--mode shadow --episode 101 --plan early_close --severity severe --seed 1 --tag early --out-dir runs/design_v2
+--mode adaptive --episode 101 --plan early_close --severity severe --seed 1 --tag early --out-dir runs/design_v2

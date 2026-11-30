@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D Perception Viewer</title>
+<style>
+:root{--bg:#0f1115;--panel:#171a20;--panel2:#1e232b;--fg:#e8eaed;--muted:#98a2ad;--accent:#39c5ff;--border:#2a313b;--chip:#263040;--input:#0b0d11}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:8px 16px;border-bottom:1px solid var(--border);background:var(--panel)}
+header h1{font-size:16px;margin:0;font-weight:600}
+header .hint{color:var(--muted);font-size:12px}
+main{display:flex;flex-wrap:wrap;gap:12px;padding:12px 16px;align-items:flex-start}
+.left{flex:0 0 auto;display:flex;flex-direction:column;gap:10px;max-width:100%;width:674px}
+.right{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:10px}
+.panel{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:10px 12px}
+.panel h2{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 8px}
+.stage-wrap{overflow:auto;max-width:100%;max-height:85vh;border:1px solid var(--border);border-radius:8px;background:#000}
+.stage{position:relative;width:672px;height:672px}
+.stage img,.stage canvas{position:absolute;left:0;top:0;display:block}
+.stage img.crisp{image-rendering:pixelated}
+.stage .placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);text-align:center;padding:20px}
+.controls{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.controls label{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:12px}
+input[type=range]{width:110px}
+input[type=number]{width:72px;background:var(--input);color:var(--fg);border:1px solid var(--border);border-radius:4px;padding:3px 6px}
+input[type=text]{background:var(--input);color:var(--fg);border:1px solid var(--border);border-radius:4px;padding:4px 8px;width:240px}
+input[type=color]{width:26px;height:20px;padding:0;border:1px solid var(--border);border-radius:4px;background:transparent;cursor:pointer}
+button{background:var(--panel2);color:var(--fg);border:1px solid var(--border);border-radius:6px;padding:5px 10px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+button.primary{background:var(--accent);color:#06202b;border-color:var(--accent);font-weight:600}
+.legend-group{margin-top:10px}
+.legend-group h3{font-size:12px;color:var(--muted);margin:0 0 4px;font-weight:600}
+.legend-items{display:flex;flex-wrap:wrap;gap:6px 14px}
+.item{display:inline-flex;align-items:center;gap:6px;font-size:13px}
+.item label{display:inline-flex;align-items:center;gap:5px;cursor:pointer}
+.nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nav .step{font-variant-numeric:tabular-nums;color:var(--muted)}
+#stepSlider{flex:1 1 160px;min-width:120px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{background:var(--chip);border-radius:999px;padding:2px 10px;font-size:12px}
+.chip b{color:var(--muted);font-weight:500;margin-right:4px}
+.chip .comp{color:var(--muted);margin-left:8px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px}
+.table-wrap{overflow:auto;max-height:60vh;border:1px solid var(--border);border-radius:6px}
+table{border-collapse:collapse;white-space:nowrap;font-size:12.5px;min-width:100%}
+th,td{padding:4px 10px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+th{position:sticky;top:0;background:var(--panel2);z-index:1}
+tr.section td{background:var(--panel2);font-weight:600;color:var(--accent)}
+tr.input td{color:var(--muted)}
+tr.state td.value{color:#ffd166;font-weight:600}
+td.value{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.muted{color:var(--muted)}
+.warn{color:#ffb454}
+code{background:var(--panel2);padding:0 4px;border-radius:3px}
+kbd{background:var(--panel2);border:1px solid var(--border);border-radius:4px;padding:0 5px;font-size:11px}
+</style>
+</head>
+<body>
+<header>
+  <h1>3D Perception Viewer</h1>
+  <span class="hint">Raw dataset frame on the left (never modified); the 3D metrics of the JSON are projected on top with the dataset camera.
+    <kbd>&larr;</kbd>/<kbd>&rarr;</kbd> change state, <kbd>space</kbd> plays, <kbd>Home</kbd>/<kbd>End</kbd> jump.</span>
+</header>
+<main>
+  <section class="left">
+    <div class="stage-wrap"><div class="stage" id="stage">
+      <img id="frame" alt="dataset frame">
+      <canvas id="overlay"></canvas>
+      <div class="placeholder" id="placeholder">Select a run folder on the right to start.</div>
+    </div></div>
+    <div class="panel" id="legend">
+      <h2>Legend and display</h2>
+      <div class="controls">
+        <label>zoom <input type="range" id="zoom" min="1" max="5" step="0.5"> <span id="zoomVal"></span></label>
+        <label>axis length (m) <input type="range" id="axisLength" min="0.01" max="0.2" step="0.005"> <span id="axisVal"></span></label>
+        <label>line width <input type="range" id="lineWidth" min="1" max="5" step="0.5"></label>
+        <label>action scale (m / unit) <input type="range" id="actionScale" min="0.01" max="0.2" step="0.005"> <span id="actionVal"></span></label>
+        <label><input type="checkbox" id="labels"> labels</label>
+        <label><input type="checkbox" id="crisp"> crisp pixels</label>
+        <label>axis colours x <input type="color" id="axisX"> y <input type="color" id="axisY"> z <input type="color" id="axisZ"></label>
+        <button id="resetSettings" title="Reset colours, visibility and sliders to the defaults">reset</button>
+      </div>
+      <div id="legendItems"><span class="muted">Items appear here once a run is loaded.</span></div>
+    </div>
+  </section>
+  <section class="right">
+    <div class="panel">
+      <h2>Input</h2>
+      <div class="controls">
+        <input type="file" id="folderInput" webkitdirectory directory multiple style="display:none">
+        <button class="primary" id="pickFolder">Select run folder&hellip;</button>
+        <span id="runInfo" class="muted">No run loaded. Pick a run folder from <code>2.episode-to-3dperception-convertion/outputs/&hellip;</code> (it holds the JSON and <code>images/</code>).</span>
+      </div>
+      <div id="camInfo" class="muted" style="margin-top:6px;font-size:12px"></div>
+    </div>
+    <div class="panel">
+      <h2>State</h2>
+      <div class="nav">
+        <button id="prev" title="previous state (left arrow)">&#9664;</button>
+        <input type="number" id="stepInput" min="0" value="0" title="state index">
+        <button id="next" title="next state (right arrow)">&#9654;</button>
+        <input type="range" id="stepSlider" min="0" max="0" value="0">
+        <button id="play" title="play / pause (space)">&#9654; play</button>
+        <label class="muted">fps <input type="number" id="fps" min="1" max="30" value="8" style="width:56px"></label>
+        <span class="step" id="stepLabel"></span>
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="panel">
+      <h2>All fields of the selected state</h2>
+      <div class="controls" style="margin-bottom:8px">
+        <input type="text" id="filter" placeholder="filter by section / field / value&hellip;">
+        <label><input type="checkbox" id="showInputs" checked> show raw dataset inputs</label>
+        <span class="muted" id="rowCount"></span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Section</th><th>Field</th><th>Value</th><th>Kind</th></tr></thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="viewer-core.js"></script>
+<script>
+(function () {
+  "use strict";
+  const core = window.ViewerCore;
+  const $ = (id) => document.getElementById(id);
+  const els = {
+    folderInput: $("folderInput"), pickFolder: $("pickFolder"), runInfo: $("runInfo"), camInfo: $("camInfo"),
+    frame: $("frame"), canvas: $("overlay"), stage: $("stage"), placeholder: $("placeholder"),
+    legendItems: $("legendItems"), zoom: $("zoom"), zoomVal: $("zoomVal"), axisLength: $("axisLength"), axisVal: $("axisVal"),
+    lineWidth: $("lineWidth"), actionScale: $("actionScale"), actionVal: $("actionVal"), labels: $("labels"), crisp: $("crisp"),
+    axisX: $("axisX"), axisY: $("axisY"), axisZ: $("axisZ"), resetSettings: $("resetSettings"),
+    prev: $("prev"), next: $("next"), stepInput: $("stepInput"), stepSlider: $("stepSlider"), play: $("play"), fps: $("fps"),
+    stepLabel: $("stepLabel"), chips: $("chips"), tableBody: $("tableBody"), filter: $("filter"), showInputs: $("showInputs"),
+    rowCount: $("rowCount"),
+  };
+  const SETTINGS_KEY = "perception-viewer-settings-v1";
+  const DEFAULTS = { zoom: 3, axisLength: 0.05, lineWidth: 2, actionScale: 0.05, labels: true, crisp: false,
+                     axisColors: { x: "#ff4d4d", y: "#4dff4d", z: "#4d8bff" }, items: {} };
+  let settings = loadSettings();
+  let run = null, idx = 0, items = { points: [], frames: [], vectors: [] };
+  let camera = core.DEFAULT_CAMERA, projector = core.makeProjector(camera);
+  let objectUrl = null, timer = null, legendKey = "";
+
+  // ---- settings (persisted per browser in localStorage)
+  function loadSettings() {
+    try {
+      const s = JSON.parse(localStorage.getItem(SETTINGS_KEY) || "null");
+      if (s && typeof s === "object") {
+        return { ...DEFAULTS, ...s, axisColors: { ...DEFAULTS.axisColors, ...(s.axisColors || {}) }, items: s.items || {} };
+      }
+    } catch (e) { /* storage unavailable: defaults */ }
+    return JSON.parse(JSON.stringify(DEFAULTS));
+  }
+  function saveSettings() { try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings)); } catch (e) { /* ignore */ } }
+  function syncControls() {
+    els.zoom.value = settings.zoom; els.zoomVal.textContent = `${settings.zoom}×`;
+    els.axisLength.value = settings.axisLength; els.axisVal.textContent = settings.axisLength.toFixed(3);
+    els.lineWidth.value = settings.lineWidth;
+    els.actionScale.value = settings.actionScale; els.actionVal.textContent = settings.actionScale.toFixed(3);
+    els.labels.checked = settings.labels; els.crisp.checked = settings.crisp;
+    els.axisX.value = settings.axisColors.x; els.axisY.value = settings.axisColors.y; els.axisZ.value = settings.axisColors.z;
+    els.frame.classList.toggle("crisp", settings.crisp);
+  }
+
+  // ---- loading a run folder (JSON + images/ chosen with the directory picker)
+  els.pickFolder.addEventListener("click", () => els.folderInput.click());
+  els.folderInput.addEventListener("change", async () => {
+    const files = Array.from(els.folderInput.files || []);
+    if (files.length) await loadFolder(files);
+    els.folderInput.value = "";
+  });
+  async function loadFolder(files) {
+    const rel = (f) => (f.webkitRelativePath || f.name).split("/").slice(1).join("/") || f.name;
+    const top = (files[0].webkitRelativePath || "").split("/")[0] || "(folder)";
+    const jsons = files.filter((f) => /\.json$/i.test(f.name))
+      .sort((a, b) => rel(a).split("/").length - rel(b).split("/").length);
+    let doc = null, jsonName = null;
+    for (const f of jsons) {
+      try {
+        const d = JSON.parse(await f.text());
+        if (d && Array.isArray(d.states)) { doc = d; jsonName = rel(f); break; }
+      } catch (e) { /* not the run JSON */ }
+    }
+    if (!doc) { alert("No perception JSON with a `states` array was found in the selected folder."); return; }
+    const byPath = new Map(files.map((f) => [rel(f), f]));
+    const byName = new Map(files.map((f) => [f.name, f]));
+    const resolve = (p) => {
+      if (!p) return null;
+      const f = byPath.get(p) || byName.get(p.split("/").pop());
+      return f ? URL.createObjectURL(f) : null;
+    };
+    loadRunFromObject(doc, resolve, `${top}/${jsonName}`);
+  }
+  function loadRunFromObject(doc, resolveImage, label) {
+    stopPlay();
+    run = { doc, resolveImage, label };
+    camera = doc.camera && doc.camera.xmat_world_from_cam ? doc.camera : core.DEFAULT_CAMERA;
+    projector = core.makeProjector(camera);
+    const n = doc.states.length;
+    els.stepSlider.max = n - 1; els.stepInput.max = n - 1;
+    els.runInfo.innerHTML = `<b>${esc(label)}</b> · dataset <code>${esc(doc.dataset || "?")}</code> · episode <b>${esc(doc.episode)}</b>`
+      + ` · ${n} states${doc.steps ? ` (steps ${doc.steps[0]}–${doc.steps[1] - 1})` : ""}`
+      + (doc.generated ? ` · generated ${esc(doc.generated)}` : "");
+    els.camInfo.innerHTML = doc.camera && doc.camera.xmat_world_from_cam
+      ? `camera <code>${esc(camera.name)}</code> from the JSON · ${camera.width}×${camera.height} px · fovy ${camera.fovy_deg}° · focal ${Number(camera.focal_px).toFixed(1)} px`
+      : `<span class="warn">The JSON has no camera block: using the viewer's built-in front_pixels camera.</span>`;
+    legendKey = "";
+    setIndex(0);
+  }
+
+  // ---- state navigation
+  function setIndex(i) {
+    if (!run) return;
+    const n = run.doc.states.length;
+    idx = ((i % n) + n) % n;
+    const st = run.doc.states[idx];
+    els.stepInput.value = idx; els.stepSlider.value = idx;
+    els.stepLabel.textContent = `step ${st.step ?? idx} · row ${st.row ?? "?"} · t = ${Number.isFinite(st.time) ? st.time.toFixed(2) : "?"} s · success: ${st.success}`;
+    items = core.collectOverlayItems(st);
+    buildLegend();
+    renderChips(st);
+    renderTable(st);
+    showImage(st);
+  }
+  function showImage(st) {
+    if (objectUrl) { URL.revokeObjectURL(objectUrl); objectUrl = null; }
+    const url = st.image ? run.resolveImage(st.image) : null;
+    if (url) {
+      if (url.startsWith("blob:")) objectUrl = url;
+      els.placeholder.style.display = "none";
+      els.frame.style.visibility = "visible";
+      els.frame.src = url;            // draw() runs on load
+    } else {
+      els.frame.removeAttribute("src");
+      els.frame.style.visibility = "hidden";
+      els.placeholder.style.display = "flex";
+      els.placeholder.textContent = st.image ? `image not found in the folder: ${st.image}` : "this run has no images";
+      draw();
+    }
+  }
+  els.frame.addEventListener("load", draw);
+  els.frame.addEventListener("error", () => { els.placeholder.style.display = "flex"; els.placeholder.textContent = "image failed to load"; draw(); });
+
+  // ---- drawing
+  function draw() {
+    const W = camera.width, H = camera.height, z = settings.zoom, dpr = window.devicePixelRatio || 1;
+    for (const el of [els.stage, els.frame, els.canvas]) { el.style.width = `${W * z}px`; el.style.height = `${H * z}px`; }
+    document.querySelector(".left").style.width = `${W * z + 2}px`;   // left column follows the frame width (+ border)
+    els.canvas.width = Math.round(W * z * dpr); els.canvas.height = Math.round(H * z * dpr);
+    const ctx = els.canvas.getContext("2d");
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, W * z, H * z);
+    if (!run) return;
+    const colors = {}, visible = {};
+    for (const [id, s] of Object.entries(settings.items)) { colors[id] = s.color; visible[id] = s.visible; }
+    core.drawOverlay(ctx, items, projector, { zoom: z, axisLength: settings.axisLength, lineWidth: settings.lineWidth,
+      actionScale: settings.actionScale, labels: settings.labels, axisColors: settings.axisColors, colors, visible });
+  }
+
+  // ---- legend (one row per item: show/hide + colour)
+  function buildLegend() {
+    const groups = [["Reference frames (axes: x, y, z in the axis colours; dot and label in the item colour)", items.frames],
+                    ["3D positions (circle)", items.points], ["3D vectors (arrow)", items.vectors]];
+    const key = groups.map(([, arr]) => arr.map((it) => it.id).join("|")).join("#");
+    if (key === legendKey) return;
+    legendKey = key;
+    els.legendItems.innerHTML = "";
+    for (const [title, arr] of groups) {
+      if (!arr.length) continue;
+      const g = document.createElement("div"); g.className = "legend-group";
+      const h = document.createElement("h3"); h.textContent = title; g.appendChild(h);
+      const wrap = document.createElement("div"); wrap.className = "legend-items";
+      for (const it of arr) {
+        const s = settings.items[it.id] || (settings.items[it.id] = { visible: it.defaultVisible !== false, color: core.defaultColor(it.id) });
+        const item = document.createElement("span"); item.className = "item";
+        const lab = document.createElement("label");
+        const cb = document.createElement("input"); cb.type = "checkbox"; cb.checked = s.visible;
+        const txt = document.createElement("span"); txt.textContent = it.label;
+        lab.append(cb, txt);
+        const col = document.createElement("input"); col.type = "color"; col.value = s.color; col.title = `colour of ${it.label}`;
+        cb.addEventListener("change", () => { s.visible = cb.checked; saveSettings(); draw(); });
+        col.addEventListener("input", () => { s.color = col.value; saveSettings(); draw(); });
+        item.append(col, lab);
+        wrap.appendChild(item);
+      }
+      g.appendChild(wrap);
+      els.legendItems.appendChild(g);
+    }
+  }
+
+  // ---- chips and table
+  function renderChips(st) {
+    const rows = core.flattenState(st).filter((r) => r.kind === "state");
+    els.chips.innerHTML = rows.map((r) => {
+      const comps = core.chipCompanions(st, r).map((c) => `${esc(c.field)} ${esc(core.formatChipValue(c.value))}`).join(" · ");
+      return `<span class="chip"><b>${esc(r.section + "." + r.field)}</b>${esc(core.formatValue(r.value))}`
+        + (comps ? `<span class="comp">${comps}</span>` : "") + `</span>`;
+    }).join("");
+  }
+  function renderTable(st) {
+    const q = els.filter.value.trim().toLowerCase();
+    let rows = core.flattenState(st);
+    if (!els.showInputs.checked) rows = rows.filter((r) => r.kind !== "input");
+    if (q) rows = rows.filter((r) => `${r.section} ${r.field} ${core.formatValue(r.value)}`.toLowerCase().includes(q));
+    let html = "", section = null;
+    for (const r of rows) {
+      if (r.section !== section) { section = r.section; html += `<tr class="section"><td colspan="4">${esc(section)}</td></tr>`; }
+      html += `<tr class="${r.kind}"><td class="muted">${esc(r.section)}</td><td>${esc(r.field)}</td><td class="value">${esc(core.formatValue(r.value))}</td><td class="muted">${r.kind}</td></tr>`;
+    }
+    els.tableBody.innerHTML = html;
+    els.rowCount.textContent = `${rows.length} rows`;
+  }
+  els.filter.addEventListener("input", () => run && renderTable(run.doc.states[idx]));
+  els.showInputs.addEventListener("change", () => run && renderTable(run.doc.states[idx]));
+
+  // ---- navigation controls, play, keyboard
+  els.prev.addEventListener("click", () => setIndex(idx - 1));
+  els.next.addEventListener("click", () => setIndex(idx + 1));
+  els.stepInput.addEventListener("change", () => setIndex(parseInt(els.stepInput.value, 10) || 0));
+  els.stepSlider.addEventListener("input", () => setIndex(parseInt(els.stepSlider.value, 10) || 0));
+  function startPlay() {
+    if (!run || timer) return;
+    const fps = Math.min(30, Math.max(1, parseFloat(els.fps.value) || 8));
+    timer = setInterval(() => setIndex(idx + 1), 1000 / fps);
+    els.play.textContent = "⏸ pause";
+  }
+  function stopPlay() { if (timer) clearInterval(timer); timer = null; els.play.textContent = "▶ play"; }
+  els.play.addEventListener("click", () => (timer ? stopPlay() : startPlay()));
+  els.fps.addEventListener("change", () => { if (timer) { stopPlay(); startPlay(); } });
+  document.addEventListener("keydown", (e) => {
+    if (!run || e.target.matches("input, textarea, select")) return;
+    if (e.key === "ArrowLeft") { setIndex(idx - 1); e.preventDefault(); }
+    else if (e.key === "ArrowRight") { setIndex(idx + 1); e.preventDefault(); }
+    else if (e.key === " ") { timer ? stopPlay() : startPlay(); e.preventDefault(); }
+    else if (e.key === "Home") { setIndex(0); e.preventDefault(); }
+    else if (e.key === "End") { setIndex(-1); e.preventDefault(); }
+  });
+
+  // ---- display settings
+  const onSetting = (el, key, parse) => el.addEventListener("input", () => { settings[key] = parse(el); saveSettings(); syncControls(); draw(); });
+  onSetting(els.zoom, "zoom", (el) => parseFloat(el.value));
+  onSetting(els.axisLength, "axisLength", (el) => parseFloat(el.value));
+  onSetting(els.lineWidth, "lineWidth", (el) => parseFloat(el.value));
+  onSetting(els.actionScale, "actionScale", (el) => parseFloat(el.value));
+  onSetting(els.labels, "labels", (el) => el.checked);
+  onSetting(els.crisp, "crisp", (el) => el.checked);
+  for (const [el, ax] of [[els.axisX, "x"], [els.axisY, "y"], [els.axisZ, "z"]]) {
+    el.addEventListener("input", () => { settings.axisColors[ax] = el.value; saveSettings(); draw(); });
+  }
+  els.resetSettings.addEventListener("click", () => {
+    settings = JSON.parse(JSON.stringify(DEFAULTS)); saveSettings(); syncControls(); legendKey = ""; buildLegend(); draw();
+  });
+  function esc(s) { return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+
+  syncControls();
+  draw();
+  // Programmatic loading, used by tests/visual_check.py: window.__PERCEPTION_TEST_RUN__ = { doc, imageBase, index, label }
+  if (window.__PERCEPTION_TEST_RUN__) {
+    const t = window.__PERCEPTION_TEST_RUN__;
+    loadRunFromObject(t.doc, (p) => (t.imageBase || "") + p, t.label || "test run");
+    if (Number.isInteger(t.index)) setIndex(t.index);
+  }
+  window.PerceptionViewer = { loadRunFromObject, setIndex, draw, get state() { return run ? run.doc.states[idx] : null; } };
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+[
+ {
+  "split": "train",
+  "family": "edge_twist_repeat",
+  "episodes": [
+   32
+  ],
+  "variant": "train-r8b1-edge_twist_repeat-32-L2r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "edge_twist_repeat",
+  "episodes": [
+   65
+  ],
+  "variant": "train-r8b1-edge_twist_repeat-65-L3r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "edge_twist_repeat",
+  "episodes": [
+   78
+  ],
+  "variant": "train-r8b1-edge_twist_repeat-78-L1r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "mixed_repeat",
+  "episodes": [
+   32
+  ],
+  "variant": "train-r8b1-mixed_repeat-32-L3r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "mixed_repeat",
+  "episodes": [
+   65
+  ],
+  "variant": "train-r8b1-mixed_repeat-65-L2r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "mixed_repeat",
+  "episodes": [
+   78
+  ],
+  "variant": "train-r8b1-mixed_repeat-78-L3r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "nudge_repeat",
+  "episodes": [
+   32
+  ],
+  "variant": "train-r8b1-nudge_repeat-32-L2r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "nudge_repeat",
+  "episodes": [
+   65
+  ],
+  "variant": "train-r8b1-nudge_repeat-65-L3r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "nudge_repeat",
+  "episodes": [
+   78
+  ],
+  "variant": "train-r8b1-nudge_repeat-78-L2r0",
+  "stop": "setup_finished"
+ }
+]

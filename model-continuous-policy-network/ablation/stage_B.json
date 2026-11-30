@@ -1,0 +1,11 @@
+{"stage": "B", "seeds": [0, 1, 2], "common": ["--model", "mlp", "--features", "rel", "--gripper-loss", "bce", "--epochs", "40"],
+ "configs": [
+  {"name": "full", "from": "A_mlp-rel-bce"},
+  {"name": "clean-only", "args": ["--hidden", "256", "256", "--origins", "0"]},
+  {"name": "clean-only-last", "from": "B_clean-only", "checkpoint": "last"},
+  {"name": "clean-noisy", "args": ["--hidden", "256", "256", "--origins", "0", "1"]},
+  {"name": "scenes-10pct", "args": ["--hidden", "256", "256", "--scene-frac", "0.1"]},
+  {"name": "scenes-30pct", "args": ["--hidden", "256", "256", "--scene-frac", "0.3"]},
+  {"name": "small-64x2", "args": ["--hidden", "64", "64"]},
+  {"name": "large-512x3", "args": ["--hidden", "512", "512", "512"]}
+ ]}

@@ -1,0 +1,9 @@
+# End-to-end smoke runs with the real router. Pairs: shadow (System 1 executes, the gate is only logged) then adaptive
+# (the gate decides, the world model takes rejected steps), same seed so that the same disturbance happens in both.
+--mode adaptive --episode 102 --tag clean
+--mode shadow --episode 102 --plan offcentre_close --severity severe --seed 0 --tag offcentre
+--mode adaptive --episode 102 --plan offcentre_close --severity severe --seed 0 --tag offcentre
+--mode shadow --episode 101 --plan repeated_close --severity severe --seed 0 --tag repeated
+--mode adaptive --episode 101 --plan repeated_close --severity severe --seed 0 --tag repeated
+--mode shadow --episode 101 --plan early_close --severity severe --seed 1 --tag early
+--mode adaptive --episode 101 --plan early_close --severity severe --seed 1 --tag early

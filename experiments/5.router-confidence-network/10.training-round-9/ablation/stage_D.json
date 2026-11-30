@@ -1,0 +1,293 @@
+{
+ "stage": "D",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "common": [
+  "--epochs",
+  "400",
+  "--type-weights"
+ ],
+ "configs": [
+  {
+   "name": "D-gru-d03",
+   "args": [
+    "--model",
+    "gru",
+    "--history-len",
+    "16",
+    "--hidden",
+    "64",
+    "32",
+    "--dropout",
+    "0.3"
+   ]
+  },
+  {
+   "name": "D-gru-wd1e2",
+   "args": [
+    "--model",
+    "gru",
+    "--history-len",
+    "16",
+    "--hidden",
+    "64",
+    "32",
+    "--weight-decay",
+    "1e-2"
+   ]
+  },
+  {
+   "name": "D-gru-lr3e4",
+   "args": [
+    "--model",
+    "gru",
+    "--history-len",
+    "16",
+    "--hidden",
+    "64",
+    "32",
+    "--lr",
+    "3e-4"
+   ]
+  },
+  {
+   "name": "D-gru-ep100",
+   "args": [
+    "--model",
+    "gru",
+    "--history-len",
+    "16",
+    "--hidden",
+    "64",
+    "32",
+    "--epochs",
+    "100"
+   ]
+  },
+  {
+   "name": "D-gru-cap0",
+   "args": [
+    "--model",
+    "gru",
+    "--history-len",
+    "16",
+    "--hidden",
+    "64",
+    "32",
+    "--rollout-cap",
+    "0"
+   ]
+  },
+  {
+   "name": "D-gru-bs128",
+   "args": [
+    "--model",
+    "gru",
+    "--history-len",
+    "16",
+    "--hidden",
+    "64",
+    "32",
+    "--batch-size",
+    "128"
+   ]
+  },
+  {
+   "name": "D-gru-reg",
+   "args": [
+    "--model",
+    "gru",
+    "--history-len",
+    "16",
+    "--hidden",
+    "64",
+    "32",
+    "--dropout",
+    "0.3",
+    "--weight-decay",
+    "1e-2",
+    "--epochs",
+    "150"
+   ]
+  },
+  {
+   "name": "D-mlp-d03",
+   "args": [
+    "--model",
+    "mlp",
+    "--hidden",
+    "128",
+    "64",
+    "--dropout",
+    "0.3"
+   ]
+  },
+  {
+   "name": "D-mlp-wd1e2",
+   "args": [
+    "--model",
+    "mlp",
+    "--hidden",
+    "128",
+    "64",
+    "--weight-decay",
+    "1e-2"
+   ]
+  },
+  {
+   "name": "D-mlp-lr3e4",
+   "args": [
+    "--model",
+    "mlp",
+    "--hidden",
+    "128",
+    "64",
+    "--lr",
+    "3e-4"
+   ]
+  },
+  {
+   "name": "D-mlp-ep100",
+   "args": [
+    "--model",
+    "mlp",
+    "--hidden",
+    "128",
+    "64",
+    "--epochs",
+    "100"
+   ]
+  },
+  {
+   "name": "D-mlp-cap0",
+   "args": [
+    "--model",
+    "mlp",
+    "--hidden",
+    "128",
+    "64",
+    "--rollout-cap",
+    "0"
+   ]
+  },
+  {
+   "name": "D-mlp-bs128",
+   "args": [
+    "--model",
+    "mlp",
+    "--hidden",
+    "128",
+    "64",
+    "--batch-size",
+    "128"
+   ]
+  },
+  {
+   "name": "D-mlp-reg",
+   "args": [
+    "--model",
+    "mlp",
+    "--hidden",
+    "128",
+    "64",
+    "--dropout",
+    "0.3",
+    "--weight-decay",
+    "1e-2",
+    "--epochs",
+    "150"
+   ]
+  },
+  {
+   "name": "D-mlph-d03",
+   "args": [
+    "--model",
+    "mlp_hist",
+    "--hidden",
+    "128",
+    "64",
+    "--dropout",
+    "0.3"
+   ]
+  },
+  {
+   "name": "D-mlph-wd1e2",
+   "args": [
+    "--model",
+    "mlp_hist",
+    "--hidden",
+    "128",
+    "64",
+    "--weight-decay",
+    "1e-2"
+   ]
+  },
+  {
+   "name": "D-mlph-lr3e4",
+   "args": [
+    "--model",
+    "mlp_hist",
+    "--hidden",
+    "128",
+    "64",
+    "--lr",
+    "3e-4"
+   ]
+  },
+  {
+   "name": "D-mlph-ep100",
+   "args": [
+    "--model",
+    "mlp_hist",
+    "--hidden",
+    "128",
+    "64",
+    "--epochs",
+    "100"
+   ]
+  },
+  {
+   "name": "D-mlph-cap0",
+   "args": [
+    "--model",
+    "mlp_hist",
+    "--hidden",
+    "128",
+    "64",
+    "--rollout-cap",
+    "0"
+   ]
+  },
+  {
+   "name": "D-mlph-bs128",
+   "args": [
+    "--model",
+    "mlp_hist",
+    "--hidden",
+    "128",
+    "64",
+    "--batch-size",
+    "128"
+   ]
+  },
+  {
+   "name": "D-mlph-reg",
+   "args": [
+    "--model",
+    "mlp_hist",
+    "--hidden",
+    "128",
+    "64",
+    "--dropout",
+    "0.3",
+    "--weight-decay",
+    "1e-2",
+    "--epochs",
+    "150"
+   ]
+  }
+ ]
+}

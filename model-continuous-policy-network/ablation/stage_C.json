@@ -1,0 +1,11 @@
+{"stage": "C", "seeds": [0, 1, 2], "common": ["--model", "mlp", "--features", "rel", "--gripper-loss", "bce", "--hidden", "256", "256", "--epochs", "40"],
+ "configs": [
+  {"name": "k1", "from": "A_mlp-rel-bce"},
+  {"name": "k4", "args": ["--chunk", "4"]},
+  {"name": "k8", "args": ["--chunk", "8"]},
+  {"name": "k16", "args": ["--chunk", "16"]},
+  {"name": "k8-first", "from": "C_k8", "execution": "first"},
+  {"name": "k8-ens0.5", "from": "C_k8", "execution": "ens:0.5"},
+  {"name": "k8-open4", "from": "C_k8", "execution": "open:4"},
+  {"name": "k8-open8", "from": "C_k8", "execution": "open:8"}
+ ]}

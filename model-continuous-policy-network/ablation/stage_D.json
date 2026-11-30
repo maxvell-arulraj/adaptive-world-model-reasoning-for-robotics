@@ -1,0 +1,5 @@
+{"stage": "D", "seeds": [0, 1, 2], "common": ["--model", "gru", "--features", "rel", "--gripper-loss", "bce", "--hidden", "256", "256", "--gru-hidden", "128", "--epochs", "40"],
+ "configs": [
+  {"name": "gru-h8", "args": ["--history", "8"]},
+  {"name": "gru-h16", "args": ["--history", "16"]}
+ ]}

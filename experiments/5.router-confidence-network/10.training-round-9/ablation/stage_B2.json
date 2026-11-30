@@ -1,0 +1,17 @@
+{"stage": "B2", "seeds": [0, 1, 2], "common": ["--epochs", "400", "--type-weights"],
+ "configs": [
+  {"name": "B2-gru-h16-g16",      "args": ["--model", "gru", "--history-len", "16", "--gru-hidden", "16"]},
+  {"name": "B2-gru-h16-g64",      "args": ["--model", "gru", "--history-len", "16", "--gru-hidden", "64"]},
+  {"name": "B2-gru-h32-g16",      "args": ["--model", "gru", "--history-len", "32", "--gru-hidden", "16"]},
+  {"name": "B2-gru-h32-g64",      "args": ["--model", "gru", "--history-len", "32", "--gru-hidden", "64"]},
+  {"name": "B2-gru-h16-l2",       "args": ["--model", "gru", "--history-len", "16", "--gru-layers", "2"]},
+  {"name": "B2-gru-h32-l2",       "args": ["--model", "gru", "--history-len", "32", "--gru-layers", "2"]},
+  {"name": "B2-lstm-h16",         "args": ["--model", "lstm", "--history-len", "16"]},
+  {"name": "B2-lstm-h32",         "args": ["--model", "lstm", "--history-len", "32"]},
+  {"name": "B2-gru-h16-lastmean", "args": ["--model", "gru", "--history-len", "16", "--pooling", "last_mean"]},
+  {"name": "B2-gru-h32-lastmean", "args": ["--model", "gru", "--history-len", "32", "--pooling", "last_mean"]},
+  {"name": "B2-gru-h16-dec64",    "args": ["--model", "gru", "--history-len", "16", "--hidden", "64", "32"]},
+  {"name": "B2-gru-h16-dec256",   "args": ["--model", "gru", "--history-len", "16", "--hidden", "256", "128"]},
+  {"name": "B2-gru-h48",          "args": ["--model", "gru", "--history-len", "48"]},
+  {"name": "B2-gru-h64",          "args": ["--model", "gru", "--history-len", "64"]}
+ ]}

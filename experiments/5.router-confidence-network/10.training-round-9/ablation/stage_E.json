@@ -1,0 +1,8 @@
+{"stage": "E", "seeds": [0, 1, 2, 3, 4], "common": ["--epochs", "600", "--type-weights"],
+ "configs": [
+  {"name": "E-gru-h16-dec64",       "args": ["--model", "gru", "--history-len", "16", "--hidden", "64", "32"]},
+  {"name": "E-gru-h16-dec64-lr3e4", "args": ["--model", "gru", "--history-len", "16", "--hidden", "64", "32", "--lr", "3e-4"]},
+  {"name": "E-gru-h32-g64",         "args": ["--model", "gru", "--history-len", "32", "--gru-hidden", "64"]},
+  {"name": "E-mlp-d03-wd1e2",       "args": ["--model", "mlp", "--hidden", "128", "64", "--dropout", "0.3", "--weight-decay", "1e-2"]},
+  {"name": "E-mlph-d03",            "args": ["--model", "mlp_hist", "--hidden", "128", "64", "--dropout", "0.3"]}
+ ]}

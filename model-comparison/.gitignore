@@ -1,0 +1,12 @@
+# Generated outputs of the model comparison. The scripts recreate them (see README.md).
+
+# Goal frames and the expert reference of every scene (make_goals.py), read by the light scenes
+goals/
+
+# Runs, replay tasks and runs, follow-up studies, result tables and figures, logs
+runs/
+replay/
+cem300/
+continuous_probe/
+results/
+logs/

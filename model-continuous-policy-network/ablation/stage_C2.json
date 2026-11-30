@@ -1,0 +1,11 @@
+{"stage": "C2", "seeds": [0, 1, 2], "common": ["--model", "mlp", "--features", "rel", "--gripper-loss", "bce", "--hidden", "256", "256", "--epochs", "40", "--chunk-future-origins", "0"],
+ "configs": [
+  {"name": "k4-cleanfuture", "args": ["--chunk", "4"]},
+  {"name": "k8-cleanfuture", "args": ["--chunk", "8"]},
+  {"name": "k8-cleanfuture-first", "from": "C2_k8-cleanfuture", "execution": "first"},
+  {"name": "k8-cleanfuture-open4", "from": "C2_k8-cleanfuture", "execution": "open:4"},
+  {"name": "k4-cleanfuture-open4", "from": "C2_k4-cleanfuture", "execution": "open:4"},
+  {"name": "k4-open2", "from": "C_k4", "execution": "open:2"},
+  {"name": "k4-open4", "from": "C_k4", "execution": "open:4"},
+  {"name": "k8-open2", "from": "C_k8", "execution": "open:2"}
+ ]}

@@ -1,0 +1,7 @@
+# Top-level packages of experiment 5 (Python 3.12, CUDA GPU). Exact versions of everything installed are in requirements-freeze.txt.
+torch==2.14.1
+numpy
+pandas
+scikit-learn
+matplotlib
+tensorboard

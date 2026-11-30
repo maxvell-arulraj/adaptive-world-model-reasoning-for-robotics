@@ -1,0 +1,13 @@
+[
+ {
+  "split": "heldout_synth",
+  "family": "nudge_repeat_stack",
+  "episodes": [
+   99,
+   98
+  ],
+  "variant": "heldout_synth-r8b3-nudge_repeat_stack-99-98-clutter-L3r0",
+  "stop": "setup_not_reached",
+  "layout_type": "clutter"
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "split": "train",
+  "mechanism": "drop_during_carry",
+  "episodes": [
+   88
+  ],
+  "variant": "train-b3-drop_during_carry-2-L2",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "mechanism": "push_during_descent",
+  "episodes": [
+   80
+  ],
+  "variant": "train-b3-push_during_descent-1-L0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "mechanism": "push_during_descent",
+  "episodes": [
+   80
+  ],
+  "variant": "train-b3-push_during_descent-1-L1",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "val",
+  "mechanism": "drop_during_carry",
+  "episodes": [
+   90
+  ],
+  "variant": "val-b3-drop_during_carry-1-L2",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "val",
+  "mechanism": "loosened_grip_lift",
+  "episodes": [
+   47
+  ],
+  "variant": "val-b3-loosened_grip_lift-1-L0",
+  "stop": "setup_stalled"
+ },
+ {
+  "split": "val",
+  "mechanism": "loosened_grip_lift",
+  "episodes": [
+   47
+  ],
+  "variant": "val-b3-loosened_grip_lift-1-L1",
+  "stop": "setup_stalled"
+ }
+]

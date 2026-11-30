@@ -1,0 +1,3 @@
+{"allocation": {"heldout_synth": {"twist_edge_strong_stack": 20, "twist_edge_router_close_stack": 20, "twist_edge_strong_first": 20,
+  "mixed_repeat_first": 15, "nudge_repeat_stack": 15, "edge_twist_repeat_stack": 5, "mixed_repeat_stack": 5,
+  "nominal_first": 10, "nominal_stack": 10}}}

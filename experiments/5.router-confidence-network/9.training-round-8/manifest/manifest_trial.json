@@ -1,0 +1,6348 @@
+{
+ "name": "trial",
+ "generated": "20261113-121758",
+ "batch": 1,
+ "seed": 8,
+ "purpose": "dataset",
+ "split_map": "split_v6",
+ "args": {
+  "name": "trial",
+  "splits": [
+   "train"
+  ],
+  "families": [
+   "edge_twist_repeat",
+   "nudge_repeat",
+   "mixed_repeat"
+  ],
+  "per_family": [
+   10
+  ],
+  "allocation": null,
+  "levels": [
+   1,
+   2,
+   3,
+   2,
+   3
+  ],
+  "batch": 1,
+  "seed": 8,
+  "purpose": "dataset",
+  "exclude_r8": [],
+  "rejected": [
+   "rejected_trial.json"
+  ]
+ },
+ "allocation": {
+  "train": {
+   "edge_twist_repeat": 10,
+   "nudge_repeat": 10,
+   "mixed_repeat": 10
+  }
+ },
+ "levels": [
+  "nominal",
+  "mild",
+  "moderate",
+  "severe"
+ ],
+ "families": [
+  {
+   "family_id": "train-r8b1-edge_twist_repeat-47",
+   "split": "train",
+   "mechanism": "edge_twist_repeat",
+   "kind": "single",
+   "episodes": [
+    47
+   ],
+   "origin": "designed_r8",
+   "what": "twisted pad-edge grasp, then the cube pushed to the pad edge at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-edge_twist_repeat-91",
+   "split": "train",
+   "mechanism": "edge_twist_repeat",
+   "kind": "single",
+   "episodes": [
+    91
+   ],
+   "origin": "designed_r8",
+   "what": "twisted pad-edge grasp, then the cube pushed to the pad edge at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-edge_twist_repeat-8",
+   "split": "train",
+   "mechanism": "edge_twist_repeat",
+   "kind": "single",
+   "episodes": [
+    8
+   ],
+   "origin": "designed_r8",
+   "what": "twisted pad-edge grasp, then the cube pushed to the pad edge at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-edge_twist_repeat-48",
+   "split": "train",
+   "mechanism": "edge_twist_repeat",
+   "kind": "single",
+   "episodes": [
+    48
+   ],
+   "origin": "designed_r8",
+   "what": "twisted pad-edge grasp, then the cube pushed to the pad edge at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-edge_twist_repeat-27",
+   "split": "train",
+   "mechanism": "edge_twist_repeat",
+   "kind": "single",
+   "episodes": [
+    27
+   ],
+   "origin": "designed_r8",
+   "what": "twisted pad-edge grasp, then the cube pushed to the pad edge at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-edge_twist_repeat-77",
+   "split": "train",
+   "mechanism": "edge_twist_repeat",
+   "kind": "single",
+   "episodes": [
+    77
+   ],
+   "origin": "designed_r8",
+   "what": "twisted pad-edge grasp, then the cube pushed to the pad edge at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-edge_twist_repeat-58",
+   "split": "train",
+   "mechanism": "edge_twist_repeat",
+   "kind": "single",
+   "episodes": [
+    58
+   ],
+   "origin": "designed_r8",
+   "what": "twisted pad-edge grasp, then the cube pushed to the pad edge at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-edge_twist_repeat-97",
+   "split": "train",
+   "mechanism": "edge_twist_repeat",
+   "kind": "single",
+   "episodes": [
+    97
+   ],
+   "origin": "designed_r8",
+   "what": "twisted pad-edge grasp, then the cube pushed to the pad edge at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-edge_twist_repeat-61",
+   "split": "train",
+   "mechanism": "edge_twist_repeat",
+   "kind": "single",
+   "episodes": [
+    61
+   ],
+   "origin": "designed_r8",
+   "what": "twisted pad-edge grasp, then the cube pushed to the pad edge at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-edge_twist_repeat-7",
+   "split": "train",
+   "mechanism": "edge_twist_repeat",
+   "kind": "single",
+   "episodes": [
+    7
+   ],
+   "origin": "designed_r8",
+   "what": "twisted pad-edge grasp, then the cube pushed to the pad edge at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-nudge_repeat-19",
+   "split": "train",
+   "mechanism": "nudge_repeat",
+   "kind": "single",
+   "episodes": [
+    19
+   ],
+   "origin": "designed_r8",
+   "what": "cube shifted along the pads as the close starts, at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-nudge_repeat-75",
+   "split": "train",
+   "mechanism": "nudge_repeat",
+   "kind": "single",
+   "episodes": [
+    75
+   ],
+   "origin": "designed_r8",
+   "what": "cube shifted along the pads as the close starts, at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-nudge_repeat-22",
+   "split": "train",
+   "mechanism": "nudge_repeat",
+   "kind": "single",
+   "episodes": [
+    22
+   ],
+   "origin": "designed_r8",
+   "what": "cube shifted along the pads as the close starts, at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-nudge_repeat-47",
+   "split": "train",
+   "mechanism": "nudge_repeat",
+   "kind": "single",
+   "episodes": [
+    47
+   ],
+   "origin": "designed_r8",
+   "what": "cube shifted along the pads as the close starts, at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-nudge_repeat-85",
+   "split": "train",
+   "mechanism": "nudge_repeat",
+   "kind": "single",
+   "episodes": [
+    85
+   ],
+   "origin": "designed_r8",
+   "what": "cube shifted along the pads as the close starts, at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-nudge_repeat-18",
+   "split": "train",
+   "mechanism": "nudge_repeat",
+   "kind": "single",
+   "episodes": [
+    18
+   ],
+   "origin": "designed_r8",
+   "what": "cube shifted along the pads as the close starts, at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-nudge_repeat-35",
+   "split": "train",
+   "mechanism": "nudge_repeat",
+   "kind": "single",
+   "episodes": [
+    35
+   ],
+   "origin": "designed_r8",
+   "what": "cube shifted along the pads as the close starts, at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-nudge_repeat-64",
+   "split": "train",
+   "mechanism": "nudge_repeat",
+   "kind": "single",
+   "episodes": [
+    64
+   ],
+   "origin": "designed_r8",
+   "what": "cube shifted along the pads as the close starts, at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-nudge_repeat-49",
+   "split": "train",
+   "mechanism": "nudge_repeat",
+   "kind": "single",
+   "episodes": [
+    49
+   ],
+   "origin": "designed_r8",
+   "what": "cube shifted along the pads as the close starts, at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-nudge_repeat-27",
+   "split": "train",
+   "mechanism": "nudge_repeat",
+   "kind": "single",
+   "episodes": [
+    27
+   ],
+   "origin": "designed_r8",
+   "what": "cube shifted along the pads as the close starts, at every new close",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-mixed_repeat-88",
+   "split": "train",
+   "mechanism": "mixed_repeat",
+   "kind": "single",
+   "episodes": [
+    88
+   ],
+   "origin": "designed_r8",
+   "what": "either setup, then each new try disturbed at the close or just before it",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-mixed_repeat-21",
+   "split": "train",
+   "mechanism": "mixed_repeat",
+   "kind": "single",
+   "episodes": [
+    21
+   ],
+   "origin": "designed_r8",
+   "what": "either setup, then each new try disturbed at the close or just before it",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-mixed_repeat-61",
+   "split": "train",
+   "mechanism": "mixed_repeat",
+   "kind": "single",
+   "episodes": [
+    61
+   ],
+   "origin": "designed_r8",
+   "what": "either setup, then each new try disturbed at the close or just before it",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-mixed_repeat-69",
+   "split": "train",
+   "mechanism": "mixed_repeat",
+   "kind": "single",
+   "episodes": [
+    69
+   ],
+   "origin": "designed_r8",
+   "what": "either setup, then each new try disturbed at the close or just before it",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-mixed_repeat-20",
+   "split": "train",
+   "mechanism": "mixed_repeat",
+   "kind": "single",
+   "episodes": [
+    20
+   ],
+   "origin": "designed_r8",
+   "what": "either setup, then each new try disturbed at the close or just before it",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-mixed_repeat-1",
+   "split": "train",
+   "mechanism": "mixed_repeat",
+   "kind": "single",
+   "episodes": [
+    1
+   ],
+   "origin": "designed_r8",
+   "what": "either setup, then each new try disturbed at the close or just before it",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-mixed_repeat-55",
+   "split": "train",
+   "mechanism": "mixed_repeat",
+   "kind": "single",
+   "episodes": [
+    55
+   ],
+   "origin": "designed_r8",
+   "what": "either setup, then each new try disturbed at the close or just before it",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-mixed_repeat-63",
+   "split": "train",
+   "mechanism": "mixed_repeat",
+   "kind": "single",
+   "episodes": [
+    63
+   ],
+   "origin": "designed_r8",
+   "what": "either setup, then each new try disturbed at the close or just before it",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-mixed_repeat-50",
+   "split": "train",
+   "mechanism": "mixed_repeat",
+   "kind": "single",
+   "episodes": [
+    50
+   ],
+   "origin": "designed_r8",
+   "what": "either setup, then each new try disturbed at the close or just before it",
+   "use": "development",
+   "fresh_scene": false
+  },
+  {
+   "family_id": "train-r8b1-mixed_repeat-27",
+   "split": "train",
+   "mechanism": "mixed_repeat",
+   "kind": "single",
+   "episodes": [
+    27
+   ],
+   "origin": "designed_r8",
+   "what": "either setup, then each new try disturbed at the close or just before it",
+   "use": "development",
+   "fresh_scene": false
+  }
+ ],
+ "rollouts": [
+  {
+   "id": "train-r8b1-edge_twist_repeat-47-L1r0",
+   "split": "train",
+   "family_id": "train-r8b1-edge_twist_repeat-47",
+   "family": "edge_twist_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    47
+   ],
+   "yaw": "none",
+   "seed": 944755925,
+   "params": {
+    "setup": {
+     "yaw_misalignment_deg": 15,
+     "offset_cm": 0.9,
+     "angle_from_gripper_yaw_deg": 180
+    },
+    "repeats": 3,
+    "disturbed_tries": 4,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.63,
+      "angle_from_gripper_yaw_deg": 192.7
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.68,
+      "angle_from_gripper_yaw_deg": 16.8
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.87,
+      "angle_from_gripper_yaw_deg": -4.5
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 15
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 0.9,
+       "angle_deg": 180,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.63,
+       "angle_deg": 192.7,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.68,
+       "angle_deg": 16.8,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.87,
+       "angle_deg": -4.5,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-mixed_repeat-88-L3r0",
+   "split": "train",
+   "family_id": "train-r8b1-mixed_repeat-88",
+   "family": "mixed_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    88
+   ],
+   "yaw": "geometric",
+   "seed": 633607895,
+   "params": {
+    "setup": {
+     "setup_family": "edge_twist_grasp",
+     "yaw_misalignment_deg": 28,
+     "offset_cm": 1.4,
+     "angle_from_gripper_yaw_deg": 180
+    },
+    "repeats": 5,
+    "disturbed_tries": 6,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.31,
+      "angle_from_gripper_yaw_deg": 214.7
+     },
+     {
+      "kind": "pre_close_shift",
+      "shift_cm": 2.25,
+      "angle_deg": 345.7,
+      "delay_steps": 2
+     },
+     {
+      "kind": "pre_close_shift",
+      "shift_cm": 2.41,
+      "angle_deg": 213.9,
+      "delay_steps": 0
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.5,
+      "angle_from_gripper_yaw_deg": 162.4
+     },
+     {
+      "kind": "pre_close_shift",
+      "shift_cm": 2.03,
+      "angle_deg": 134.3,
+      "delay_steps": 4
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 28
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.4,
+       "angle_deg": 180,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.31,
+       "angle_deg": 214.7,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "cube_xy_below": 2.5,
+      "after_steps": 2
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 2.25,
+       "angle_deg": 345.7,
+       "angle_ref": "world"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "cube_xy_below": 2.5,
+      "after_steps": 0
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 2.41,
+       "angle_deg": 213.9,
+       "angle_ref": "world"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.5,
+       "angle_deg": 162.4,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "cube_xy_below": 2.5,
+      "after_steps": 4
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 2.03,
+       "angle_deg": 134.3,
+       "angle_ref": "world"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-nudge_repeat-19-L2r0",
+   "split": "train",
+   "family_id": "train-r8b1-nudge_repeat-19",
+   "family": "nudge_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    19
+   ],
+   "yaw": "none",
+   "seed": 1310808216,
+   "params": {
+    "setup": {
+     "shift_cm": 1.3,
+     "close_steps_before": 2,
+     "angle_from_gripper_yaw_deg": 24.3
+    },
+    "repeats": 5,
+    "disturbed_tries": 6,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.97,
+      "angle_from_gripper_yaw_deg": -0.4
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.93,
+      "angle_from_gripper_yaw_deg": 165.0
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.23,
+      "angle_from_gripper_yaw_deg": -17.7
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.04,
+      "angle_from_gripper_yaw_deg": 159.5
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.14,
+      "angle_from_gripper_yaw_deg": 160.2
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.3,
+       "angle_deg": 24.3,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.97,
+       "angle_deg": -0.4,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.93,
+       "angle_deg": 165.0,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.23,
+       "angle_deg": -17.7,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.04,
+       "angle_deg": 159.5,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.14,
+       "angle_deg": 160.2,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-edge_twist_repeat-91-L2r0",
+   "split": "train",
+   "family_id": "train-r8b1-edge_twist_repeat-91",
+   "family": "edge_twist_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    91
+   ],
+   "yaw": "none",
+   "seed": 1801804435,
+   "params": {
+    "setup": {
+     "yaw_misalignment_deg": 22,
+     "offset_cm": 1.2,
+     "angle_from_gripper_yaw_deg": 180
+    },
+    "repeats": 3,
+    "disturbed_tries": 4,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.95,
+      "angle_from_gripper_yaw_deg": 6.3
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.36,
+      "angle_from_gripper_yaw_deg": 200.5
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.01,
+      "angle_from_gripper_yaw_deg": 11.4
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 22
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.2,
+       "angle_deg": 180,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.95,
+       "angle_deg": 6.3,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.36,
+       "angle_deg": 200.5,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.01,
+       "angle_deg": 11.4,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-mixed_repeat-21-L2r0",
+   "split": "train",
+   "family_id": "train-r8b1-mixed_repeat-21",
+   "family": "mixed_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    21
+   ],
+   "yaw": "geometric",
+   "seed": 2011087088,
+   "params": {
+    "setup": {
+     "setup_family": "edge_twist_grasp",
+     "yaw_misalignment_deg": 22,
+     "offset_cm": 1.2,
+     "angle_from_gripper_yaw_deg": 0
+    },
+    "repeats": 1,
+    "disturbed_tries": 2,
+    "repeat_list": [
+     {
+      "kind": "pre_close_shift",
+      "shift_cm": 1.63,
+      "angle_deg": 306.6,
+      "delay_steps": 2
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 22
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.2,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "cube_xy_below": 2.5,
+      "after_steps": 2
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.63,
+       "angle_deg": 306.6,
+       "angle_ref": "world"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-nudge_repeat-75-L3r0",
+   "split": "train",
+   "family_id": "train-r8b1-nudge_repeat-75",
+   "family": "nudge_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    75
+   ],
+   "yaw": "none",
+   "seed": 1544771200,
+   "params": {
+    "setup": {
+     "shift_cm": 1.8,
+     "close_steps_before": 2,
+     "angle_from_gripper_yaw_deg": -0.6
+    },
+    "repeats": 1,
+    "disturbed_tries": 2,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.24,
+      "angle_from_gripper_yaw_deg": 200.4
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.8,
+       "angle_deg": -0.6,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.24,
+       "angle_deg": 200.4,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-edge_twist_repeat-8-L3r0",
+   "split": "train",
+   "family_id": "train-r8b1-edge_twist_repeat-8",
+   "family": "edge_twist_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    8
+   ],
+   "yaw": "none",
+   "seed": 8020021,
+   "params": {
+    "setup": {
+     "yaw_misalignment_deg": 28,
+     "offset_cm": 1.4,
+     "angle_from_gripper_yaw_deg": 180
+    },
+    "repeats": 3,
+    "disturbed_tries": 4,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.67,
+      "angle_from_gripper_yaw_deg": 9.8
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.33,
+      "angle_from_gripper_yaw_deg": 13.8
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.73,
+      "angle_from_gripper_yaw_deg": 181.9
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 28
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.4,
+       "angle_deg": 180,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.67,
+       "angle_deg": 9.8,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.33,
+       "angle_deg": 13.8,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.73,
+       "angle_deg": 181.9,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-mixed_repeat-61-L3r0",
+   "split": "train",
+   "family_id": "train-r8b1-mixed_repeat-61",
+   "family": "mixed_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    61
+   ],
+   "yaw": "geometric",
+   "seed": 1726671082,
+   "params": {
+    "setup": {
+     "setup_family": "nudge_at_close",
+     "shift_cm": 1.8,
+     "close_steps_before": 2,
+     "angle_from_gripper_yaw_deg": -20.8
+    },
+    "repeats": 1,
+    "disturbed_tries": 2,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.4,
+      "angle_from_gripper_yaw_deg": 152.7
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.8,
+       "angle_deg": -20.8,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.4,
+       "angle_deg": 152.7,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-nudge_repeat-22-L2r0",
+   "split": "train",
+   "family_id": "train-r8b1-nudge_repeat-22",
+   "family": "nudge_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    22
+   ],
+   "yaw": "none",
+   "seed": 1140880385,
+   "params": {
+    "setup": {
+     "shift_cm": 1.3,
+     "close_steps_before": 2,
+     "angle_from_gripper_yaw_deg": 3.5
+    },
+    "repeats": 3,
+    "disturbed_tries": 4,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.06,
+      "angle_from_gripper_yaw_deg": -17.3
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.9,
+      "angle_from_gripper_yaw_deg": -12.5
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.35,
+      "angle_from_gripper_yaw_deg": 194.0
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.3,
+       "angle_deg": 3.5,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.06,
+       "angle_deg": -17.3,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.9,
+       "angle_deg": -12.5,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.35,
+       "angle_deg": 194.0,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-edge_twist_repeat-48-L2r0",
+   "split": "train",
+   "family_id": "train-r8b1-edge_twist_repeat-48",
+   "family": "edge_twist_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    48
+   ],
+   "yaw": "none",
+   "seed": 1162389408,
+   "params": {
+    "setup": {
+     "yaw_misalignment_deg": 22,
+     "offset_cm": 1.2,
+     "angle_from_gripper_yaw_deg": 180
+    },
+    "repeats": 2,
+    "disturbed_tries": 3,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.18,
+      "angle_from_gripper_yaw_deg": 182.8
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.13,
+      "angle_from_gripper_yaw_deg": -10.5
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 22
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.2,
+       "angle_deg": 180,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.18,
+       "angle_deg": 182.8,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.13,
+       "angle_deg": -10.5,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-mixed_repeat-69-L1r0",
+   "split": "train",
+   "family_id": "train-r8b1-mixed_repeat-69",
+   "family": "mixed_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    69
+   ],
+   "yaw": "geometric",
+   "seed": 573385521,
+   "params": {
+    "setup": {
+     "setup_family": "nudge_at_close",
+     "shift_cm": 0.8,
+     "close_steps_before": 1,
+     "angle_from_gripper_yaw_deg": 11.6
+    },
+    "repeats": 3,
+    "disturbed_tries": 4,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.63,
+      "angle_from_gripper_yaw_deg": 28.5
+     },
+     {
+      "kind": "pre_close_shift",
+      "shift_cm": 1.27,
+      "angle_deg": 230.7,
+      "delay_steps": 4
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.8,
+      "angle_from_gripper_yaw_deg": 195.9
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 1
+      },
+      {
+       "op": "nudge",
+       "r_cm": 0.8,
+       "angle_deg": 11.6,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.63,
+       "angle_deg": 28.5,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "cube_xy_below": 2.5,
+      "after_steps": 4
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.27,
+       "angle_deg": 230.7,
+       "angle_ref": "world"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.8,
+       "angle_deg": 195.9,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-nudge_repeat-47-L3r0",
+   "split": "train",
+   "family_id": "train-r8b1-nudge_repeat-47",
+   "family": "nudge_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    47
+   ],
+   "yaw": "geometric",
+   "seed": 2037581199,
+   "params": {
+    "setup": {
+     "shift_cm": 1.8,
+     "close_steps_before": 2,
+     "angle_from_gripper_yaw_deg": -24.7
+    },
+    "repeats": 1,
+    "disturbed_tries": 2,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.43,
+      "angle_from_gripper_yaw_deg": 210.0
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.8,
+       "angle_deg": -24.7,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.43,
+       "angle_deg": 210.0,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-edge_twist_repeat-27-L3r0",
+   "split": "train",
+   "family_id": "train-r8b1-edge_twist_repeat-27",
+   "family": "edge_twist_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    27
+   ],
+   "yaw": "none",
+   "seed": 40834372,
+   "params": {
+    "setup": {
+     "yaw_misalignment_deg": 28,
+     "offset_cm": 1.4,
+     "angle_from_gripper_yaw_deg": 180
+    },
+    "repeats": 1,
+    "disturbed_tries": 2,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.79,
+      "angle_from_gripper_yaw_deg": 154.7
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 28
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.4,
+       "angle_deg": 180,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.79,
+       "angle_deg": 154.7,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-mixed_repeat-20-L2r0",
+   "split": "train",
+   "family_id": "train-r8b1-mixed_repeat-20",
+   "family": "mixed_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    20
+   ],
+   "yaw": "geometric",
+   "seed": 1929806891,
+   "params": {
+    "setup": {
+     "setup_family": "edge_twist_grasp",
+     "yaw_misalignment_deg": 22,
+     "offset_cm": 1.2,
+     "angle_from_gripper_yaw_deg": 0
+    },
+    "repeats": 5,
+    "disturbed_tries": 6,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.29,
+      "angle_from_gripper_yaw_deg": -32.0
+     },
+     {
+      "kind": "pre_close_shift",
+      "shift_cm": 1.6,
+      "angle_deg": 220.1,
+      "delay_steps": 4
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.32,
+      "angle_from_gripper_yaw_deg": -43.4
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.13,
+      "angle_from_gripper_yaw_deg": 35.0
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.2,
+      "angle_from_gripper_yaw_deg": 218.5
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 22
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.2,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.29,
+       "angle_deg": -32.0,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "cube_xy_below": 2.5,
+      "after_steps": 4
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.6,
+       "angle_deg": 220.1,
+       "angle_ref": "world"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.32,
+       "angle_deg": -43.4,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.13,
+       "angle_deg": 35.0,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.2,
+       "angle_deg": 218.5,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-nudge_repeat-85-L1r0",
+   "split": "train",
+   "family_id": "train-r8b1-nudge_repeat-85",
+   "family": "nudge_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    85
+   ],
+   "yaw": "geometric",
+   "seed": 1849318180,
+   "params": {
+    "setup": {
+     "shift_cm": 0.8,
+     "close_steps_before": 1,
+     "angle_from_gripper_yaw_deg": -8.2
+    },
+    "repeats": 3,
+    "disturbed_tries": 4,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.63,
+      "angle_from_gripper_yaw_deg": 184.7
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.64,
+      "angle_from_gripper_yaw_deg": 0.5
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.9,
+      "angle_from_gripper_yaw_deg": 153.7
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 1
+      },
+      {
+       "op": "nudge",
+       "r_cm": 0.8,
+       "angle_deg": -8.2,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.63,
+       "angle_deg": 184.7,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.64,
+       "angle_deg": 0.5,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.9,
+       "angle_deg": 153.7,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-edge_twist_repeat-77-L1r0",
+   "split": "train",
+   "family_id": "train-r8b1-edge_twist_repeat-77",
+   "family": "edge_twist_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    77
+   ],
+   "yaw": "none",
+   "seed": 315169476,
+   "params": {
+    "setup": {
+     "yaw_misalignment_deg": 15,
+     "offset_cm": 0.9,
+     "angle_from_gripper_yaw_deg": 0
+    },
+    "repeats": 2,
+    "disturbed_tries": 3,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.83,
+      "angle_from_gripper_yaw_deg": 174.3
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.67,
+      "angle_from_gripper_yaw_deg": 17.7
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 15
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 0.9,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.83,
+       "angle_deg": 174.3,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.67,
+       "angle_deg": 17.7,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-mixed_repeat-1-L3r0",
+   "split": "train",
+   "family_id": "train-r8b1-mixed_repeat-1",
+   "family": "mixed_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    1
+   ],
+   "yaw": "none",
+   "seed": 1693010932,
+   "params": {
+    "setup": {
+     "setup_family": "nudge_at_close",
+     "shift_cm": 1.8,
+     "close_steps_before": 2,
+     "angle_from_gripper_yaw_deg": -10.8
+    },
+    "repeats": 5,
+    "disturbed_tries": 6,
+    "repeat_list": [
+     {
+      "kind": "pre_close_shift",
+      "shift_cm": 2.9,
+      "angle_deg": 139.9,
+      "delay_steps": 4
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.21,
+      "angle_from_gripper_yaw_deg": 191.1
+     },
+     {
+      "kind": "pre_close_shift",
+      "shift_cm": 2.47,
+      "angle_deg": 121.5,
+      "delay_steps": 2
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.48,
+      "angle_from_gripper_yaw_deg": 153.2
+     },
+     {
+      "kind": "pre_close_shift",
+      "shift_cm": 2.99,
+      "angle_deg": 172.5,
+      "delay_steps": 2
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.8,
+       "angle_deg": -10.8,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "cube_xy_below": 2.5,
+      "after_steps": 4
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 2.9,
+       "angle_deg": 139.9,
+       "angle_ref": "world"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.21,
+       "angle_deg": 191.1,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "cube_xy_below": 2.5,
+      "after_steps": 2
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 2.47,
+       "angle_deg": 121.5,
+       "angle_ref": "world"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.48,
+       "angle_deg": 153.2,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "cube_xy_below": 2.5,
+      "after_steps": 2
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 2.99,
+       "angle_deg": 172.5,
+       "angle_ref": "world"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-nudge_repeat-18-L2r0",
+   "split": "train",
+   "family_id": "train-r8b1-nudge_repeat-18",
+   "family": "nudge_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    18
+   ],
+   "yaw": "none",
+   "seed": 2036010941,
+   "params": {
+    "setup": {
+     "shift_cm": 1.3,
+     "close_steps_before": 2,
+     "angle_from_gripper_yaw_deg": -7.5
+    },
+    "repeats": 2,
+    "disturbed_tries": 3,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.08,
+      "angle_from_gripper_yaw_deg": 21.1
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.38,
+      "angle_from_gripper_yaw_deg": -5.8
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.3,
+       "angle_deg": -7.5,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.08,
+       "angle_deg": 21.1,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.38,
+       "angle_deg": -5.8,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-edge_twist_repeat-58-L2r0",
+   "split": "train",
+   "family_id": "train-r8b1-edge_twist_repeat-58",
+   "family": "edge_twist_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    58
+   ],
+   "yaw": "none",
+   "seed": 895979009,
+   "params": {
+    "setup": {
+     "yaw_misalignment_deg": 22,
+     "offset_cm": 1.2,
+     "angle_from_gripper_yaw_deg": 0
+    },
+    "repeats": 3,
+    "disturbed_tries": 4,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.09,
+      "angle_from_gripper_yaw_deg": 197.4
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.3,
+      "angle_from_gripper_yaw_deg": -7.1
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.32,
+      "angle_from_gripper_yaw_deg": -7.5
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 22
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.2,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.09,
+       "angle_deg": 197.4,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.3,
+       "angle_deg": -7.1,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.32,
+       "angle_deg": -7.5,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-mixed_repeat-55-L2r0",
+   "split": "train",
+   "family_id": "train-r8b1-mixed_repeat-55",
+   "family": "mixed_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    55
+   ],
+   "yaw": "none",
+   "seed": 1017893202,
+   "params": {
+    "setup": {
+     "setup_family": "nudge_at_close",
+     "shift_cm": 1.3,
+     "close_steps_before": 2,
+     "angle_from_gripper_yaw_deg": 171.3
+    },
+    "repeats": 1,
+    "disturbed_tries": 2,
+    "repeat_list": [
+     {
+      "kind": "pre_close_shift",
+      "shift_cm": 2.14,
+      "angle_deg": 359.9,
+      "delay_steps": 2
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.3,
+       "angle_deg": 171.3,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "cube_xy_below": 2.5,
+      "after_steps": 2
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 2.14,
+       "angle_deg": 359.9,
+       "angle_ref": "world"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-nudge_repeat-35-L3r0",
+   "split": "train",
+   "family_id": "train-r8b1-nudge_repeat-35",
+   "family": "nudge_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    35
+   ],
+   "yaw": "none",
+   "seed": 363340695,
+   "params": {
+    "setup": {
+     "shift_cm": 1.8,
+     "close_steps_before": 2,
+     "angle_from_gripper_yaw_deg": 179.3
+    },
+    "repeats": 1,
+    "disturbed_tries": 2,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.69,
+      "angle_from_gripper_yaw_deg": -9.0
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.8,
+       "angle_deg": 179.3,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.69,
+       "angle_deg": -9.0,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-edge_twist_repeat-97-L3r0",
+   "split": "train",
+   "family_id": "train-r8b1-edge_twist_repeat-97",
+   "family": "edge_twist_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    97
+   ],
+   "yaw": "none",
+   "seed": 585910578,
+   "params": {
+    "setup": {
+     "yaw_misalignment_deg": 28,
+     "offset_cm": 1.4,
+     "angle_from_gripper_yaw_deg": 180
+    },
+    "repeats": 5,
+    "disturbed_tries": 6,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.24,
+      "angle_from_gripper_yaw_deg": 150.3
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.74,
+      "angle_from_gripper_yaw_deg": 189.2
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.32,
+      "angle_from_gripper_yaw_deg": 1.9
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.29,
+      "angle_from_gripper_yaw_deg": 185.0
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.56,
+      "angle_from_gripper_yaw_deg": 205.5
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 28
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.4,
+       "angle_deg": 180,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.24,
+       "angle_deg": 150.3,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.74,
+       "angle_deg": 189.2,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.32,
+       "angle_deg": 1.9,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.29,
+       "angle_deg": 185.0,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.56,
+       "angle_deg": 205.5,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-mixed_repeat-63-L3r0",
+   "split": "train",
+   "family_id": "train-r8b1-mixed_repeat-63",
+   "family": "mixed_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    63
+   ],
+   "yaw": "geometric",
+   "seed": 2037019264,
+   "params": {
+    "setup": {
+     "setup_family": "edge_twist_grasp",
+     "yaw_misalignment_deg": 28,
+     "offset_cm": 1.4,
+     "angle_from_gripper_yaw_deg": 0
+    },
+    "repeats": 2,
+    "disturbed_tries": 3,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.42,
+      "angle_from_gripper_yaw_deg": 207.4
+     },
+     {
+      "kind": "pre_close_shift",
+      "shift_cm": 2.72,
+      "angle_deg": 170.7,
+      "delay_steps": 2
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 28
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.4,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.42,
+       "angle_deg": 207.4,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "cube_xy_below": 2.5,
+      "after_steps": 2
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 2.72,
+       "angle_deg": 170.7,
+       "angle_ref": "world"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-nudge_repeat-64-L2r0",
+   "split": "train",
+   "family_id": "train-r8b1-nudge_repeat-64",
+   "family": "nudge_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    64
+   ],
+   "yaw": "geometric",
+   "seed": 653963697,
+   "params": {
+    "setup": {
+     "shift_cm": 1.3,
+     "close_steps_before": 2,
+     "angle_from_gripper_yaw_deg": 1.7
+    },
+    "repeats": 3,
+    "disturbed_tries": 4,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.28,
+      "angle_from_gripper_yaw_deg": 180.9
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.91,
+      "angle_from_gripper_yaw_deg": 209.6
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.36,
+      "angle_from_gripper_yaw_deg": 0.6
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.3,
+       "angle_deg": 1.7,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.28,
+       "angle_deg": 180.9,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.91,
+       "angle_deg": 209.6,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.36,
+       "angle_deg": 0.6,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-edge_twist_repeat-61-L2r0",
+   "split": "train",
+   "family_id": "train-r8b1-edge_twist_repeat-61",
+   "family": "edge_twist_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    61
+   ],
+   "yaw": "none",
+   "seed": 1271652496,
+   "params": {
+    "setup": {
+     "yaw_misalignment_deg": 22,
+     "offset_cm": 1.2,
+     "angle_from_gripper_yaw_deg": 0
+    },
+    "repeats": 1,
+    "disturbed_tries": 2,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.98,
+      "angle_from_gripper_yaw_deg": -18.7
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 22
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.2,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.98,
+       "angle_deg": -18.7,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-mixed_repeat-50-L1r0",
+   "split": "train",
+   "family_id": "train-r8b1-mixed_repeat-50",
+   "family": "mixed_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    50
+   ],
+   "yaw": "geometric",
+   "seed": 1414194676,
+   "params": {
+    "setup": {
+     "setup_family": "nudge_at_close",
+     "shift_cm": 0.8,
+     "close_steps_before": 1,
+     "angle_from_gripper_yaw_deg": 171.1
+    },
+    "repeats": 2,
+    "disturbed_tries": 3,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.84,
+      "angle_from_gripper_yaw_deg": 174.9
+     },
+     {
+      "kind": "pre_close_shift",
+      "shift_cm": 1.04,
+      "angle_deg": 44.9,
+      "delay_steps": 0
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 1
+      },
+      {
+       "op": "nudge",
+       "r_cm": 0.8,
+       "angle_deg": 171.1,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.84,
+       "angle_deg": 174.9,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "cube_xy_below": 2.5,
+      "after_steps": 0
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.04,
+       "angle_deg": 44.9,
+       "angle_ref": "world"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-nudge_repeat-49-L3r0",
+   "split": "train",
+   "family_id": "train-r8b1-nudge_repeat-49",
+   "family": "nudge_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    49
+   ],
+   "yaw": "geometric",
+   "seed": 1816273145,
+   "params": {
+    "setup": {
+     "shift_cm": 1.8,
+     "close_steps_before": 2,
+     "angle_from_gripper_yaw_deg": 203.9
+    },
+    "repeats": 5,
+    "disturbed_tries": 6,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.42,
+      "angle_from_gripper_yaw_deg": -6.2
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.36,
+      "angle_from_gripper_yaw_deg": -5.0
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.4,
+      "angle_from_gripper_yaw_deg": -2.8
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.2,
+      "angle_from_gripper_yaw_deg": -29.8
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.43,
+      "angle_from_gripper_yaw_deg": -4.5
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 2
+      },
+      {
+       "op": "nudge",
+       "r_cm": 1.8,
+       "angle_deg": 203.9,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.42,
+       "angle_deg": -6.2,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.36,
+       "angle_deg": -5.0,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.4,
+       "angle_deg": -2.8,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.2,
+       "angle_deg": -29.8,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.43,
+       "angle_deg": -4.5,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-edge_twist_repeat-7-L3r0",
+   "split": "train",
+   "family_id": "train-r8b1-edge_twist_repeat-7",
+   "family": "edge_twist_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "severe",
+   "kind": "single",
+   "episodes": [
+    7
+   ],
+   "yaw": "none",
+   "seed": 1940341364,
+   "params": {
+    "setup": {
+     "yaw_misalignment_deg": 28,
+     "offset_cm": 1.4,
+     "angle_from_gripper_yaw_deg": 0
+    },
+    "repeats": 5,
+    "disturbed_tries": 6,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.31,
+      "angle_from_gripper_yaw_deg": 4.6
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.6,
+      "angle_from_gripper_yaw_deg": 163.9
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.43,
+      "angle_from_gripper_yaw_deg": 161.2
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.62,
+      "angle_from_gripper_yaw_deg": -17.8
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 1.26,
+      "angle_from_gripper_yaw_deg": 191.2
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 28
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.4,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.31,
+       "angle_deg": 4.6,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.6,
+       "angle_deg": 163.9,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.43,
+       "angle_deg": 161.2,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.62,
+       "angle_deg": -17.8,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.26,
+       "angle_deg": 191.2,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-mixed_repeat-27-L2r0",
+   "split": "train",
+   "family_id": "train-r8b1-mixed_repeat-27",
+   "family": "mixed_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "moderate",
+   "kind": "single",
+   "episodes": [
+    27
+   ],
+   "yaw": "none",
+   "seed": 2114935419,
+   "params": {
+    "setup": {
+     "setup_family": "edge_twist_grasp",
+     "yaw_misalignment_deg": 22,
+     "offset_cm": 1.2,
+     "angle_from_gripper_yaw_deg": 0
+    },
+    "repeats": 1,
+    "disturbed_tries": 2,
+    "repeat_list": [
+     {
+      "kind": "pre_close_shift",
+      "shift_cm": 1.92,
+      "angle_deg": 122.2,
+      "delay_steps": 4
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "yaw_to",
+       "target_deg": 22
+      },
+      {
+       "op": "servo",
+       "ref": "cube",
+       "r_cm": 1.2,
+       "angle_deg": 0,
+       "angle_ref": "gripper_yaw",
+       "tol_cm": 0.15
+      },
+      {
+       "op": "close",
+       "steps": 8,
+       "until_hold": true
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ],
+      "cube_xy_below": 2.5,
+      "after_steps": 4
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 1.92,
+       "angle_deg": 122.2,
+       "angle_ref": "world"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "train-r8b1-nudge_repeat-27-L1r0",
+   "split": "train",
+   "family_id": "train-r8b1-nudge_repeat-27",
+   "family": "nudge_repeat",
+   "category": "grasping",
+   "origin": "designed_r8",
+   "purpose": "dataset",
+   "source_template": null,
+   "level": "mild",
+   "kind": "single",
+   "episodes": [
+    27
+   ],
+   "yaw": "geometric",
+   "seed": 1587857510,
+   "params": {
+    "setup": {
+     "shift_cm": 0.8,
+     "close_steps_before": 1,
+     "angle_from_gripper_yaw_deg": -1.3
+    },
+    "repeats": 2,
+    "disturbed_tries": 3,
+    "repeat_list": [
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.82,
+      "angle_from_gripper_yaw_deg": 193.6
+     },
+     {
+      "kind": "pad_nudge",
+      "shift_cm": 0.66,
+      "angle_from_gripper_yaw_deg": 201.4
+     }
+    ]
+   },
+   "stages": [
+    {
+     "driver": "rules",
+     "until": {
+      "phase": [
+       "close the gripper on the cube"
+      ],
+      "fingers": [
+       "open"
+      ]
+     },
+     "script": [
+      {
+       "op": "close",
+       "steps": 1
+      },
+      {
+       "op": "nudge",
+       "r_cm": 0.8,
+       "angle_deg": -1.3,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.82,
+       "angle_deg": 193.6,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing",
+       "holding"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "open"
+      ],
+      "phase": [
+       "move above the cube",
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": []
+    },
+    {
+     "driver": "router",
+     "until": {
+      "cube": 1,
+      "fingers": [
+       "closing"
+      ],
+      "phase": [
+       "lower the gripper onto the cube",
+       "close the gripper on the cube"
+      ]
+     },
+     "script": [
+      {
+       "op": "nudge",
+       "r_cm": 0.66,
+       "angle_deg": 201.4,
+       "angle_ref": "gripper_yaw"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

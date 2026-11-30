@@ -1,0 +1,6 @@
+# Design v2, gate threshold sensitivity on the two smoke scenes with a failed grasp attempt. Thresholds chosen on the
+# validation split of round 9: 0.4703 = lowest threshold with precision >= 0.8 (recall 0.84), 0.6595 = precision >= 0.9 (recall 0.77).
+--mode adaptive --episode 101 --plan repeated_close --severity severe --seed 0 --threshold 0.4703 --tag repeated-p80 --out-dir runs/design_v2_threshold
+--mode adaptive --episode 101 --plan repeated_close --severity severe --seed 0 --threshold 0.6595 --tag repeated-p90 --out-dir runs/design_v2_threshold
+--mode adaptive --episode 101 --plan early_close --severity severe --seed 1 --threshold 0.4703 --tag early-p80 --out-dir runs/design_v2_threshold
+--mode adaptive --episode 101 --plan early_close --severity severe --seed 1 --threshold 0.6595 --tag early-p90 --out-dir runs/design_v2_threshold

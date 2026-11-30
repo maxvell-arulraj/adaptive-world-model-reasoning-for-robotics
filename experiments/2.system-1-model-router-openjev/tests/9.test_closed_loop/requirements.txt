@@ -1,0 +1,18 @@
+# Top-level packages of the stage-9 closed-loop test (Python 3.12, CUDA GPU): the OpenJev-4B 4-bit router
+# of the experiment folder plus the OGBench simulator, in one isolated venv. Exact versions of everything
+# installed are in requirements-freeze.txt.
+# Router (same pins as ../../requirements-freeze.txt; the OpenJev runtime is the clone in ../../original-openjev):
+huggingface_hub==1.33.0
+torch==2.14.1
+transformers==5.12.1
+bitsandbytes==0.50.2
+accelerate==1.15.0
+-e ../../original-openjev[serve]
+fla-core==0.5.2
+# Simulator (same mujoco / gymnasium versions as the Fast-LeWM venv that holds the dataset tools) and dataset access:
+ogbench==1.2.1
+mujoco==3.6.0
+gymnasium==1.2.3
+h5py
+hdf5plugin==6.0.0  # filters of the compressed frames in the dataset
+pillow

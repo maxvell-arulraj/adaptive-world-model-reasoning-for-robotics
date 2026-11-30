@@ -1,0 +1,20 @@
+# Generated outputs of the continuous policy study. The scripts recreate them (see README.md);
+# files that are already tracked (the run used by the model comparison) stay tracked.
+
+# Rollout manifest and evaluation suites (make_manifest.py, make_eval_suites.py), read by generate.py and evaluate.py
+manifest/
+
+# Expert rollouts, relabelled round 9 states, training sets and the expert's evaluation
+generated/
+round9/
+sets/
+expert_reference/
+
+# Training runs, logs, ablation and final-evaluation tables and figures
+train_runs/
+logs/
+ablation/figures/
+ablation/results*
+ablation/progress_*.log
+final/final.png
+final/results_final.*

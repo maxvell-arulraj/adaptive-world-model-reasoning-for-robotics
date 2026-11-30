@@ -1,0 +1,4 @@
+# Generated outputs of the adaptive reasoning system. The scripts recreate them (see README.md).
+runs/
+logs/
+tests/results/

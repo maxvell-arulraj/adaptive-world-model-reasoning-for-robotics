@@ -1,0 +1,10 @@
+{
+ "MLP": {"config": "A_mlp-rel-bce", "seeds": [0, 1, 2], "why": "simplest network; best validation score of the study (0.997), relative inputs and cross-entropy gripper (stages A and B)"},
+ "MLP + chunking": {"config": "C2_k4-cleanfuture", "seeds": [0, 1, 2], "execution": "open:4", "why": "best chunked MLP (0.996): K = 4, futures from clean rollouts, 4 actions per decision (stages C and C2)"},
+ "GRU-8": {"config": "D_gru-h8", "seeds": [0, 1, 2], "why": "recurrent memory over 8 states (0.994; lowest on-policy error of the recurrent runs, stage D)"},
+ "GRU-16": {"config": "D_gru-h16", "seeds": [0, 1, 2], "why": "recurrent memory over 16 states (0.994, stage D)"},
+ "Transformer + chunking": {"config": "E_tr-h16-k4", "seeds": [0, 1, 2], "execution": "open:4", "why": "best chunked transformer (0.990): ACT-style decoder, 16 states, K = 4, clean futures, 4 actions per decision (stage E)"},
+ "Transformer (one action)": {"config": "E_tr-h16-k1", "seeds": [0, 1, 2], "why": "extra: best transformer (0.996) and closest imitator of the study; tells whether chunking changes anything on the held-out sets"},
+ "DAgger (MLP)": {"config": "F_mlp-dagger-it2", "seeds": [0, 1, 2], "why": "best DAgger iteration (0.996, lowest gripper disagreement 1.5 %), MLP base (stage F)"},
+ "DAgger control (MLP)": {"config": "F_mlp-ctrl-it2", "seeds": [0, 1, 2], "why": "extra: same extra volume of expert rollouts from the same starts, paired with the DAgger finalist"}
+}

@@ -1,0 +1,25 @@
+# Local environment: direnv file (sets STABLEWM_HOME), Python venvs and caches, editor settings
+.envrc
+.venv/
+__pycache__/
+.vscode/
+
+# Data and model files, downloaded and built locally (see datasets/README.md)
+stablewm-data/
+
+# Default output folders of the dataset tools (experiments/4.test-scripts)
+outputs/
+
+# Upstream LeWM clone (see model-leworld-model/README.md)
+model-leworld-model/original-lewm/
+
+# Upstream Fast-LeWM clone (see model-fast-leworld-model/README.md)
+model-fast-leworld-model/original-fast-leworld-model/
+
+# Upstream OpenJev clone (see experiments/2.system-1-model-router-openjev/README.md)
+experiments/2.system-1-model-router-openjev/original-openjev/
+
+# Upstream SemIf clone (see experiments/3.system-1-model-router-semif/README.md)
+experiments/3.system-1-model-router-semif/original-semif/
+
+# Folder-specific generated outputs are listed in the .gitignore of each folder.

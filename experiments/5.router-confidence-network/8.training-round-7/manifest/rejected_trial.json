@@ -1,0 +1,83 @@
+[
+ {
+  "split": "train",
+  "family": "pad_edge_grasp",
+  "episodes": [
+   65
+  ],
+  "variant": "train-r7b1-pad_edge_grasp-65-L2r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "drop_during_carry",
+  "episodes": [
+   64
+  ],
+  "variant": "train-r7b1-drop_during_carry-64-L3r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "drop_during_carry",
+  "episodes": [
+   65
+  ],
+  "variant": "train-r7b1-drop_during_carry-65-L2r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "nudge_at_close",
+  "episodes": [
+   65
+  ],
+  "variant": "train-r7b1-nudge_at_close-65-L3r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "pad_edge_grasp",
+  "episodes": [
+   32
+  ],
+  "variant": "train-r7b1-pad_edge_grasp-32-L2r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "edge_twist_grasp",
+  "episodes": [
+   65
+  ],
+  "variant": "train-r7b1-edge_twist_grasp-65-L2r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "drop_during_carry",
+  "episodes": [
+   96
+  ],
+  "variant": "train-r7b1-drop_during_carry-96-L3r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "high_grasp",
+  "episodes": [
+   32
+  ],
+  "variant": "train-r7b1-high_grasp-32-L1r0",
+  "stop": "setup_finished"
+ },
+ {
+  "split": "train",
+  "family": "nudge_at_close",
+  "episodes": [
+   78
+  ],
+  "variant": "train-r7b1-nudge_at_close-78-L2r0",
+  "stop": "setup_finished"
+ }
+]

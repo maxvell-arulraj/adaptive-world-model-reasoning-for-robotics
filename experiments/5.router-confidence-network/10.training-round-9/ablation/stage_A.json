@@ -1,0 +1,9 @@
+{"stage": "A", "seeds": [0, 1, 2], "common": ["--epochs", "400"],
+ "configs": [
+  {"name": "A-mlp",     "args": ["--model", "mlp"]},
+  {"name": "A-mlp-tw",  "args": ["--model", "mlp", "--type-weights"]},
+  {"name": "A-mlph",    "args": ["--model", "mlp_hist"]},
+  {"name": "A-mlph-tw", "args": ["--model", "mlp_hist", "--type-weights"]},
+  {"name": "A-gru8",    "args": ["--model", "gru", "--history-len", "8"]},
+  {"name": "A-gru8-tw", "args": ["--model", "gru", "--history-len", "8", "--type-weights"]}
+ ]}

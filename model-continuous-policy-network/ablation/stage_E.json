@@ -1,0 +1,9 @@
+{"stage": "E", "seeds": [0, 1, 2], "common": ["--model", "transformer", "--features", "rel", "--gripper-loss", "bce", "--d-model", "128", "--heads", "4", "--layers", "2", "--dec-layers", "1", "--dropout", "0.1", "--epochs", "40"],
+ "configs": [
+  {"name": "tr-h16-k1", "args": ["--history", "16", "--chunk", "1"]},
+  {"name": "tr-h16-k4", "args": ["--history", "16", "--chunk", "4", "--chunk-future-origins", "0", "--execution", "open:4"]},
+  {"name": "tr-h16-k8", "args": ["--history", "16", "--chunk", "8", "--chunk-future-origins", "0", "--execution", "open:4"]},
+  {"name": "tr-h8-k4", "args": ["--history", "8", "--chunk", "4", "--chunk-future-origins", "0", "--execution", "open:4"]},
+  {"name": "tr-h16-k8-ens", "from": "E_tr-h16-k8", "execution": "ens:0.0"},
+  {"name": "tr-h16-k8-first", "from": "E_tr-h16-k8", "execution": "first"}
+ ]}

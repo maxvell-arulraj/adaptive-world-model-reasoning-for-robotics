@@ -1,0 +1,40 @@
+# Generated outputs of the confidence-network experiment. The scripts recreate them (see README.md);
+# files that are already tracked (the round 9 datasets and gate run) stay tracked.
+
+# Expert records and router answers rebuilt from the dataset
+1.dataset/records/
+1.dataset/perception/
+1.dataset/router/
+4.training-round-3/episodes/
+
+# Rollouts, dry runs, training runs and their logs
+runs/
+runs_dry/
+train_runs/
+pilot/
+logs/
+*.log
+*.out
+tensorboard/
+
+# Datasets, labels and reports built from the rollouts
+dataset_*.npz
+dataset_*.csv
+dataset_*_summary.json
+*_excluded.json
+labels/
+templates/
+evaluation/
+audit/
+audits/
+coverage/
+closed/
+trial/
+report_figures/
+**/manifest/*.md
+**/splits/*.md
+10.training-round-9/balance_report.md
+10.training-round-9/eval/*
+!10.training-round-9/eval/eval_runs.csv
+10.training-round-9/ablation/*
+!10.training-round-9/ablation/stage_*.json

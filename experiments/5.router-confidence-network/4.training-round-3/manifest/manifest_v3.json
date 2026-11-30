@@ -1,0 +1,8957 @@
+{
+ "name": "v3",
+ "generated": "20261110-181541",
+ "seed": 0,
+ "args": {
+  "name": "v3",
+  "rollouts": 500,
+  "split_fractions": [
+   0.65,
+   0.15,
+   0.2
+  ],
+  "final_rollouts": 40,
+  "fresh": "101-130",
+  "two_cube_fraction": 0.2,
+  "router_fraction": 0.7,
+  "seed": 0,
+  "out_dir": "experiments/5.router-confidence-network/4.training-round-3/manifest"
+ },
+ "pools": {
+  "train": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89
+  ],
+  "val": [
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97
+  ],
+  "test": [
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70
+  ],
+  "final": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130
+  ]
+ },
+ "closed_loop_episodes": [
+  98,
+  99,
+  100
+ ],
+ "plans": {
+  "control": [],
+  "early_close": [
+   "early_close"
+  ],
+  "offcentre_close": [
+   "offcentre_close"
+  ],
+  "drop": [
+   "drop"
+  ],
+  "nudge_cube": [
+   "nudge_cube"
+  ],
+  "target_offset": [
+   "target_offset"
+  ],
+  "descent_drift": [
+   "descent_drift"
+  ],
+  "repeated_close": [
+   "repeated_close"
+  ],
+  "early_close+drop": [
+   "early_close",
+   "drop"
+  ],
+  "offcentre_close+descent_drift": [
+   "offcentre_close",
+   "descent_drift"
+  ],
+  "nudge_cube+offcentre_close": [
+   "nudge_cube",
+   "offcentre_close"
+  ],
+  "drop+target_offset": [
+   "drop",
+   "target_offset"
+  ],
+  "repeated_close+drop": [
+   "repeated_close",
+   "drop"
+  ],
+  "early_close+descent_drift": [
+   "early_close",
+   "descent_drift"
+  ]
+ },
+ "plan_weights": {
+  "control": 0.14,
+  "early_close": 0.11,
+  "offcentre_close": 0.1,
+  "drop": 0.09,
+  "nudge_cube": 0.07,
+  "target_offset": 0.07,
+  "descent_drift": 0.08,
+  "repeated_close": 0.07,
+  "early_close+drop": 0.06,
+  "offcentre_close+descent_drift": 0.05,
+  "nudge_cube+offcentre_close": 0.05,
+  "drop+target_offset": 0.04,
+  "repeated_close+drop": 0.04,
+  "early_close+descent_drift": 0.03
+ },
+ "severity_weights": {
+  "mild": 0.3,
+  "moderate": 0.45,
+  "severe": 0.25
+ },
+ "yaw_weights": {
+  "geometric": 0.7,
+  "none": 0.3
+ },
+ "counts": {
+  "train": 325,
+  "val": 75,
+  "test": 100,
+  "final": 40
+ },
+ "rollouts": [
+  {
+   "id": "train-0000",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    16
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 514041964
+  },
+  {
+   "id": "train-0001",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    27
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 2032646511
+  },
+  {
+   "id": "train-0002",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    20
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 194890680
+  },
+  {
+   "id": "train-0003",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    8
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1018360727
+  },
+  {
+   "id": "train-0004",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    71
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 2049967474
+  },
+  {
+   "id": "train-0005",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    34
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 166879142
+  },
+  {
+   "id": "train-0006",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    80
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 890466655
+  },
+  {
+   "id": "train-0007",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    4
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 1776774048
+  },
+  {
+   "id": "train-0008",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    81,
+    87
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+descent_drift",
+   "plan": [
+    "early_close",
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 701897158
+  },
+  {
+   "id": "train-0009",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    87
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 499017044
+  },
+  {
+   "id": "train-0010",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    10
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1991575180
+  },
+  {
+   "id": "train-0011",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    2,
+    73
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1062733147
+  },
+  {
+   "id": "train-0012",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    73,
+    80
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1635307037
+  },
+  {
+   "id": "train-0013",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    23
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 555907480
+  },
+  {
+   "id": "train-0014",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    24
+   ],
+   "driver": "rules",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 971614501
+  },
+  {
+   "id": "train-0015",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    72
+   ],
+   "driver": "rules",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 886688143
+  },
+  {
+   "id": "train-0016",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    11
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 2020595744
+  },
+  {
+   "id": "train-0017",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    35
+   ],
+   "driver": "rules",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 92485438
+  },
+  {
+   "id": "train-0018",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    30,
+    15
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1401479130
+  },
+  {
+   "id": "train-0019",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    18
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1055562759
+  },
+  {
+   "id": "train-0020",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    83
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 2096936868
+  },
+  {
+   "id": "train-0021",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    3
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 584160036
+  },
+  {
+   "id": "train-0022",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    1
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 1889996323
+  },
+  {
+   "id": "train-0023",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    84
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1762818387
+  },
+  {
+   "id": "train-0024",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    17
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 358743432
+  },
+  {
+   "id": "train-0025",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    21
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 960169880
+  },
+  {
+   "id": "train-0026",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    36
+   ],
+   "driver": "router",
+   "plan_name": "early_close+descent_drift",
+   "plan": [
+    "early_close",
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 13762970
+  },
+  {
+   "id": "train-0027",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    0
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 188070709
+  },
+  {
+   "id": "train-0028",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    28
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 155188475
+  },
+  {
+   "id": "train-0029",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    6
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1288245593
+  },
+  {
+   "id": "train-0030",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    19
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1959840678
+  },
+  {
+   "id": "train-0031",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    77
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 766760084
+  },
+  {
+   "id": "train-0032",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    22
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 682937139
+  },
+  {
+   "id": "train-0033",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    26
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1081734387
+  },
+  {
+   "id": "train-0034",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    37
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 392867797
+  },
+  {
+   "id": "train-0035",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    75
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1092418183
+  },
+  {
+   "id": "train-0036",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    88
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 699103886
+  },
+  {
+   "id": "train-0037",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    32,
+    79
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1521317695
+  },
+  {
+   "id": "train-0038",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    25
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1986310577
+  },
+  {
+   "id": "train-0039",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    82,
+    24
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 643323833
+  },
+  {
+   "id": "train-0040",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    9
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 1763305454
+  },
+  {
+   "id": "train-0041",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    38
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 294976779
+  },
+  {
+   "id": "train-0042",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    76
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1506607022
+  },
+  {
+   "id": "train-0043",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    79,
+    27
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1022560766
+  },
+  {
+   "id": "train-0044",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    40
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1049182741
+  },
+  {
+   "id": "train-0045",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    13
+   ],
+   "driver": "rules",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 86367971
+  },
+  {
+   "id": "train-0046",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    12
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1693159808
+  },
+  {
+   "id": "train-0047",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    7
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 943236948
+  },
+  {
+   "id": "train-0048",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    74
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 384379268
+  },
+  {
+   "id": "train-0049",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    39
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1494980297
+  },
+  {
+   "id": "train-0050",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    89
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1352665113
+  },
+  {
+   "id": "train-0051",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    5
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1897127283
+  },
+  {
+   "id": "train-0052",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    78
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1316683214
+  },
+  {
+   "id": "train-0053",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    14
+   ],
+   "driver": "rules",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 529152788
+  },
+  {
+   "id": "train-0054",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    29
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 884754811
+  },
+  {
+   "id": "train-0055",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    41
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1935114894
+  },
+  {
+   "id": "train-0056",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    86
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1100944843
+  },
+  {
+   "id": "train-0057",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    85,
+    88
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 889904399
+  },
+  {
+   "id": "train-0058",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    33
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1382345449
+  },
+  {
+   "id": "train-0059",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    15,
+    20
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 416670786
+  },
+  {
+   "id": "train-0060",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    31
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1525204830
+  },
+  {
+   "id": "train-0061",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    16
+   ],
+   "driver": "rules",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1626926278
+  },
+  {
+   "id": "train-0062",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    27,
+    81
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 914519311
+  },
+  {
+   "id": "train-0063",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    20,
+    86
+   ],
+   "driver": "router",
+   "plan_name": "early_close+descent_drift",
+   "plan": [
+    "early_close",
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 693467144
+  },
+  {
+   "id": "train-0064",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    8
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1436026797
+  },
+  {
+   "id": "train-0065",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    71
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 2111695201
+  },
+  {
+   "id": "train-0066",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    34
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1081694326
+  },
+  {
+   "id": "train-0067",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    80
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1150834187
+  },
+  {
+   "id": "train-0068",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    4
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1248530885
+  },
+  {
+   "id": "train-0069",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    81
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 994001050
+  },
+  {
+   "id": "train-0070",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    87
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1674763081
+  },
+  {
+   "id": "train-0071",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    10
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1022083825
+  },
+  {
+   "id": "train-0072",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    2
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1227570255
+  },
+  {
+   "id": "train-0073",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    73
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 353868050
+  },
+  {
+   "id": "train-0074",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    23
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 318074429
+  },
+  {
+   "id": "train-0075",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    24
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1751295262
+  },
+  {
+   "id": "train-0076",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    72
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1553182713
+  },
+  {
+   "id": "train-0077",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    11
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 775180233
+  },
+  {
+   "id": "train-0078",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    35
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1088807710
+  },
+  {
+   "id": "train-0079",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    30
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 651119216
+  },
+  {
+   "id": "train-0080",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    18
+   ],
+   "driver": "rules",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 950801595
+  },
+  {
+   "id": "train-0081",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    83
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 2022298569
+  },
+  {
+   "id": "train-0082",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    3
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 459071586
+  },
+  {
+   "id": "train-0083",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    1
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1400908735
+  },
+  {
+   "id": "train-0084",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    84,
+    83
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 635498064
+  },
+  {
+   "id": "train-0085",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    17
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 540535454
+  },
+  {
+   "id": "train-0086",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    21
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 2146412809
+  },
+  {
+   "id": "train-0087",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    36
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 457800709
+  },
+  {
+   "id": "train-0088",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    0
+   ],
+   "driver": "rules",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 678615539
+  },
+  {
+   "id": "train-0089",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    28
+   ],
+   "driver": "rules",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 606286067
+  },
+  {
+   "id": "train-0090",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    6
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 658219237
+  },
+  {
+   "id": "train-0091",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    19
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 2077685253
+  },
+  {
+   "id": "train-0092",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    77,
+    8
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 524113175
+  },
+  {
+   "id": "train-0093",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    22
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 48555744
+  },
+  {
+   "id": "train-0094",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    26
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1373420420
+  },
+  {
+   "id": "train-0095",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    37
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1426233776
+  },
+  {
+   "id": "train-0096",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    75
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1838555717
+  },
+  {
+   "id": "train-0097",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    88
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1014938414
+  },
+  {
+   "id": "train-0098",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    32
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 2068249059
+  },
+  {
+   "id": "train-0099",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    25
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1452997019
+  },
+  {
+   "id": "train-0100",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    82,
+    25
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 392652092
+  },
+  {
+   "id": "train-0101",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    9
+   ],
+   "driver": "rules",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 123556460
+  },
+  {
+   "id": "train-0102",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    38
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1608250169
+  },
+  {
+   "id": "train-0103",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    76,
+    11
+   ],
+   "driver": "rules",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1480264207
+  },
+  {
+   "id": "train-0104",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    79
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 440653675
+  },
+  {
+   "id": "train-0105",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    40
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1129937240
+  },
+  {
+   "id": "train-0106",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    13
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 845974056
+  },
+  {
+   "id": "train-0107",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    12
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 402445463
+  },
+  {
+   "id": "train-0108",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    7,
+    21
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1828552077
+  },
+  {
+   "id": "train-0109",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    74
+   ],
+   "driver": "router",
+   "plan_name": "early_close+descent_drift",
+   "plan": [
+    "early_close",
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1109946743
+  },
+  {
+   "id": "train-0110",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    39
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 278901270
+  },
+  {
+   "id": "train-0111",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    89
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 914560764
+  },
+  {
+   "id": "train-0112",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    5
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 59734203
+  },
+  {
+   "id": "train-0113",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    78
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 145716385
+  },
+  {
+   "id": "train-0114",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    14
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1583055153
+  },
+  {
+   "id": "train-0115",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    29
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 787110923
+  },
+  {
+   "id": "train-0116",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    41
+   ],
+   "driver": "rules",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 935100655
+  },
+  {
+   "id": "train-0117",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    86
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1870826181
+  },
+  {
+   "id": "train-0118",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    85
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1205998262
+  },
+  {
+   "id": "train-0119",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    33
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 1545023491
+  },
+  {
+   "id": "train-0120",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    15,
+    7
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1679968577
+  },
+  {
+   "id": "train-0121",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    31
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1636751182
+  },
+  {
+   "id": "train-0122",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    16
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 863055636
+  },
+  {
+   "id": "train-0123",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    27
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 2121007041
+  },
+  {
+   "id": "train-0124",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    20
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 846744150
+  },
+  {
+   "id": "train-0125",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    8
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 265655011
+  },
+  {
+   "id": "train-0126",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    71
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 926103463
+  },
+  {
+   "id": "train-0127",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    34
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 1576903421
+  },
+  {
+   "id": "train-0128",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    80
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 1471362574
+  },
+  {
+   "id": "train-0129",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    4
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 422760319
+  },
+  {
+   "id": "train-0130",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    81
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 960975667
+  },
+  {
+   "id": "train-0131",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    87,
+    21
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 289264001
+  },
+  {
+   "id": "train-0132",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    10
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 2020221008
+  },
+  {
+   "id": "train-0133",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    2,
+    37
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1413006431
+  },
+  {
+   "id": "train-0134",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    73
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+descent_drift",
+   "plan": [
+    "early_close",
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1738159737
+  },
+  {
+   "id": "train-0135",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    23
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1477285184
+  },
+  {
+   "id": "train-0136",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    24
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1783769358
+  },
+  {
+   "id": "train-0137",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    72
+   ],
+   "driver": "rules",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 796702714
+  },
+  {
+   "id": "train-0138",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    11
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1079078291
+  },
+  {
+   "id": "train-0139",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    35,
+    12
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1033713175
+  },
+  {
+   "id": "train-0140",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    30
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1922775452
+  },
+  {
+   "id": "train-0141",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    18
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1638711222
+  },
+  {
+   "id": "train-0142",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    83
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 630089433
+  },
+  {
+   "id": "train-0143",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    3
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1664770359
+  },
+  {
+   "id": "train-0144",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    1
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 701488927
+  },
+  {
+   "id": "train-0145",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    84
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1091835811
+  },
+  {
+   "id": "train-0146",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    17
+   ],
+   "driver": "rules",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1903046170
+  },
+  {
+   "id": "train-0147",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    21
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 74482475
+  },
+  {
+   "id": "train-0148",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    36
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 883169173
+  },
+  {
+   "id": "train-0149",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    0
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1890190637
+  },
+  {
+   "id": "train-0150",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    28
+   ],
+   "driver": "rules",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1110051763
+  },
+  {
+   "id": "train-0151",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    6
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1262996612
+  },
+  {
+   "id": "train-0152",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    19
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1020537109
+  },
+  {
+   "id": "train-0153",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    77
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 935435385
+  },
+  {
+   "id": "train-0154",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    22
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 829367409
+  },
+  {
+   "id": "train-0155",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    26
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1656193009
+  },
+  {
+   "id": "train-0156",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    37
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 60743666
+  },
+  {
+   "id": "train-0157",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    75
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 382720948
+  },
+  {
+   "id": "train-0158",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    88
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 595154161
+  },
+  {
+   "id": "train-0159",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    32,
+    20
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 630981084
+  },
+  {
+   "id": "train-0160",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    25,
+    40
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 227394698
+  },
+  {
+   "id": "train-0161",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    82
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 423252364
+  },
+  {
+   "id": "train-0162",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    9
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 863593581
+  },
+  {
+   "id": "train-0163",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    38
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 68840092
+  },
+  {
+   "id": "train-0164",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    76
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 263618388
+  },
+  {
+   "id": "train-0165",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    79
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 1728521957
+  },
+  {
+   "id": "train-0166",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    40
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 735076578
+  },
+  {
+   "id": "train-0167",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    13
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1117493971
+  },
+  {
+   "id": "train-0168",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    12,
+    17
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 298496192
+  },
+  {
+   "id": "train-0169",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    7,
+    34
+   ],
+   "driver": "rules",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 157286851
+  },
+  {
+   "id": "train-0170",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    74
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 354042137
+  },
+  {
+   "id": "train-0171",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    39
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 576649058
+  },
+  {
+   "id": "train-0172",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    89,
+    15
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 282164399
+  },
+  {
+   "id": "train-0173",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    5,
+    85
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 52099759
+  },
+  {
+   "id": "train-0174",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    78,
+    33
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1937468349
+  },
+  {
+   "id": "train-0175",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    14
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 243137852
+  },
+  {
+   "id": "train-0176",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    29
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 971711444
+  },
+  {
+   "id": "train-0177",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    41
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1708049095
+  },
+  {
+   "id": "train-0178",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    86
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 298981604
+  },
+  {
+   "id": "train-0179",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    85
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 636204818
+  },
+  {
+   "id": "train-0180",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    33
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1071563038
+  },
+  {
+   "id": "train-0181",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    15
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 43350077
+  },
+  {
+   "id": "train-0182",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    31
+   ],
+   "driver": "rules",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 131799661
+  },
+  {
+   "id": "train-0183",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    16
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1829566665
+  },
+  {
+   "id": "train-0184",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    27
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 76836862
+  },
+  {
+   "id": "train-0185",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    20
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 785700027
+  },
+  {
+   "id": "train-0186",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    8
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 184593797
+  },
+  {
+   "id": "train-0187",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    71,
+    76
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 511543749
+  },
+  {
+   "id": "train-0188",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    34,
+    29
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1224097674
+  },
+  {
+   "id": "train-0189",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    80,
+    14
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1140619991
+  },
+  {
+   "id": "train-0190",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    4
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 852943612
+  },
+  {
+   "id": "train-0191",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    81
+   ],
+   "driver": "rules",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1516849930
+  },
+  {
+   "id": "train-0192",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    87
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 832047358
+  },
+  {
+   "id": "train-0193",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    10,
+    85
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 1756498695
+  },
+  {
+   "id": "train-0194",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    2
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 701916605
+  },
+  {
+   "id": "train-0195",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    73,
+    87
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 31136888
+  },
+  {
+   "id": "train-0196",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    23
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1624591124
+  },
+  {
+   "id": "train-0197",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    24,
+    84
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1174318783
+  },
+  {
+   "id": "train-0198",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    72
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 687287703
+  },
+  {
+   "id": "train-0199",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    11
+   ],
+   "driver": "rules",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 615863146
+  },
+  {
+   "id": "train-0200",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    35
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 1044664754
+  },
+  {
+   "id": "train-0201",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    30
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1938583597
+  },
+  {
+   "id": "train-0202",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    18
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1674646028
+  },
+  {
+   "id": "train-0203",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    83,
+    79
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1751251764
+  },
+  {
+   "id": "train-0204",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    3
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 132281867
+  },
+  {
+   "id": "train-0205",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    1
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 530890749
+  },
+  {
+   "id": "train-0206",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    84
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 803431373
+  },
+  {
+   "id": "train-0207",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    17
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1402631432
+  },
+  {
+   "id": "train-0208",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    21
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1412066852
+  },
+  {
+   "id": "train-0209",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    36
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 783027531
+  },
+  {
+   "id": "train-0210",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    0
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 578980026
+  },
+  {
+   "id": "train-0211",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    28
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 355503195
+  },
+  {
+   "id": "train-0212",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    6
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 2096067401
+  },
+  {
+   "id": "train-0213",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    19
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1682496008
+  },
+  {
+   "id": "train-0214",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    77,
+    21
+   ],
+   "driver": "router",
+   "plan_name": "early_close+descent_drift",
+   "plan": [
+    "early_close",
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1292052601
+  },
+  {
+   "id": "train-0215",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    22
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 292457737
+  },
+  {
+   "id": "train-0216",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    26
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1863828295
+  },
+  {
+   "id": "train-0217",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    37
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1056874358
+  },
+  {
+   "id": "train-0218",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    75
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 116971476
+  },
+  {
+   "id": "train-0219",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    88
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 15533222
+  },
+  {
+   "id": "train-0220",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    32
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1538674090
+  },
+  {
+   "id": "train-0221",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    25
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 703389905
+  },
+  {
+   "id": "train-0222",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    82
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1589603175
+  },
+  {
+   "id": "train-0223",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    9
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 304300352
+  },
+  {
+   "id": "train-0224",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    38
+   ],
+   "driver": "rules",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1254333003
+  },
+  {
+   "id": "train-0225",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    76
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 984804208
+  },
+  {
+   "id": "train-0226",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    79
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1336466031
+  },
+  {
+   "id": "train-0227",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    40
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 789543753
+  },
+  {
+   "id": "train-0228",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    13,
+    78
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 268263410
+  },
+  {
+   "id": "train-0229",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    12
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 77611571
+  },
+  {
+   "id": "train-0230",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    7
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 835052278
+  },
+  {
+   "id": "train-0231",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    74
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1483610144
+  },
+  {
+   "id": "train-0232",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    39
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 297201530
+  },
+  {
+   "id": "train-0233",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    89,
+    20
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 445084102
+  },
+  {
+   "id": "train-0234",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    5
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1838044902
+  },
+  {
+   "id": "train-0235",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    78,
+    15
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1320157687
+  },
+  {
+   "id": "train-0236",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    14
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 75918030
+  },
+  {
+   "id": "train-0237",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    29
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1749530238
+  },
+  {
+   "id": "train-0238",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    41,
+    2
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 998301288
+  },
+  {
+   "id": "train-0239",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    86
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 2084161530
+  },
+  {
+   "id": "train-0240",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    85
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 1552895516
+  },
+  {
+   "id": "train-0241",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    33
+   ],
+   "driver": "rules",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 169156652
+  },
+  {
+   "id": "train-0242",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    15
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1581495286
+  },
+  {
+   "id": "train-0243",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    31,
+    75
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 248043667
+  },
+  {
+   "id": "train-0244",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    16,
+    86
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 767720287
+  },
+  {
+   "id": "train-0245",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    27
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 791416578
+  },
+  {
+   "id": "train-0246",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    20
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1532592712
+  },
+  {
+   "id": "train-0247",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    8,
+    20
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1088157721
+  },
+  {
+   "id": "train-0248",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    71,
+    88
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 51314009
+  },
+  {
+   "id": "train-0249",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    34
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 416932341
+  },
+  {
+   "id": "train-0250",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    80
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 172578215
+  },
+  {
+   "id": "train-0251",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    4
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 113785970
+  },
+  {
+   "id": "train-0252",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    81,
+    8
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 32621013
+  },
+  {
+   "id": "train-0253",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    87
+   ],
+   "driver": "rules",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 660369156
+  },
+  {
+   "id": "train-0254",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    10
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 615044739
+  },
+  {
+   "id": "train-0255",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    2
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1825064820
+  },
+  {
+   "id": "train-0256",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    73
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1189226175
+  },
+  {
+   "id": "train-0257",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    23,
+    88
+   ],
+   "driver": "rules",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1184210327
+  },
+  {
+   "id": "train-0258",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    24
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1272706592
+  },
+  {
+   "id": "train-0259",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    72
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1642882633
+  },
+  {
+   "id": "train-0260",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    11,
+    87
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1230788338
+  },
+  {
+   "id": "train-0261",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    35
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1319855185
+  },
+  {
+   "id": "train-0262",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    30
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1443638298
+  },
+  {
+   "id": "train-0263",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    18
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 1413535625
+  },
+  {
+   "id": "train-0264",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    83,
+    0
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 2005173447
+  },
+  {
+   "id": "train-0265",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    3
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 852213104
+  },
+  {
+   "id": "train-0266",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    1,
+    28
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1921860658
+  },
+  {
+   "id": "train-0267",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    84
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1994289868
+  },
+  {
+   "id": "train-0268",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    17
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 809394127
+  },
+  {
+   "id": "train-0269",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    21,
+    1
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 2107160708
+  },
+  {
+   "id": "train-0270",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    36
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 306969185
+  },
+  {
+   "id": "train-0271",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    0
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 985340057
+  },
+  {
+   "id": "train-0272",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    28
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1052304408
+  },
+  {
+   "id": "train-0273",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    6
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1041839474
+  },
+  {
+   "id": "train-0274",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    19
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 2094403233
+  },
+  {
+   "id": "train-0275",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    77
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 312667906
+  },
+  {
+   "id": "train-0276",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    22
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 627680018
+  },
+  {
+   "id": "train-0277",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    26
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 424644642
+  },
+  {
+   "id": "train-0278",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    37
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 873919116
+  },
+  {
+   "id": "train-0279",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    75
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1815100057
+  },
+  {
+   "id": "train-0280",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    88,
+    27
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 747745166
+  },
+  {
+   "id": "train-0281",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    32
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 780121152
+  },
+  {
+   "id": "train-0282",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    25
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 303633696
+  },
+  {
+   "id": "train-0283",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    82
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 304817841
+  },
+  {
+   "id": "train-0284",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    9
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 525771896
+  },
+  {
+   "id": "train-0285",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    38,
+    1
+   ],
+   "driver": "rules",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 478402224
+  },
+  {
+   "id": "train-0286",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    76
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 2074842604
+  },
+  {
+   "id": "train-0287",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    79,
+    72
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 2117614444
+  },
+  {
+   "id": "train-0288",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    40,
+    18
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1387404206
+  },
+  {
+   "id": "train-0289",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    13
+   ],
+   "driver": "router",
+   "plan_name": "early_close+descent_drift",
+   "plan": [
+    "early_close",
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 690448309
+  },
+  {
+   "id": "train-0290",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    12
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1989395013
+  },
+  {
+   "id": "train-0291",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    7
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 18546117
+  },
+  {
+   "id": "train-0292",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    74
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1097033002
+  },
+  {
+   "id": "train-0293",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    39
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 689080796
+  },
+  {
+   "id": "train-0294",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    89
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 224313709
+  },
+  {
+   "id": "train-0295",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    5,
+    30
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1267242620
+  },
+  {
+   "id": "train-0296",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    78
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 19653942
+  },
+  {
+   "id": "train-0297",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    14
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 687108171
+  },
+  {
+   "id": "train-0298",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    29
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 303622929
+  },
+  {
+   "id": "train-0299",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    41
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1714515407
+  },
+  {
+   "id": "train-0300",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    86
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 383124355
+  },
+  {
+   "id": "train-0301",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    85
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 2060386045
+  },
+  {
+   "id": "train-0302",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    33
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 235497571
+  },
+  {
+   "id": "train-0303",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    15
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 429669898
+  },
+  {
+   "id": "train-0304",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    31
+   ],
+   "driver": "rules",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 814390073
+  },
+  {
+   "id": "train-0305",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    16
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 998439422
+  },
+  {
+   "id": "train-0306",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    27
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 779253411
+  },
+  {
+   "id": "train-0307",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    20
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1109582053
+  },
+  {
+   "id": "train-0308",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    8,
+    1
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1105849805
+  },
+  {
+   "id": "train-0309",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    71
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1346068051
+  },
+  {
+   "id": "train-0310",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    34
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1455516719
+  },
+  {
+   "id": "train-0311",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    80
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1615785440
+  },
+  {
+   "id": "train-0312",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    4,
+    1
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1677198861
+  },
+  {
+   "id": "train-0313",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    81
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1629905370
+  },
+  {
+   "id": "train-0314",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    87
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 176243912
+  },
+  {
+   "id": "train-0315",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    10
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 291953248
+  },
+  {
+   "id": "train-0316",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    2,
+    19
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 617823152
+  },
+  {
+   "id": "train-0317",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    73
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 237815085
+  },
+  {
+   "id": "train-0318",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    23
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 619958140
+  },
+  {
+   "id": "train-0319",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    24,
+    3
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1822050739
+  },
+  {
+   "id": "train-0320",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    72
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1959956013
+  },
+  {
+   "id": "train-0321",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    11,
+    13
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 386771043
+  },
+  {
+   "id": "train-0322",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    35
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 2070351343
+  },
+  {
+   "id": "train-0323",
+   "split": "train",
+   "kind": "single",
+   "episodes": [
+    30
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1734804565
+  },
+  {
+   "id": "train-0324",
+   "split": "train",
+   "kind": "two",
+   "episodes": [
+    18,
+    86
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 422367987
+  },
+  {
+   "id": "val-0000",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    97
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 284969215
+  },
+  {
+   "id": "val-0001",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    90
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1138664918
+  },
+  {
+   "id": "val-0002",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    91
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1760412807
+  },
+  {
+   "id": "val-0003",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    50
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 616385901
+  },
+  {
+   "id": "val-0004",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    43
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 712598237
+  },
+  {
+   "id": "val-0005",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    42
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 1221604004
+  },
+  {
+   "id": "val-0006",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    96
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 247203400
+  },
+  {
+   "id": "val-0007",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    48
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 207288603
+  },
+  {
+   "id": "val-0008",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    95
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 2128099301
+  },
+  {
+   "id": "val-0009",
+   "split": "val",
+   "kind": "two",
+   "episodes": [
+    92,
+    49
+   ],
+   "driver": "router",
+   "plan_name": "early_close+descent_drift",
+   "plan": [
+    "early_close",
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 1768308911
+  },
+  {
+   "id": "val-0010",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    47
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1076843653
+  },
+  {
+   "id": "val-0011",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    49
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1414672561
+  },
+  {
+   "id": "val-0012",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    45
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 670916179
+  },
+  {
+   "id": "val-0013",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    44
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1235252622
+  },
+  {
+   "id": "val-0014",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    94
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1008376303
+  },
+  {
+   "id": "val-0015",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    46
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1358850597
+  },
+  {
+   "id": "val-0016",
+   "split": "val",
+   "kind": "two",
+   "episodes": [
+    93,
+    95
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 753791622
+  },
+  {
+   "id": "val-0017",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    97
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1670871452
+  },
+  {
+   "id": "val-0018",
+   "split": "val",
+   "kind": "two",
+   "episodes": [
+    90,
+    42
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1015964273
+  },
+  {
+   "id": "val-0019",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    91
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1165902505
+  },
+  {
+   "id": "val-0020",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    50
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 958137624
+  },
+  {
+   "id": "val-0021",
+   "split": "val",
+   "kind": "two",
+   "episodes": [
+    43,
+    48
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 882368599
+  },
+  {
+   "id": "val-0022",
+   "split": "val",
+   "kind": "two",
+   "episodes": [
+    42,
+    97
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 522206290
+  },
+  {
+   "id": "val-0023",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    96
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1924653163
+  },
+  {
+   "id": "val-0024",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    48
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 604761124
+  },
+  {
+   "id": "val-0025",
+   "split": "val",
+   "kind": "two",
+   "episodes": [
+    95,
+    93
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 593792232
+  },
+  {
+   "id": "val-0026",
+   "split": "val",
+   "kind": "two",
+   "episodes": [
+    92,
+    97
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1809406287
+  },
+  {
+   "id": "val-0027",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    47
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1606166695
+  },
+  {
+   "id": "val-0028",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    49
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1575167735
+  },
+  {
+   "id": "val-0029",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    45
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 425635648
+  },
+  {
+   "id": "val-0030",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    44
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 287287702
+  },
+  {
+   "id": "val-0031",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    94
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1391411770
+  },
+  {
+   "id": "val-0032",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    46
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 2147180092
+  },
+  {
+   "id": "val-0033",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    93
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 348576632
+  },
+  {
+   "id": "val-0034",
+   "split": "val",
+   "kind": "two",
+   "episodes": [
+    97,
+    44
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 898660462
+  },
+  {
+   "id": "val-0035",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    90
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1779589903
+  },
+  {
+   "id": "val-0036",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    91
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1599600974
+  },
+  {
+   "id": "val-0037",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    50
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 746639821
+  },
+  {
+   "id": "val-0038",
+   "split": "val",
+   "kind": "two",
+   "episodes": [
+    43,
+    91
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1415450033
+  },
+  {
+   "id": "val-0039",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    42
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1410551882
+  },
+  {
+   "id": "val-0040",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    96
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1085474707
+  },
+  {
+   "id": "val-0041",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    48
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 940526562
+  },
+  {
+   "id": "val-0042",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    95
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 598014632
+  },
+  {
+   "id": "val-0043",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    92
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 376829063
+  },
+  {
+   "id": "val-0044",
+   "split": "val",
+   "kind": "two",
+   "episodes": [
+    47,
+    42
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1211196055
+  },
+  {
+   "id": "val-0045",
+   "split": "val",
+   "kind": "two",
+   "episodes": [
+    49,
+    95
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1564682658
+  },
+  {
+   "id": "val-0046",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    45
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 2118764163
+  },
+  {
+   "id": "val-0047",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    44
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1197490591
+  },
+  {
+   "id": "val-0048",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    94
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1041616327
+  },
+  {
+   "id": "val-0049",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    46
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 227942079
+  },
+  {
+   "id": "val-0050",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    93
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 858258121
+  },
+  {
+   "id": "val-0051",
+   "split": "val",
+   "kind": "two",
+   "episodes": [
+    97,
+    49
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1925114016
+  },
+  {
+   "id": "val-0052",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    90
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 989460099
+  },
+  {
+   "id": "val-0053",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    91
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 253543112
+  },
+  {
+   "id": "val-0054",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    50
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 97019175
+  },
+  {
+   "id": "val-0055",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    43
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 994489544
+  },
+  {
+   "id": "val-0056",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    42
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 863179882
+  },
+  {
+   "id": "val-0057",
+   "split": "val",
+   "kind": "two",
+   "episodes": [
+    96,
+    48
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1380574723
+  },
+  {
+   "id": "val-0058",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    48
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 343610434
+  },
+  {
+   "id": "val-0059",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    95
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 71288202
+  },
+  {
+   "id": "val-0060",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    92
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 229155810
+  },
+  {
+   "id": "val-0061",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    47
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 192501886
+  },
+  {
+   "id": "val-0062",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    49
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 320210430
+  },
+  {
+   "id": "val-0063",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    45
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 907104645
+  },
+  {
+   "id": "val-0064",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    44
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1680233706
+  },
+  {
+   "id": "val-0065",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    94
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1278709649
+  },
+  {
+   "id": "val-0066",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    46
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 156071480
+  },
+  {
+   "id": "val-0067",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    93
+   ],
+   "driver": "rules",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1381851947
+  },
+  {
+   "id": "val-0068",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    97
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 2060079543
+  },
+  {
+   "id": "val-0069",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    90
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1639421930
+  },
+  {
+   "id": "val-0070",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    91
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 711652476
+  },
+  {
+   "id": "val-0071",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    50
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 477456270
+  },
+  {
+   "id": "val-0072",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    43
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 124313945
+  },
+  {
+   "id": "val-0073",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    42
+   ],
+   "driver": "rules",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 902872625
+  },
+  {
+   "id": "val-0074",
+   "split": "val",
+   "kind": "single",
+   "episodes": [
+    96
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 800669331
+  },
+  {
+   "id": "test-0000",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    54
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 959799473
+  },
+  {
+   "id": "test-0001",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    66
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1317513503
+  },
+  {
+   "id": "test-0002",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    63
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 90037350
+  },
+  {
+   "id": "test-0003",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    65
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 2139609957
+  },
+  {
+   "id": "test-0004",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    51
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 281212321
+  },
+  {
+   "id": "test-0005",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    57
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 386913823
+  },
+  {
+   "id": "test-0006",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    60,
+    53
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1588806962
+  },
+  {
+   "id": "test-0007",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    59
+   ],
+   "driver": "router",
+   "plan_name": "early_close+descent_drift",
+   "plan": [
+    "early_close",
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1517965256
+  },
+  {
+   "id": "test-0008",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    56
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 25039853
+  },
+  {
+   "id": "test-0009",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    52
+   ],
+   "driver": "rules",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 839515762
+  },
+  {
+   "id": "test-0010",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    55,
+    67
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 933144779
+  },
+  {
+   "id": "test-0011",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    70
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 2117970705
+  },
+  {
+   "id": "test-0012",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    61
+   ],
+   "driver": "rules",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1892782153
+  },
+  {
+   "id": "test-0013",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    67
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 641525595
+  },
+  {
+   "id": "test-0014",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    62
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 737147442
+  },
+  {
+   "id": "test-0015",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    53
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1583216989
+  },
+  {
+   "id": "test-0016",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    68
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 308380565
+  },
+  {
+   "id": "test-0017",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    58
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1148164819
+  },
+  {
+   "id": "test-0018",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    69,
+    60
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 643449845
+  },
+  {
+   "id": "test-0019",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    64
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 747641774
+  },
+  {
+   "id": "test-0020",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    54
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1139975123
+  },
+  {
+   "id": "test-0021",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    66
+   ],
+   "driver": "rules",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1753365442
+  },
+  {
+   "id": "test-0022",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    63
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1105124840
+  },
+  {
+   "id": "test-0023",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    65
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1422859782
+  },
+  {
+   "id": "test-0024",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    51
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1791423042
+  },
+  {
+   "id": "test-0025",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    57
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1447746119
+  },
+  {
+   "id": "test-0026",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    60
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 123519462
+  },
+  {
+   "id": "test-0027",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    59
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1898738054
+  },
+  {
+   "id": "test-0028",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    56
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1342164934
+  },
+  {
+   "id": "test-0029",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    52
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 67225139
+  },
+  {
+   "id": "test-0030",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    55
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1060032487
+  },
+  {
+   "id": "test-0031",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    70,
+    65
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 547409117
+  },
+  {
+   "id": "test-0032",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    61
+   ],
+   "driver": "rules",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1982963306
+  },
+  {
+   "id": "test-0033",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    67
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1504480676
+  },
+  {
+   "id": "test-0034",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    62
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1598685355
+  },
+  {
+   "id": "test-0035",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    53
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1938319261
+  },
+  {
+   "id": "test-0036",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    68,
+    52
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 2121027238
+  },
+  {
+   "id": "test-0037",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    58
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1698182800
+  },
+  {
+   "id": "test-0038",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    69
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+descent_drift",
+   "plan": [
+    "early_close",
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1853813591
+  },
+  {
+   "id": "test-0039",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    64,
+    61
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1216748268
+  },
+  {
+   "id": "test-0040",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    54
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 535575147
+  },
+  {
+   "id": "test-0041",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    66
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1485977444
+  },
+  {
+   "id": "test-0042",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    63,
+    51
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1341216664
+  },
+  {
+   "id": "test-0043",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    65
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1851499122
+  },
+  {
+   "id": "test-0044",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    51
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 98530201
+  },
+  {
+   "id": "test-0045",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    57
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1336441423
+  },
+  {
+   "id": "test-0046",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    60,
+    55
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1163320925
+  },
+  {
+   "id": "test-0047",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    59,
+    54
+   ],
+   "driver": "rules",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 907425312
+  },
+  {
+   "id": "test-0048",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    56
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 644451310
+  },
+  {
+   "id": "test-0049",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    52
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 692542647
+  },
+  {
+   "id": "test-0050",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    55
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 634339818
+  },
+  {
+   "id": "test-0051",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    70
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 45640149
+  },
+  {
+   "id": "test-0052",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    61
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 2146687940
+  },
+  {
+   "id": "test-0053",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    67
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1910132663
+  },
+  {
+   "id": "test-0054",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    62
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 965918053
+  },
+  {
+   "id": "test-0055",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    53
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1107428817
+  },
+  {
+   "id": "test-0056",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    68
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 72703587
+  },
+  {
+   "id": "test-0057",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    58,
+    65
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 367905567
+  },
+  {
+   "id": "test-0058",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    69
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 299083280
+  },
+  {
+   "id": "test-0059",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    64
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1758667496
+  },
+  {
+   "id": "test-0060",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    54,
+    59
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 999859729
+  },
+  {
+   "id": "test-0061",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    66
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 326387846
+  },
+  {
+   "id": "test-0062",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    63
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1520018533
+  },
+  {
+   "id": "test-0063",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    65
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1489695089
+  },
+  {
+   "id": "test-0064",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    51
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 31092963
+  },
+  {
+   "id": "test-0065",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    57
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 254935977
+  },
+  {
+   "id": "test-0066",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    60
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 667355458
+  },
+  {
+   "id": "test-0067",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    59
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1293649993
+  },
+  {
+   "id": "test-0068",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    56
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1150909038
+  },
+  {
+   "id": "test-0069",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    52
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 707358
+  },
+  {
+   "id": "test-0070",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    55
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1147741304
+  },
+  {
+   "id": "test-0071",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    70
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1131771387
+  },
+  {
+   "id": "test-0072",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    61,
+    65
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 306707915
+  },
+  {
+   "id": "test-0073",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    67
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 169825820
+  },
+  {
+   "id": "test-0074",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    62
+   ],
+   "driver": "rules",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1594049583
+  },
+  {
+   "id": "test-0075",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    53,
+    60
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 168781625
+  },
+  {
+   "id": "test-0076",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    68
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1238144005
+  },
+  {
+   "id": "test-0077",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    58
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 94571344
+  },
+  {
+   "id": "test-0078",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    69
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1996575617
+  },
+  {
+   "id": "test-0079",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    64
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1159522556
+  },
+  {
+   "id": "test-0080",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    54
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 894169035
+  },
+  {
+   "id": "test-0081",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    66,
+    57
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1077436283
+  },
+  {
+   "id": "test-0082",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    63
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 923576268
+  },
+  {
+   "id": "test-0083",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    65
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 2096479027
+  },
+  {
+   "id": "test-0084",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    51,
+    53
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1448525539
+  },
+  {
+   "id": "test-0085",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    57
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 603603521
+  },
+  {
+   "id": "test-0086",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    60
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 2054550059
+  },
+  {
+   "id": "test-0087",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    59
+   ],
+   "driver": "rules",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 592098031
+  },
+  {
+   "id": "test-0088",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    56
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 280281087
+  },
+  {
+   "id": "test-0089",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    52
+   ],
+   "driver": "router",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 173354749
+  },
+  {
+   "id": "test-0090",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    55
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 744969782
+  },
+  {
+   "id": "test-0091",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    70
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 289890899
+  },
+  {
+   "id": "test-0092",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    61
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 949579917
+  },
+  {
+   "id": "test-0093",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    67
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1416008534
+  },
+  {
+   "id": "test-0094",
+   "split": "test",
+   "kind": "two",
+   "episodes": [
+    62,
+    60
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 945211700
+  },
+  {
+   "id": "test-0095",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    53
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close",
+   "plan": [
+    "repeated_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 921826304
+  },
+  {
+   "id": "test-0096",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    68
+   ],
+   "driver": "rules",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1672955518
+  },
+  {
+   "id": "test-0097",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    58
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1400303516
+  },
+  {
+   "id": "test-0098",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    69
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 124444560
+  },
+  {
+   "id": "test-0099",
+   "split": "test",
+   "kind": "single",
+   "episodes": [
+    64
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1303266976
+  },
+  {
+   "id": "final-0000",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    127
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1025454089
+  },
+  {
+   "id": "final-0001",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    126
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1148575848
+  },
+  {
+   "id": "final-0002",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    108
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 1143538918
+  },
+  {
+   "id": "final-0003",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    104
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 1041967933
+  },
+  {
+   "id": "final-0004",
+   "split": "final",
+   "kind": "two",
+   "episodes": [
+    115,
+    120
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1436318403
+  },
+  {
+   "id": "final-0005",
+   "split": "final",
+   "kind": "two",
+   "episodes": [
+    130,
+    102
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1830906578
+  },
+  {
+   "id": "final-0006",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    102
+   ],
+   "driver": "rules",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1466154397
+  },
+  {
+   "id": "final-0007",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    113
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 122947673
+  },
+  {
+   "id": "final-0008",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    106
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 689562832
+  },
+  {
+   "id": "final-0009",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    112
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 189977089
+  },
+  {
+   "id": "final-0010",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    124
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1393457007
+  },
+  {
+   "id": "final-0011",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    109
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 80408086
+  },
+  {
+   "id": "final-0012",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    110
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 447027923
+  },
+  {
+   "id": "final-0013",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    128
+   ],
+   "driver": "router",
+   "plan_name": "descent_drift",
+   "plan": [
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1359319690
+  },
+  {
+   "id": "final-0014",
+   "split": "final",
+   "kind": "two",
+   "episodes": [
+    107,
+    120
+   ],
+   "driver": "rules",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1994426186
+  },
+  {
+   "id": "final-0015",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    121
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close+descent_drift",
+   "plan": [
+    "offcentre_close",
+    "descent_drift"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 1649586672
+  },
+  {
+   "id": "final-0016",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    122
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 323595430
+  },
+  {
+   "id": "final-0017",
+   "split": "final",
+   "kind": "two",
+   "episodes": [
+    103,
+    120
+   ],
+   "driver": "router",
+   "plan_name": "repeated_close+drop",
+   "plan": [
+    "repeated_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 318424233
+  },
+  {
+   "id": "final-0018",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    105
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1597689273
+  },
+  {
+   "id": "final-0019",
+   "split": "final",
+   "kind": "two",
+   "episodes": [
+    129,
+    128
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1908093581
+  },
+  {
+   "id": "final-0020",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    101
+   ],
+   "driver": "router",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 353104923
+  },
+  {
+   "id": "final-0021",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    111
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 109027696
+  },
+  {
+   "id": "final-0022",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    123
+   ],
+   "driver": "router",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 648779890
+  },
+  {
+   "id": "final-0023",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    116
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 81484610
+  },
+  {
+   "id": "final-0024",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    120
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 972957721
+  },
+  {
+   "id": "final-0025",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    118
+   ],
+   "driver": "router",
+   "plan_name": "early_close+descent_drift",
+   "plan": [
+    "early_close",
+    "descent_drift"
+   ],
+   "severity": "mild",
+   "yaw": "none",
+   "seed": 1397235154
+  },
+  {
+   "id": "final-0026",
+   "split": "final",
+   "kind": "two",
+   "episodes": [
+    119,
+    109
+   ],
+   "driver": "rules",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 639494618
+  },
+  {
+   "id": "final-0027",
+   "split": "final",
+   "kind": "two",
+   "episodes": [
+    125,
+    114
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 941403637
+  },
+  {
+   "id": "final-0028",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    117
+   ],
+   "driver": "rules",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "none",
+   "seed": 2074176320
+  },
+  {
+   "id": "final-0029",
+   "split": "final",
+   "kind": "two",
+   "episodes": [
+    114,
+    108
+   ],
+   "driver": "router",
+   "plan_name": "target_offset",
+   "plan": [
+    "target_offset"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1064207310
+  },
+  {
+   "id": "final-0030",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    127
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube+offcentre_close",
+   "plan": [
+    "nudge_cube",
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 208605669
+  },
+  {
+   "id": "final-0031",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    126
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 960493700
+  },
+  {
+   "id": "final-0032",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    108
+   ],
+   "driver": "rules",
+   "plan_name": "early_close",
+   "plan": [
+    "early_close"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 1655064856
+  },
+  {
+   "id": "final-0033",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    104
+   ],
+   "driver": "rules",
+   "plan_name": "drop+target_offset",
+   "plan": [
+    "drop",
+    "target_offset"
+   ],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 571596647
+  },
+  {
+   "id": "final-0034",
+   "split": "final",
+   "kind": "two",
+   "episodes": [
+    115,
+    119
+   ],
+   "driver": "rules",
+   "plan_name": "nudge_cube",
+   "plan": [
+    "nudge_cube"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 1655391494
+  },
+  {
+   "id": "final-0035",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    130
+   ],
+   "driver": "router",
+   "plan_name": "drop",
+   "plan": [
+    "drop"
+   ],
+   "severity": "mild",
+   "yaw": "geometric",
+   "seed": 46783530
+  },
+  {
+   "id": "final-0036",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    102
+   ],
+   "driver": "router",
+   "plan_name": "early_close+drop",
+   "plan": [
+    "early_close",
+    "drop"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 764121164
+  },
+  {
+   "id": "final-0037",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    113
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "moderate",
+   "yaw": "geometric",
+   "seed": 55201890
+  },
+  {
+   "id": "final-0038",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    106
+   ],
+   "driver": "router",
+   "plan_name": "offcentre_close",
+   "plan": [
+    "offcentre_close"
+   ],
+   "severity": "severe",
+   "yaw": "none",
+   "seed": 218082519
+  },
+  {
+   "id": "final-0039",
+   "split": "final",
+   "kind": "single",
+   "episodes": [
+    112
+   ],
+   "driver": "router",
+   "plan_name": "control",
+   "plan": [],
+   "severity": "severe",
+   "yaw": "geometric",
+   "seed": 524596162
+  }
+ ]
+}

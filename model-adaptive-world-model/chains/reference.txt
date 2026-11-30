@@ -1,0 +1,2 @@
+# Regression against test 14: gate in shadow mode, the router executes every step (compare with the test 14 run of episode 101)
+--mode shadow --episode 101 --tag reference

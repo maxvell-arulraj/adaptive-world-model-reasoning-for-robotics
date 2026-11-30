@@ -1,0 +1,132 @@
+[
+ {
+  "split": "train",
+  "family": "edge_twist_grasp",
+  "episodes": [
+   32
+  ],
+  "variant": "train-r9b1-edge_twist_grasp-32-L2r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "train",
+  "family": "edge_twist_grasp",
+  "episodes": [
+   65
+  ],
+  "variant": "train-r9b1-edge_twist_grasp-65-L1r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "train",
+  "family": "edge_twist_grasp",
+  "episodes": [
+   78
+  ],
+  "variant": "train-r9b1-edge_twist_grasp-78-L3r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "train",
+  "family": "twist_edge_strong",
+  "episodes": [
+   32
+  ],
+  "variant": "train-r9b1-twist_edge_strong-32-L2r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "train",
+  "family": "twist_edge_strong",
+  "episodes": [
+   65
+  ],
+  "variant": "train-r9b1-twist_edge_strong-65-L2r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "train",
+  "family": "twist_edge_strong",
+  "episodes": [
+   78
+  ],
+  "variant": "train-r9b1-twist_edge_strong-78-L3r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "train",
+  "family": "twist_nudge_at_close",
+  "episodes": [
+   32
+  ],
+  "variant": "train-r9b1-twist_nudge_at_close-32-L3r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "train",
+  "family": "twist_nudge_at_close",
+  "episodes": [
+   65
+  ],
+  "variant": "train-r9b1-twist_nudge_at_close-65-L1r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "train",
+  "family": "twist_nudge_at_close",
+  "episodes": [
+   78
+  ],
+  "variant": "train-r9b1-twist_nudge_at_close-78-L2r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "val",
+  "family": "edge_twist_grasp",
+  "episodes": [
+   59
+  ],
+  "variant": "val-r9b1-edge_twist_grasp-59-L2r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "val",
+  "family": "pad_edge_grasp",
+  "episodes": [
+   59
+  ],
+  "variant": "val-r9b1-pad_edge_grasp-59-L1r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "val",
+  "family": "twist_edge_strong",
+  "episodes": [
+   59
+  ],
+  "variant": "val-r9b1-twist_edge_strong-59-L2r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ },
+ {
+  "split": "val",
+  "family": "twist_nudge_at_close",
+  "episodes": [
+   59
+  ],
+  "variant": "val-r9b1-twist_nudge_at_close-59-L1r0",
+  "stop": "setup_finished",
+  "layout_type": null
+ }
+]
