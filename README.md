@@ -1,6 +1,16 @@
 # Adaptive world-model reasoning for robotics
 
+A hybrid controller for a simulated robot arm in the OGBench cube task (pick a cube and place it on a target; stacking
+two cubes as an unseen configuration). **System 1** is a language-model router, OpenJev-4B in 4-bit, that reads a
+situation text built from the robot state and picks the next action. A learned **confidence gate** scores every
+router proposal; when it rejects one inside its scope, a **world model** (LeWM) with CEM planning takes over for a few
+steps toward an expert goal frame. The adaptive reasoning system is compared with the router alone, an end-to-end continuous
+policy trained by behaviour cloning, and LeWM or Fast-LeWM with CEM alone, all in the same closed loop.
+
 ![Four controllers on the same one-cube replay task: the adaptive reasoning system and the continuous policy reach the goal, LeWM + CEM and fast LeWM + CEM do not](model-comparison/figures/replay_comparison.gif)
+
+<details>
+<summary>short replay task (s1286@025)</summary>
 
 *One short replay task (s1286@025): the four controllers start from the same state; the goal is the state of the
 adaptive reasoning system's own run 25 steps later (so it reaches it by construction), with a 50-step budget. Here the
@@ -8,12 +18,7 @@ gate accepts every router step, so the world model is not called. Recorded actio
 shown step by step, not in real time (a router decision takes about 1 s, a policy decision under 1 ms). Rates over all replay
 tasks: [model-comparison/RESULTS.md](model-comparison/RESULTS.md).*
 
-A hybrid controller for a simulated robot arm in the OGBench cube task (pick a cube and place it on a target; stacking
-two cubes as an unseen configuration). **System 1** is a language-model router, OpenJev-4B in 4-bit, that reads a
-situation text built from the robot state and picks the next action. A learned **confidence gate** scores every
-router proposal; when it rejects one inside its scope, a **world model** (LeWM) with CEM planning takes over for a few
-steps toward an expert goal frame. The adaptive reasoning system is compared with the router alone, an end-to-end continuous
-policy trained by behaviour cloning, and LeWM or Fast-LeWM with CEM alone, all in the same closed loop.
+</details>
 
 ## Results in short
 
