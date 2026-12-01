@@ -1,5 +1,9 @@
 # Adaptive world-model reasoning for robotics
 
+A world model lets a robot predict what its actions will do before taking them, but planning with it is slow, even
+for simple moves. This project tests a cheaper approach: a fast language model chooses most actions on its own, and a
+small learned network decides when a situation looks risky enough to call the slower world-model planner.
+
 A hybrid controller for a simulated robot arm in the OGBench cube task (pick a cube and place it on a target; stacking
 two cubes as an unseen configuration). **System 1** is a language-model router, OpenJev-4B in 4-bit, that reads a
 situation text built from the robot state and picks the next action. A learned **confidence gate** scores every
