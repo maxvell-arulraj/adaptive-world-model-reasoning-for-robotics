@@ -98,3 +98,60 @@ The code, documentation and model files of this repository are released under th
 allows commercial use. The upstream projects, models and data that the setup steps download (OpenJev and OpenJev-4B,
 LeWM, Fast-LeWM, SemIf, Laya, OGBench and the `lewm-cube` dataset) are not part of this repository and keep their own
 licenses.
+
+## Credits
+
+### World models
+
+The computed path and the two world-model baselines rely on the following projects. Their code is cloned during setup
+and is not redistributed here.
+
+- **LeWorldModel (LeWM)**: Lucas Maes, Quentin Le Lidec, Damien Scieur, Yann LeCun and Randall Balestriero.
+  *LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels.* arXiv:2603.19312, 2026.
+  [Paper](https://arxiv.org/abs/2603.19312) · [Code](https://github.com/lucas-maes/le-wm) ·
+  [Project page](https://le-wm.github.io/) · [Checkpoints and data](https://huggingface.co/collections/quentinll/lewm).
+  Provides the world model and CEM planner of the adaptive reasoning system's computed path, and the LeWM + CEM
+  baseline ([model-leworld-model](model-leworld-model/README.md)).
+- **Fast LeWorldModel (Fast-LeWM)**: Yuntian Gao and Xiangyu Xu. *Fast LeWorldModel.* arXiv:2606.26217, 2026.
+  [Paper](https://arxiv.org/abs/2606.26217) · [Code](https://github.com/Yuntian-Gao/Fast-LeWorldModel) ·
+  [Project page](https://fast-lewm.github.io/). Provides the Fast LeWM + CEM baseline
+  ([model-fast-leworld-model](model-fast-leworld-model/README.md)).
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@article{maes_lelidec2026lewm,
+  title={LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels},
+  author={Maes, Lucas and Le Lidec, Quentin and Scieur, Damien and LeCun, Yann and Balestriero, Randall},
+  journal={arXiv preprint arXiv:2603.19312},
+  year={2026}
+}
+
+@article{gao2026fast,
+  title={Fast LeWorldModel},
+  author={Gao, Yuntian and Xu, Xiangyu},
+  journal={arXiv preprint arXiv:2606.26217},
+  year={2026}
+}
+```
+
+</details>
+
+### Inspiration from Minecraft projects
+
+Two Minecraft projects built on Jev motivated the design of a fast System 1 router that selects each action in a single
+forward pass and leaves slower planning for the cases that need it:
+
+- **MCJev**: Minshen Zhang, Junda Chen, Yuanbo Yang, Yuxuan Zhang, Yi Sun, Shaoxiong Duan, Lanxiang Hu, Jiaqi Leng,
+  Yulun Wu, Will Lin and Hao Zhang. *Real-time decisions with Jev: Self-evolution and a 24 ms engine on NVIDIA
+  Blackwell.* Hao AI Lab, UC San Diego, technical blog, October 2026. [Blog post](https://haoailab.com/blogs/mcjev/).
+  Selects Minecraft actions in one forward pass and improves its behaviour through prompt updates, without retraining.
+- **Astra and JEV Minecraft Agent**: rmalde. GitHub repository, 2026.
+  [Code](https://github.com/rmalde/minecraft-agent). Separates high-level planning from frequent tactical decisions.
+
+### AI assistance
+
+This codebase was developed with the assistance of [Claude Code](https://claude.com/claude-code), the AI coding
+assistant by Anthropic, which supported implementation, debugging and documentation. The conception of the project,
+the design of its experiments and the interpretation of its results remain my original work.
