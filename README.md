@@ -1,5 +1,13 @@
 # Adaptive world-model reasoning for robotics
 
+![Four controllers on the same one-cube replay task: the adaptive reasoning system and the continuous policy reach the goal, LeWM + CEM and fast LeWM + CEM do not](model-comparison/figures/replay_comparison.gif)
+
+*One short replay task (s1286@025): the four controllers start from the same state; the goal is the state of the
+adaptive reasoning system's own run 25 steps later (so it reaches it by construction), with a 50-step budget. Here the
+gate accepts every router step, so the world model is not called. Recorded actions are replayed in the simulator and
+shown step by step, not in real time (a router decision takes about 1 s, a policy decision under 1 ms). Rates over all replay
+tasks: [model-comparison/RESULTS.md](model-comparison/RESULTS.md).*
+
 A hybrid controller for a simulated robot arm in the OGBench cube task (pick a cube and place it on a target; stacking
 two cubes as an unseen configuration). **System 1** is a language-model router, OpenJev-4B in 4-bit, that reads a
 situation text built from the robot state and picks the next action. A learned **confidence gate** scores every
