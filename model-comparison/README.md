@@ -133,6 +133,10 @@ $V analyse.py
 # $V run_compare.py --models continuous --scenes continuous_probe/pilot_scenes.json --cap-two 250 --out ...
 #     -> full episodes of the continuous policy on the pilot scenes, two-cube step cap 250 -> continuous_probe/episodes/
 # $V continuous_probe_analyse.py -> continuous_probe/summary.md, summary.json, replay_results.csv
+# README animation
+# MUJOCO_GL=egl $V replay_gif.py -> replays the recorded actions of the four controllers on replay task s1286@025
+#     (--task to pick another one-cube task) from the same start state, renders every step and writes the tracked
+#     figures/replay_comparison.gif (51 frames, about 10 s); needs replay/, continuous_probe/ and runs/adaptive/
 MUJOCO_GL=egl $V replay_tasks.py --kind single
 MUJOCO_GL=egl $V replay_tasks.py --kind two
 bash replay_run_all.sh single
@@ -147,6 +151,7 @@ REPLAY_DIR=cem300/replay MUJOCO_GL=egl $V continuous_replay_eval.py --kind two -
 python3 -c 'import json; t = [s for s in json.load(open("scenes_v1.json"))["scenes"] if s["kind"] == "two"]; json.dump({"indices": [0, 5, 9, 14, 18, 23], "scenes": [t[k] for k in (0, 5, 9, 14, 18, 23)]}, open("continuous_probe/pilot_scenes.json", "w"), indent=2)'
 $V run_compare.py --models continuous --scenes continuous_probe/pilot_scenes.json --cap-two 250 --out continuous_probe/episodes
 $V continuous_probe_analyse.py
+MUJOCO_GL=egl $V replay_gif.py
 ```
 
 ## Files
@@ -163,8 +168,10 @@ $V continuous_probe_analyse.py
 | `replay_analyse.py`, `replay_figures.py` | replay tables and figures |
 | `cem300_run_all.sh`, `cem300_reuse.py`, `cem300_analyse.py`, `cem300_figures.py` | CEM 300 chain; reuse of the results of unchanged replay tasks; tables (also rewritten alone from existing runs); figures |
 | `continuous_replay_eval.py`, `continuous_probe_analyse.py` | continuous policy on the replay tasks; probe tables |
+| `replay_gif.py`, `figures/replay_comparison.gif` | the root README animation: four controllers side by side on one replay task (recorded actions replayed and rendered, each path checked against its log) |
 
 ## Outputs
 
 Every output folder is git-ignored and recreated by the commands above: `goals/`, `runs/` (per model and scene:
 `summary.json`, `decisions.jsonl`, log, full rollout JSON), `logs/`, `results/`, `replay/`, `cem300/`, `continuous_probe/`.
+The README animation `figures/replay_comparison.gif` (1.7 MB) is tracked.
